@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: dev
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+      continue-on-error: false
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+zhixing:
+  zone: Asia/Shanghai
+  open-register: true
+  jwt:
+    secret: ${ZHIXING_JWT_SECRET:zhixing-local-dev-secret-key-change-me-0123456789abcdef}
+    expire-hours: 168
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    init-password: ${ADMIN_INIT_PASSWORD:19950815}
+    nickname: 知行管理员
+
+logging:
+  level:
+    com.zhixing: info

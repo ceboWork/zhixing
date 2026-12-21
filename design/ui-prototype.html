@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知行 · UI 设计稿 v1</title>
+<style>
+:root{
+  --brand:#17826B; --brand-d:#0F5E4D; --brand-l:#E7F3F0;
+  --accent:#F5813C; --accent-l:#FFF1E7;
+  --ink:#1D2129; --ink2:#4E5969; --ink3:#86909C; --ink4:#C9CDD4;
+  --line:#EBEDF0; --bg:#F7F8FA;
+  --ok:#17A27A; --mid:#E9A23B; --bad:#E25C4D;
+  --s:.58; --sa:.58;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+body{background:#EDEFF3;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding:44px 28px 90px}
+.hero{background:linear-gradient(135deg,#0F5E4D,#17826B 60%,#2AA181);color:#fff;border-radius:22px;padding:32px 34px}
+.hero h1{font-size:28px;letter-spacing:1px}
+.hero p{opacity:.9;font-size:14px;margin-top:8px}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero .meta span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 12px;font-size:12px}
+h2.sec{font-size:20px;margin:44px 0 6px;display:flex;align-items:baseline;gap:10px}
+h2.sec em{font-style:normal;font-size:13px;color:var(--ink3);font-weight:400}
+p.desc{font-size:13px;color:var(--ink2);margin-bottom:20px}
+
+/* ---------- 设计令牌 ---------- */
+.tokens{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:16px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.tcard h4{font-size:13px;color:var(--ink3);font-weight:600;margin-bottom:12px;letter-spacing:.5px}
+.sw{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink2);margin-bottom:8px}
+.sw i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.06);flex:none}
+.type div{display:flex;align-items:baseline;gap:10px;color:var(--ink);margin-bottom:9px}
+.type b{font-weight:600}
+.type s{text-decoration:none;font-size:11px;color:var(--ink4);margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:11px;color:var(--ink2)}
+
+/* ---------- 相框 ---------- */
+.gallery{display:flex;flex-wrap:wrap;gap:34px 26px;align-items:flex-start}
+figure{margin:0}
+.slot{width:calc(436px * var(--s));height:calc(907px * var(--s))}
+.phone{width:436px;height:907px;padding:17px;border-radius:60px;background:#0B0B0D;box-shadow:0 20px 44px rgba(15,30,25,.22);transform:scale(var(--s));transform-origin:top left}
+.screen{width:402px;height:873px;border-radius:44px;background:var(--bg);overflow:hidden;position:relative;display:flex;flex-direction:column}
+.island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:120px;height:33px;border-radius:20px;background:#0B0B0D;z-index:30}
+.sb{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 30px 0;font-size:15px;font-weight:600}
+.sb i{font-style:normal;letter-spacing:1px;font-size:13px}
+.body{flex:1;overflow:hidden;padding:6px 16px 14px;display:flex;flex-direction:column;gap:11px}
+.cap{font-size:12px;color:var(--ink2);text-align:center;margin-top:9px}
+.cap b{color:var(--ink);font-weight:600}
+
+/* ---------- 通用组件 ---------- */
+.head{display:flex;align-items:flex-end;justify-content:space-between;padding:6px 2px 2px}
+.head h3{font-size:23px;letter-spacing:.5px}
+.head p{font-size:12px;color:var(--ink3)}
+.badge{font-size:12px;padding:4px 11px;border-radius:999px;font-weight:600}
+.badge.todo{background:#EDEFF3;color:var(--ink3)}
+.badge.done{background:var(--brand);color:#fff}
+.badge.half{background:var(--accent-l);color:var(--accent)}
+.card{background:#fff;border-radius:18px;padding:15px 16px;box-shadow:0 1px 3px rgba(29,33,41,.05)}
+.card-t{font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.card-t small{font-size:11px;color:var(--ink3);font-weight:400}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:3px;background:var(--brand)}
+.bar.o i{background:var(--accent)}
+.meter{display:flex;align-items:center;gap:10px;margin-bottom:11px;font-size:12px;color:var(--ink2)}
+.meter span{width:52px;flex:none;color:var(--ink)}
+.meter .bar{flex:1}
+.meter b{width:36px;text-align:right;font-weight:600;color:var(--ink)}
+.row{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border-bottom:0;padding-bottom:2px}
+.row:first-of-type{padding-top:2px}
+.chk{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink4);flex:none;display:grid;place-items:center;font-size:12px;color:#fff}
+.chk.on{background:var(--brand);border-color:var(--brand)}
+.chk.on::after{content:'✓'}
+.row .t{margin-left:auto;font-size:12px;color:var(--ink3);font-weight:400}
+.opt{font-size:10px;color:var(--ink3);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.pill{font-size:11px;padding:2px 9px;border-radius:999px;background:var(--brand-l);color:var(--brand-d);font-weight:500}
+.pill.g{background:#EEF0F4;color:var(--ink3)}
+.pill.o{background:var(--accent-l);color:#C4591B}
+.pill.r{background:#FDECEA;color:var(--bad)}
+.btn{height:47px;border-radius:15px;display:grid;place-items:center;font-size:16px;font-weight:600;background:var(--brand);color:#fff;flex:none}
+.btn.ghost{background:var(--brand-l);color:var(--brand-d)}
+.btn.line{background:#fff;border:1px solid var(--line);color:var(--ink2);font-weight:500}
+.btn.big{height:52px;border-radius:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.task{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff}
+.task .n{font-size:17px;font-weight:600;margin:6px 0 2px}
+.task .n s{text-decoration:none;font-size:12px;color:var(--ink3);font-weight:400}
+.go{font-size:12px;color:var(--brand);font-weight:600;margin-top:8px}
+.seg{display:flex;background:#E9EBF0;border-radius:11px;padding:3px}
+.seg span{flex:1;text-align:center;font-size:14px;padding:7px 0;border-radius:9px;color:var(--ink2)}
+.seg .on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.09)}
+.list{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.list:last-child{border-bottom:0}
+.list .arr{margin-left:auto;color:var(--ink4)}
+.list .ft{margin-left:auto;font-size:12px;color:var(--ink3)}
+.tabbar{margin-top:auto;flex:none;background:#fff;border-top:1px solid var(--line);padding:8px 0 24px;display:grid;grid-template-columns:repeat(4,1fr);position:relative;z-index:10}
+.tabbar::after{content:'';position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:var(--ink)}
+.tab{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--ink3)}
+.tab em{font-style:normal;font-size:18px;line-height:1.1}
+.tab.on{color:var(--brand);font-weight:600}
+.topnav{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;padding:4px 2px}
+.topnav .x{margin-left:auto;color:var(--ink3);font-weight:400}
+.topnav .p{margin-left:auto;font-size:12px;color:var(--ink3);font-weight:400}
+.mask{position:absolute;inset:0;background:rgba(15,20,18,.44);z-index:20}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:26px 26px 0 0;padding:14px 18px 26px;z-index:21;display:flex;flex-direction:column;gap:10px}
+.grab{width:38px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 4px}
+.note{font-size:11px;color:var(--ink3);line-height:1.6}
+
+/* ---------- 考核卡 ---------- */
+.flip{flex:1;background:#fff;border-radius:22px;padding:24px 22px;box-shadow:0 6px 20px rgba(15,30,25,.08);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.flip .tagrow{display:flex;gap:7px;margin-bottom:16px}
+.flip .q{font-size:21px;font-weight:600;line-height:1.5}
+.flip .a{font-size:14px;color:var(--ink2);line-height:1.75;margin-top:12px}
+.flip .hint{margin-top:auto;font-size:12px;color:var(--ink4);text-align:center;padding-bottom:6px}
+.flip .lbl{font-size:11px;color:var(--brand);font-weight:600;letter-spacing:2px;margin-bottom:8px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grade div{height:50px;border-radius:14px;display:grid;place-items:center;font-size:15px;font-weight:600;color:#fff}
+.g-bad{background:var(--bad)} .g-mid{background:var(--mid)} .g-ok{background:var(--ok)}
+.ring{width:150px;height:150px;border-radius:50%;margin:8px auto;display:grid;place-items:center;text-align:center;
+  background:conic-gradient(var(--brand) 0 70%,var(--line) 70% 100%)}
+.ring div{width:114px;height:114px;border-radius:50%;background:#fff;display:grid;place-items:center;line-height:1.3}
+.ring b{font-size:26px;color:var(--brand)} .ring s{text-decoration:none;display:block;font-size:11px;color:var(--ink3)}
+.stat{background:#fff;border-radius:14px;padding:12px 6px;box-shadow:0 1px 3px rgba(29,33,41,.05)}
+.stat b{display:block;font-size:20px;font-weight:600}
+.stat s{text-decoration:none;font-size:11px;color:var(--ink3)}
+
+/* ---------- 日历 ---------- */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal .w{font-size:11px;color:var(--ink3);text-align:center;padding-bottom:2px}
+.d{height:44px;border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;gap:2px;color:var(--ink2)}
+.d i{font-style:normal;font-size:7px;letter-spacing:1px}
+.d.full{background:var(--brand);color:#fff;font-weight:600}
+.d.full i{color:rgba(255,255,255,.75)}
+.d.half{background:var(--accent-l);color:#C4591B;font-weight:600}
+.d.today{border:1.5px solid var(--brand);color:var(--brand-d);font-weight:600}
+.d.future{color:var(--ink4)}
+.d.blank{visibility:hidden}
+.legend{display:flex;gap:14px;font-size:11px;color:var(--ink2);align-items:center;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:5px}
+.dot{width:11px;height:11px;border-radius:4px;display:inline-block}
+.dot.f{background:var(--brand)} .dot.h{background:var(--accent-l);border:1px solid var(--accent)}
+.dot.n{background:#fff;border:1px solid var(--ink4)} .dot.t{border:1.5px solid var(--brand);background:#fff}
+
+/* ---------- 安装引导 ---------- */
+.bubble{position:absolute;top:64px;right:16px;left:16px;background:#fff;border-radius:18px;padding:16px;z-index:22;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.bubble .arrow{position:absolute;top:-8px;right:56px;width:16px;height:16px;background:#fff;transform:rotate(45deg)}
+.bubble h4{font-size:16px;margin-bottom:6px}
+.bubble ol{margin:10px 0 0 18px;font-size:13px;color:var(--ink2);line-height:1.9}
+.bubble .fx{display:flex;gap:10px;margin-top:14px}
+.qa{background:#fff;border-radius:14px;padding:13px 14px;box-shadow:0 1px 3px rgba(29,33,41,.05)}
+.qa .q{font-size:15px;font-weight:600;line-height:1.55}
+.qa .ans{font-size:13px;color:var(--ink2);line-height:1.7;margin-top:9px;border-top:1px dashed var(--line);padding-top:9px}
+.qa .mini{display:flex;gap:9px;margin-top:11px}
+.qa .mini div{flex:1;height:38px;border-radius:11px;display:grid;place-items:center;font-size:14px;font-weight:600}
+.me{background:linear-gradient(135deg,#0F5E4D,#2AA181);border-radius:20px;padding:18px;color:#fff;display:flex;align-items:center;gap:13px}
+.me .av{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-size:24px}
+.me b{font-size:18px} .me p{font-size:12px;opacity:.85;margin-top:3px}
+.me .rb{margin-left:auto;font-size:11px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px}
+
+/* ---------- 管理端 ---------- */
+.slotd{width:calc(1180px * var(--sa));height:calc(660px * var(--sa))}
+.desk{width:1180px;height:660px;border-radius:14px;overflow:hidden;background:var(--bg);border:1px solid #DDE1E6;box-shadow:0 16px 38px rgba(15,30,25,.14);transform:scale(var(--sa));transform-origin:top left;display:flex}
+.side{width:214px;flex:none;background:#0F2A24;color:#CDE3DD;padding:20px 14px;display:flex;flex-direction:column}
+.side .logo{color:#fff;font-size:17px;font-weight:600;letter-spacing:2px;margin-bottom:4px;padding-left:8px}
+.side .sub{font-size:11px;opacity:.55;padding-left:8px;margin-bottom:22px}
+.side a{display:flex;gap:9px;align-items:center;font-size:14px;padding:11px 12px;border-radius:10px;margin-bottom:4px;text-decoration:none;color:#CDE3DD}
+.side a.on{background:var(--brand);color:#fff;font-weight:600}
+.side .who{margin-top:auto;font-size:11px;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;opacity:.75;line-height:1.8}
+.main{flex:1;padding:18px 22px;overflow:hidden;display:flex;flex-direction:column;gap:13px}
+.crumb{display:flex;align-items:center;gap:12px}
+.crumb h3{font-size:19px}
+.crumb .r{margin-left:auto;display:flex;gap:9px;align-items:center;font-size:12px;color:var(--ink3)}
+.btn.sm{height:34px;padding:0 15px;border-radius:9px;font-size:13px;font-weight:500;display:grid;place-items:center;flex:none}
+.filters{display:flex;gap:9px;align-items:center;font-size:13px;flex-wrap:wrap}
+.sel{background:#fff;border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:13px;color:var(--ink2)}
+.sel.on{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.srch{background:#fff;border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:13px;color:var(--ink4);min-width:200px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:13px;overflow:hidden;font-size:13px;box-shadow:0 1px 3px rgba(29,33,41,.05)}
+th{background:#F3F5F7;color:var(--ink3);font-size:12px;font-weight:600;text-align:left;padding:11px 13px;border-bottom:1px solid var(--line)}
+td{padding:12px 13px;border-bottom:1px solid var(--line);color:var(--ink2);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink);font-weight:600}
+.op{color:var(--brand);margin-right:12px;white-space:nowrap}
+.op.del{color:var(--bad)}
+.pager{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--ink3);justify-content:flex-end}
+.pager i{font-style:normal;width:26px;height:26px;border-radius:7px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink2)}
+.pager i.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.panel{background:#fff;border-radius:13px;padding:15px 17px;box-shadow:0 1px 3px rgba(29,33,41,.05)}
+.panel h5{font-size:14px;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.panel h5 small{font-size:11px;color:var(--ink3);font-weight:400}
+.fld{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.fld:last-child{border-bottom:0}
+.fld .k{width:96px;color:var(--ink);font-weight:500;flex:none}
+.inp{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:13px;color:var(--ink2)}
+.sw2{width:40px;height:23px;border-radius:999px;background:var(--ink4);position:relative;flex:none}
+.sw2::after{content:'';position:absolute;top:2.5px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+.sw2.on{background:var(--brand)} .sw2.on::after{left:19px}
+.stp{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.stp i{font-style:normal;width:30px;height:28px;display:grid;place-items:center;color:var(--ink2);background:var(--bg)}
+.stp b{min-width:42px;text-align:center;font-size:14px;color:var(--ink)}
+
+/* ---------- 本周节奏 ---------- */
+.wk{display:flex;gap:6px}
+.wk>div{flex:1;text-align:center;font-size:10px;color:var(--ink3)}
+.wk i{display:block;height:28px;border-radius:9px;margin-top:4px;background:#fff;border:1px solid var(--line)}
+.wk i.f{background:var(--brand);border-color:var(--brand)}
+.wk i.h{background:var(--accent-l);border-color:var(--accent)}
+.wk i.t{border:1.5px solid var(--brand);background:#fff}
+.body.tight{gap:8px}
+.body.tight .card{padding:13px 15px}
+.body.tight .row{padding:9px 0}
+
+/* ---------- 自适应缩放（窄窗口 / 手机预览本稿） ---------- */
+@media (max-width:1180px){:root{--sa:.44}}
+@media (max-width:820px){:root{--s:.46;--sa:.32}.wrap{padding:24px 14px 60px}.gallery{gap:22px 16px}.hero{padding:22px}}
+@media (max-width:520px){:root{--s:.36;--sa:.24}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>知行 · UI 设计稿 v1</h1>
+    <p>生活自律 + 学习背诵双引擎打卡 PWA。基准机型 iPhone 17 Pro（CSS 视口 402×873 @3x），管理端桌面优先并向下兼容同机型。</p>
+    <div class="meta">
+      <span>设计基准宽 402pt</span><span>灵动岛 / 底部指示条安全区</span><span>底部四 Tab</span>
+      <span>主色 竹青 #17826B</span><span>强调色 橙 #F5813C</span><span>内容方向 Java · AI 产品</span>
+    </div>
+  </div>
+
+  <!-- ============ 设计令牌 ============ -->
+  <h2 class="sec">0. 设计令牌 <em>颜色 / 字阶 / 圆角 / 打卡状态语义</em></h2>
+  <p class="desc">打卡状态是全产品最强的视觉语义，必须跨页面一致：完整 ● 竹青实心，半打卡 ◐ 橙，未打卡 ○ 灰，今天 ◎ 主色描边。</p>
+  <div class="tokens">
+    <div class="tcard">
+      <h4>色彩 · 品牌与语义</h4>
+      <div class="sw"><i style="background:#17826B"></i>主色 竹青 #17826B · 完成/主按钮</div>
+      <div class="sw"><i style="background:#0F5E4D"></i>主色深 #0F5E4D · 渐变/标题</div>
+      <div class="sw"><i style="background:#E7F3F0"></i>主色浅 #E7F3F0 · 标签底</div>
+      <div class="sw"><i style="background:#F5813C"></i>强调 橙 #F5813C · 半打卡/连击</div>
+      <div class="sw"><i style="background:#17A27A"></i>记牢 #17A27A</div>
+      <div class="sw"><i style="background:#E9A23B"></i>模糊 #E9A23B</div>
+      <div class="sw"><i style="background:#E25C4D"></i>忘了 #E25C4D</div>
+    </div>
+    <div class="tcard">
+      <h4>色彩 · 中性</h4>
+      <div class="sw"><i style="background:#1D2129"></i>主文字 #1D2129</div>
+      <div class="sw"><i style="background:#4E5969"></i>次文字 #4E5969</div>
+      <div class="sw"><i style="background:#86909C"></i>辅助 #86909C</div>
+      <div class="sw"><i style="background:#C9CDD4"></i>禁用/未打卡 #C9CDD4</div>
+      <div class="sw"><i style="background:#EBEDF0"></i>分割线 #EBEDF0</div>
+      <div class="sw"><i style="background:#F7F8FA"></i>页面底 #F7F8FA</div>
+      <div class="sw"><i style="background:#fff"></i>卡片底 #FFFFFF</div>
+    </div>
+    <div class="tcard type">
+      <h4>字阶（PingFang SC / 系统字）</h4>
+      <div><b style="font-size:26px">26</b><s>数据大字 · 环内百分比</s></div>
+      <div><b style="font-size:23px">23</b><s>页面标题</s></div>
+      <div><b style="font-size:21px">21</b><s>知识卡正面</s></div>
+      <div><b style="font-size:16px">16</b><s>卡片标题 / 按钮</s></div>
+      <div><b style="font-size:15px">15</b><s>列表主文案</s></div>
+      <div><b style="font-size:12px">12</b><s>辅助信息 / 时间</s></div>
+      <div><b style="font-size:11px">11</b><s>TabBar / 角标</s></div>
+    </div>
+    <div class="tcard">
+      <h4>圆角 · 间距 · 控件</h4>
+      <div class="chips" style="margin-bottom:12px">
+        <code>卡片 18</code><code>按钮 15 / 高 47</code><code>控件 9-11</code><code>胶囊 999</code>
+      </div>
+      <div class="chips" style="margin-bottom:12px">
+        <code>页面边距 16</code><code>卡内边距 15-16</code><code>纵向间距 11</code>
+      </div>
+      <h4 style="margin:14px 0 10px">安全区</h4>
+      <div class="chips">
+        <code>状态栏 + 灵动岛 52</code><code>TabBar 64 + inset-bottom</code><code>100dvh</code><code>触控热区 ≥44</code>
+      </div>
+      <p class="note" style="margin-top:12px">深色模式沿用同一套令牌（v1.1 出深色屏），主色提亮至 #35A488。</p>
+    </div>
+  </div>
+
+  <!-- ============ 用户端 · 今日 ============ -->
+  <h2 class="sec">1. 今日页 <em>习惯清单 + 学习入口 + 双目标打卡判定</em></h2>
+  <div class="gallery">
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>9:41</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body tight">
+          <div class="head"><div><h3>11月17日 周二</h3><p>早安，先把今早的事做完</p></div><span class="badge todo">○ 未打卡</span></div>
+          <div class="card">
+            <div class="card-t">今日打卡 <small>生活 + 学习 全完成才算 ●</small></div>
+            <div class="meter"><span>生活</span><div class="bar"><i style="width:75%"></i></div><b>3/4</b></div>
+            <div class="meter" style="margin-bottom:0"><span>学习</span><div class="bar o"><i style="width:0%"></i></div><b>0/12</b></div>
+          </div>
+          <div class="card">
+            <div class="card-t">生活习惯 <small>必做 3 · 可选 1</small></div>
+            <div class="row"><span class="chk on"></span>⏰ 起床<span class="t">07:12</span></div>
+            <div class="row"><span class="chk on"></span>🪥 洗脸刷牙<span class="t">07:26</span></div>
+            <div class="row"><span class="chk on"></span>🏃 晨间锻炼<span class="t">07:45</span></div>
+            <div class="row"><span class="chk"></span>📖 睡前阅读<span class="opt">可选</span><span class="t">—</span></div>
+          </div>
+          <div class="card">
+            <div class="card-t">学习任务 <small>今日 12 项</small></div>
+            <div class="grid2">
+              <div class="task"><span class="pill">知识卡</span><div class="n">0<s>/10 张</s></div><div class="bar"><i style="width:0%"></i></div><div class="go">开始考核 →</div></div>
+              <div class="task"><span class="pill o">面试题</span><div class="n">0<s>/2 道</s></div><div class="bar o"><i style="width:0%"></i></div><div class="go">开始作答 →</div></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-t">本周节奏 <small>连续 16 天</small></div>
+            <div class="wk">
+              <div>11<i class="f"></i></div><div>12<i class="f"></i></div><div>13<i class="f"></i></div><div>14<i class="f"></i></div><div>15<i class="f"></i></div><div>16<i class="f"></i></div><div>17<i class="t"></i></div>
+            </div>
+            <p class="note" style="margin-top:9px">生活与学习全部完成 → ● 完整打卡</p>
+          </div>
+        </div>
+        <div class="tabbar"><div class="tab on"><em>🌅</em>今日</div><div class="tab"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>1.1 今日 · 进行中</b><br>双进度条 + 状态徽章，任一未完成即 ○</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>22:36</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body tight">
+          <div class="head"><div><h3>11月17日 周二</h3><p>今日份的知与行都完成了</p></div><span class="badge done">● 已打卡</span></div>
+          <div class="card" style="background:linear-gradient(135deg,#0F5E4D,#2AA181);color:#fff">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="font-size:32px">🎉</div>
+              <div style="flex:1"><div style="font-size:17px;font-weight:600">打卡成功 · 连续 16 天</div>
+              <div style="font-size:12px;opacity:.85;margin-top:2px">生活 4/4 · 知识卡 10/10 · 面试题 2/2</div></div>
+              <div style="text-align:center;font-size:11px;opacity:.85">累计<br><b style="font-size:19px">96</b>天</div>
+            </div>
+            <div class="bar" style="margin-top:13px;background:rgba(255,255,255,.28)"><i style="width:100%;background:#fff"></i></div>
+          </div>
+          <div class="card">
+            <div class="card-t">生活习惯 <small>已完成</small></div>
+            <div class="row"><span class="chk on"></span>⏰ 起床<span class="t">07:12</span></div>
+            <div class="row"><span class="chk on"></span>🪥 洗脸刷牙<span class="t">07:26</span></div>
+            <div class="row"><span class="chk on"></span>🏃 晨间锻炼<span class="t">07:45</span></div>
+            <div class="row"><span class="chk on"></span>📖 睡前阅读<span class="t">22:30</span></div>
+          </div>
+          <div class="card">
+            <div class="card-t">学习任务 <small>已完成</small></div>
+            <div class="grid2">
+              <div class="task" style="background:var(--brand-l);border-color:transparent"><span class="pill">知识卡</span><div class="n">10<s>/10 张</s></div><div class="note">记牢 7 · 模糊 2 · 忘了 1</div><div class="go">查看结果 →</div></div>
+              <div class="task" style="background:var(--accent-l);border-color:transparent"><span class="pill o">面试题</span><div class="n">2<s>/2 道</s></div><div class="note">掌握 1 · 需复习 1</div><div class="go" style="color:#C4591B">查看回顾 →</div></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-t">本周节奏 <small>7/7 完整</small></div>
+            <div class="wk">
+              <div>11<i class="f"></i></div><div>12<i class="f"></i></div><div>13<i class="f"></i></div><div>14<i class="f"></i></div><div>15<i class="f"></i></div><div>16<i class="f"></i></div><div>17<i class="f"></i></div>
+            </div>
+            <p class="note" style="margin-top:9px">明日待复习 5 张 · 新卡 5 张</p>
+          </div>
+        </div>
+        <div class="tabbar"><div class="tab on"><em>🌅</em>今日</div><div class="tab"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>1.2 今日 · 已完成</b><br>庆祝态横幅置顶，清单转只读</figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ 用户端 · 学习 ============ -->
+  <h2 class="sec">2. 学习模块 <em>每日抽卡 → 翻卡背诵 → 三档自评 → 结果</em></h2>
+  <div class="gallery">
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>9:43</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="head"><div><h3>今日学习</h3><p>学习完成 = 10 张卡 + 2 道题</p></div></div>
+          <div class="seg"><span class="on">知识卡</span><span>面试题</span></div>
+          <div class="card">
+            <div class="card-t">今日 10 张 <small>到期复习优先</small></div>
+            <div class="legend" style="margin-bottom:4px"><span><i class="dot t"></i>复习 4</span><span><i class="dot f"></i>新卡 6</span></div>
+            <div class="list"><span class="pill o">复习</span><div>HashMap 的 put 流程？<div class="note">Java · 集合 · 第 2 轮</div></div><span class="arr">›</span></div>
+            <div class="list"><span class="pill o">复习</span><div>线程池的 7 个核心参数？<div class="note">Java · 并发 · 第 3 轮</div></div><span class="arr">›</span></div>
+            <div class="list"><span class="pill">新卡</span><div>RAG 解决了什么问题？<div class="note">AI 产品 · 应用</div></div><span class="arr">›</span></div>
+            <div class="list"><span class="pill">新卡</span><div>Few-shot 提示指什么？<div class="note">AI 产品 · 使用</div></div><span class="arr">›</span></div>
+            <div class="list"><span class="pill g">+6</span><div style="color:var(--ink3)">其余 6 张待考核…</div><span class="arr">›</span></div>
+          </div>
+          <div class="btn big">开始考核</div>
+          <p class="note" style="text-align:center">考核中可中途退出，已完成卡片进度保留</p>
+        </div>
+        <div class="tabbar"><div class="tab"><em>🌅</em>今日</div><div class="tab on"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>2.1 学习 · 知识卡列表</b><br>Segmented 切换知识卡 / 面试题</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>9:45</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="topnav"><span>‹</span><span>知识卡考核</span><span class="p">3 / 10</span></div>
+          <div class="bar" style="margin-bottom:2px"><i style="width:30%"></i></div>
+          <div class="flip">
+            <div class="tagrow"><span class="pill o">复习 · 第 2 轮</span><span class="pill g">Java · 集合</span></div>
+            <div class="lbl">问题</div>
+            <div class="q">HashMap 在 JDK 1.8 中的 put 流程是怎样的？</div>
+            <div class="hint">👆 先在心里回答，再点击下方看答案</div>
+          </div>
+          <div style="display:flex;gap:10px">
+            <div class="btn line" style="flex:1">跳过</div>
+            <div class="btn" style="flex:2">显示答案</div>
+          </div>
+        </div>
+      </div></div></div>
+      <figcaption class="cap"><b>2.2 考核 · 正面回忆</b><br>全屏沉浸流程页，无 TabBar 干扰</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>9:46</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="topnav"><span>‹</span><span>知识卡考核</span><span class="p">3 / 10</span></div>
+          <div class="flip" style="padding:20px">
+            <div class="tagrow"><span class="pill o">复习 · 第 2 轮</span><span class="pill g">Java · 集合</span></div>
+            <div class="lbl">问题</div>
+            <div style="font-size:15px;font-weight:600;line-height:1.5">HashMap 的 put 流程？</div>
+            <div class="lbl" style="margin-top:15px">答案</div>
+            <div class="a">① 计算 key 的 hash（高 16 位异或低 16 位）；② 定位桶下标 (n-1) & hash；③ 桶为空直接放入；④ 冲突时判断链表/红黑树，链表长度 ≥8 且表长 ≥64 转红黑树；⑤ key 相同则覆盖旧值；⑥ size 超过阈值扩容为 2 倍并 rehash。</div>
+          </div>
+          <div class="note" style="text-align:center">自评会决定这张卡的下次复习间隔</div>
+          <div class="grade"><div class="g-bad">忘了</div><div class="g-mid">模糊</div><div class="g-ok">记牢</div></div>
+        </div>
+      </div></div></div>
+      <figcaption class="cap"><b>2.3 考核 · 翻面自评</b><br>三档对应 #E25C4D / #E9A23B / #17A27A</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>9:58</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="head"><div><h3>本次考核完成</h3><p>10 张 · 用时 13 分 20 秒</p></div><span class="badge done">学习 +1</span></div>
+          <div class="card">
+            <div class="ring"><div><span><b>70%</b><s>掌握率</s></span></div></div>
+            <div class="grid3">
+              <div class="stat"><b style="color:var(--ok)">7</b><s>记牢</s></div>
+              <div class="stat"><b style="color:var(--mid)">2</b><s>模糊</s></div>
+              <div class="stat"><b style="color:var(--bad)">1</b><s>忘了</s></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-t">明日待复习 <small>按间隔重复自动排期</small></div>
+            <div class="row"><span class="pill r">忘了</span>HashMap put 流程<span class="t">间隔重置</span></div>
+            <div class="row"><span class="pill o">模糊</span>线程池 7 参数<span class="t">间隔不变</span></div>
+            <div class="row"><span class="pill g">记牢 ×7</span>间隔 ×2<span class="t">3 张 4 天后</span></div>
+          </div>
+          <div class="btn big">完成</div>
+        </div>
+        <div class="tabbar"><div class="tab"><em>🌅</em>今日</div><div class="tab on"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>2.4 考核结果</b><br>掌握率环 + 三档分布 + 排期说明</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:04</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="head"><div><h3>今日面试题</h3><p>每日 2 道 · Java / AI 产品轮换</p></div><span class="badge half">1/2</span></div>
+          <div class="seg"><span>知识卡</span><span class="on">面试题</span></div>
+          <div class="qa">
+            <div style="display:flex;gap:7px;margin-bottom:8px"><span class="pill">Java · 并发</span><span class="pill g">中等</span></div>
+            <div class="q">为什么 ConcurrentHashMap 在 JDK 1.8 放弃了分段锁？</div>
+            <div class="ans">分段锁把锁粒度固定在 Segment 数量上，高并发写不同桶也会争用同一把锁；1.8 改为 Node 数组 + 链表/红黑树，用 CAS 处理空桶、synchronized 锁住单条链表头，锁粒度细化到桶级别，并发写吞吐显著提升，同时 size 统计改用 CounterCell 分散计数。</div>
+            <div class="mini"><div style="background:var(--brand-l);color:var(--brand-d)">已掌握</div><div style="background:#FDECEA;color:var(--bad)">还需复习</div></div>
+          </div>
+          <div class="qa">
+            <div style="display:flex;gap:7px;margin-bottom:8px"><span class="pill o">AI 产品 · 表达</span><span class="pill g">开放题</span></div>
+            <div class="q">如何向非技术同事解释大模型的「幻觉」？</div>
+            <div style="font-size:13px;color:var(--ink4);margin-top:10px">参考答案未展开 · 点击「显示答案」</div>
+            <div class="btn ghost" style="height:40px;margin-top:11px;font-size:14px">显示答案</div>
+          </div>
+          <div class="card">
+            <div class="card-t">今日进度 <small>1/2 道</small></div>
+            <div class="meter" style="margin-bottom:0"><span>面试题</span><div class="bar o"><i style="width:50%"></i></div><b>50%</b></div>
+            <p class="note" style="margin-top:10px">两题全部自评后学习进度 +1，与知识卡合并判定今日打卡。</p>
+          </div>
+        </div>
+        <div class="tabbar"><div class="tab"><em>🌅</em>今日</div><div class="tab on"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>2.5 每日面试题</b><br>题干 → 答案折叠 → 两档自评，未掌握进复习池</figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ 日历 ============ -->
+  <h2 class="sec">3. 日历页 <em>月视图打卡标记 + 单日回看</em></h2>
+  <div class="gallery">
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:06</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="head"><div><h3>日历</h3><p>看看自己坚持了多久</p></div></div>
+          <div class="grid3">
+            <div class="stat"><b>15</b><s>本月打卡</s></div><div class="stat"><b style="color:var(--accent)">16</b><s>当前连击</s></div><div class="stat"><b>96</b><s>累计天数</s></div>
+          </div>
+          <div class="card">
+            <div class="card-t"><span>‹</span>2026 年 11 月<small>›</small></div>
+            <div class="cal">
+              <span class="w">日</span><span class="w">一</span><span class="w">二</span><span class="w">三</span><span class="w">四</span><span class="w">五</span><span class="w">六</span>
+              <div class="d half">1<i>◐</i></div><div class="d full">2<i>●</i></div><div class="d full">3<i>●</i></div><div class="d full">4<i>●</i></div><div class="d full">5<i>●</i></div><div class="d full">6<i>●</i></div><div class="d full">7<i>●</i></div>
+              <div class="d full">8<i>●</i></div><div class="d full">9<i>●</i></div><div class="d full">10<i>●</i></div><div class="d full">11<i>●</i></div><div class="d full">12<i>●</i></div><div class="d full">13<i>●</i></div><div class="d full">14<i>●</i></div>
+              <div class="d full">15<i>●</i></div><div class="d full">16<i>●</i></div><div class="d today">17</div><div class="d future">18</div><div class="d future">19</div><div class="d future">20</div><div class="d future">21</div>
+              <div class="d future">22</div><div class="d future">23</div><div class="d future">24</div><div class="d future">25</div><div class="d future">26</div><div class="d future">27</div><div class="d future">28</div>
+              <div class="d future">29</div><div class="d future">30</div><div class="d blank"></div><div class="d blank"></div><div class="d blank"></div><div class="d blank"></div><div class="d blank"></div>
+            </div>
+            <div class="legend" style="margin-top:14px">
+              <span><i class="dot f"></i>完整打卡</span><span><i class="dot h"></i>半打卡</span>
+              <span><i class="dot n"></i>未打卡</span><span><i class="dot t"></i>今天</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-t">本月小结 <small>已过 17 天</small></div>
+            <div class="meter"><span>完整</span><div class="bar"><i style="width:88%"></i></div><b>15</b></div>
+            <div class="meter"><span>半打卡</span><div class="bar o"><i style="width:6%"></i></div><b>1</b></div>
+            <div class="meter" style="margin-bottom:0"><span>进行中</span><div class="bar"><i style="width:6%;background:var(--ink4)"></i></div><b>1</b></div>
+          </div>
+          <p class="note" style="text-align:center">点任意日期 → 查看当日明细</p>
+        </div>
+        <div class="tabbar"><div class="tab"><em>🌅</em>今日</div><div class="tab"><em>📚</em>学习</div><div class="tab on"><em>📅</em>日历</div><div class="tab"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>3.1 日历</b><br>11 月真实排布（11-01 为周日，今日 11-17）</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:07</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body" style="filter:saturate(.6)">
+          <div class="head"><div><h3>日历</h3><p>2026 年 11 月</p></div></div>
+          <div class="card">
+            <div class="cal">
+              <span class="w">日</span><span class="w">一</span><span class="w">二</span><span class="w">三</span><span class="w">四</span><span class="w">五</span><span class="w">六</span>
+              <div class="d half">1</div><div class="d full">2</div><div class="d full">3</div><div class="d full">4</div><div class="d full">5</div><div class="d full">6</div><div class="d full">7</div>
+              <div class="d full">8</div><div class="d full">9</div><div class="d full">10</div><div class="d full">11</div><div class="d full">12</div><div class="d full">13</div><div class="d full">14</div>
+            </div>
+          </div>
+        </div>
+        <div class="mask"></div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="head"><div><h3 style="font-size:19px">11月14日 周六</h3><p>业务日 04:00 — 次日 04:00</p></div><span class="badge done">● 完整打卡</span></div>
+          <div class="card" style="box-shadow:none;border:1px solid var(--line)">
+            <div class="card-t">生活习惯 4/4</div>
+            <div class="row"><span class="chk on"></span>⏰ 起床<span class="t">06:58</span></div>
+            <div class="row"><span class="chk on"></span>🪥 洗脸刷牙<span class="t">07:10</span></div>
+            <div class="row"><span class="chk on"></span>🏃 晨间锻炼<span class="t">07:40</span></div>
+            <div class="row"><span class="chk on"></span>📖 睡前阅读<span class="t">23:05</span></div>
+          </div>
+          <div class="card" style="box-shadow:none;border:1px solid var(--line)">
+            <div class="card-t">学习任务 12/12</div>
+            <div class="meter"><span>知识卡</span><div class="bar"><i style="width:100%"></i></div><b>10/10</b></div>
+            <div class="meter" style="margin-bottom:0"><span>掌握率</span><div class="bar"><i style="width:80%"></i></div><b>80%</b></div>
+            <div class="meter" style="margin:10px 0 0"><span>面试题</span><div class="bar o"><i style="width:100%"></i></div><b>2/2</b></div>
+          </div>
+          <div class="btn line" style="height:44px">关闭</div>
+        </div>
+      </div></div></div>
+      <figcaption class="cap"><b>3.2 单日详情抽屉</b><br>历史日只读展示，不可回改</figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ 我的 / 配置 / 安装 ============ -->
+  <h2 class="sec">4. 我的 · 配置 · PWA 安装 <em>习惯项管理、学习量配置、iOS 安装引导</em></h2>
+  <div class="gallery">
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:09</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body">
+          <div class="me"><div class="av">🧑‍💻</div><div><b>延波</b><p>加入 128 天 · 已打卡 96 天</p></div><span class="rb">USER</span></div>
+          <div class="grid4">
+            <div class="stat"><b>96</b><s>累计打卡</s></div><div class="stat"><b style="color:var(--accent)">16</b><s>当前连击</s></div>
+            <div class="stat"><b>21</b><s>最长连击</s></div><div class="stat"><b>93%</b><s>本月完成率</s></div>
+          </div>
+          <div class="card">
+            <div class="card-t">内容与规则</div>
+            <div class="list">🗓 习惯项管理<span class="ft">4 项</span><span class="arr">›</span></div>
+            <div class="list">🎯 学习配置<span class="ft">题 2 · 卡 10</span><span class="arr">›</span></div>
+            <div class="list">⏰ 每日重置时间<span class="ft">04:00</span><span class="arr">›</span></div>
+            <div class="list">🔔 提醒设置<span class="pill g">M2</span><span class="arr">›</span></div>
+          </div>
+          <div class="card">
+            <div class="card-t">其他</div>
+            <div class="list">🛠 管理入口<span class="pill o">ADMIN</span><span class="arr">›</span></div>
+            <div class="list">📊 数据统计<span class="pill g">M2</span><span class="arr">›</span></div>
+            <div class="list">📱 安装到主屏幕<span class="ft">未安装</span><span class="arr">›</span></div>
+            <div class="list">ℹ️ 关于知行<span class="ft">v0.1</span><span class="arr">›</span></div>
+          </div>
+        </div>
+        <div class="tabbar"><div class="tab"><em>🌅</em>今日</div><div class="tab"><em>📚</em>学习</div><div class="tab"><em>📅</em>日历</div><div class="tab on"><em>👤</em>我的</div></div>
+      </div></div></div>
+      <figcaption class="cap"><b>4.1 我的</b><br>ADMIN 账号额外出现「管理入口」</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:10</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body" style="filter:saturate(.6)">
+          <div class="head"><div><h3>我的</h3></div></div>
+          <div class="grid4"><div class="stat"><b>96</b><s>累计</s></div><div class="stat"><b>16</b><s>连击</s></div><div class="stat"><b>21</b><s>最长</s></div><div class="stat"><b>93%</b><s>完成率</s></div></div>
+          <div class="card"><div class="card-t">内容与规则</div><div class="list">🗓 习惯项管理<span class="arr">›</span></div><div class="list">🎯 学习配置<span class="arr">›</span></div></div>
+        </div>
+        <div class="mask"></div>
+        <div class="sheet" style="max-height:74%">
+          <div class="grab"></div>
+          <div class="head" style="padding:0"><div><h3 style="font-size:19px">习惯与学习配置</h3></div><span class="btn sm" style="height:32px;padding:0 12px;font-size:13px;border-radius:9px">保存</span></div>
+          <div class="card" style="box-shadow:none;border:1px solid var(--line)">
+            <div class="card-t">习惯项 <small>必做项参与打卡判定</small></div>
+            <div class="row"><span style="color:var(--ink4)">⠿</span>⏰ 起床<div class="sw2 on" style="margin-left:auto"></div></div>
+            <div class="row"><span style="color:var(--ink4)">⠿</span>🪥 洗脸刷牙<div class="sw2 on" style="margin-left:auto"></div></div>
+            <div class="row"><span style="color:var(--ink4)">⠿</span>🏃 晨间锻炼<div class="sw2 on" style="margin-left:auto"></div></div>
+            <div class="row"><span style="color:var(--ink4)">⠿</span>📖 睡前阅读<div class="sw2" style="margin-left:auto"></div></div>
+            <div class="btn ghost" style="height:40px;margin-top:11px;font-size:14px">＋ 新增习惯项</div>
+          </div>
+          <div class="card" style="box-shadow:none;border:1px solid var(--line)">
+            <div class="card-t">学习配置</div>
+            <div class="fld"><span class="k">每日面试题</span><div class="stp"><i>−</i><b>2 道</b><i>＋</i></div></div>
+            <div class="fld"><span class="k">每日知识卡</span><div class="stp"><i>−</i><b>10 张</b><i>＋</i></div></div>
+            <div class="fld"><span class="k">重置时间</span><span class="inp">04:00（凌晨）</span></div>
+            <p class="note">卡池抽卡规则：到期复习卡优先，不足时用新卡补足至设定张数。</p>
+          </div>
+        </div>
+      </div></div></div>
+      <figcaption class="cap"><b>4.2 习惯 / 学习配置</b><br>拖拽排序 + 必做开关 + 数量步进器</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slot"><div class="phone"><div class="screen">
+        <div class="island"></div><div class="sb"><span>10:11</span><i>▮▮ ▮▮ ⌁</i></div>
+        <div class="body" style="filter:saturate(.55)">
+          <div class="head"><div><h3>11月17日 周二</h3><p>知行 · 网页版</p></div><span class="badge todo">○ 未打卡</span></div>
+          <div class="card"><div class="card-t">今日打卡</div><div class="meter"><span>生活</span><div class="bar"><i style="width:75%"></i></div><b>3/4</b></div><div class="meter" style="margin-bottom:0"><span>学习</span><div class="bar o"><i style="width:0%"></i></div><b>0/12</b></div></div>
+          <div class="card"><div class="card-t">生活习惯</div><div class="row"><span class="chk on"></span>⏰ 起床<span class="t">07:12</span></div><div class="row"><span class="chk"></span>🪥 洗脸刷牙<span class="t">—</span></div></div>
+        </div>
+        <div class="mask"></div>
+        <div class="bubble"><div class="arrow"></div>
+          <h4>把知行装进主屏幕</h4>
+          <p style="font-size:13px;color:var(--ink2)">iOS 无法弹出系统安装提示，请手动添加一次：</p>
+          <ol><li>点 Safari 底部分享 <b>⎋</b></li><li>选「添加到主屏幕」</li><li>完成，图标像 App 一样打开</li></ol>
+          <div class="note" style="margin-top:10px">安装后额外获得：独立全屏、离线可用、打卡提醒推送（iOS 16.4+）。</div>
+          <div class="fx"><div class="btn line" style="height:40px;font-size:14px;flex:1">稍后</div><div class="btn" style="height:40px;font-size:14px;flex:1">知道了</div></div>
+        </div>
+      </div></div></div>
+      <figcaption class="cap"><b>4.3 PWA 安装引导</b><br>iOS 自绘引导浮层，安装成功后不再展示</figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ 管理端 ============ -->
+  <h2 class="sec">5. 管理端 <em>/admin · 仅 ADMIN · 桌面优先，iPhone 上表格降级为卡片</em></h2>
+  <p class="desc">管理端是「学习数据后续补充」的落地入口：题库、知识库、用户列表、默认时间安排模版。侧边栏深墨绿 + 主色高亮，与用户端同一套令牌。</p>
+  <div class="gallery">
+
+    <figure>
+      <div class="slotd"><div class="desk">
+        <div class="side">
+          <div class="logo">知行</div><div class="sub">管理端 · v0.1</div>
+          <a class="on">▤ 题库管理</a><a>▦ 知识库管理</a><a>◉ 用户列表</a><a>◷ 默认时间安排模版</a>
+          <div class="who">admin<br>角色 ADMIN · 初始密码已修改<br>退出登录</div>
+        </div>
+        <div class="main">
+          <div class="crumb"><h3>题库管理</h3><div class="r"><span>面试题 · 共 428 道</span><div class="btn sm line">批量导入</div><div class="btn sm">＋ 新增题目</div></div></div>
+          <div class="filters">
+            <span class="sel on">全部方向</span><span class="sel">Java</span><span class="sel">AI 产品</span>
+            <span class="sel">分类：全部 ▾</span><span class="sel">难度：全部 ▾</span><span class="sel">状态：启用 ▾</span>
+            <span class="srch">搜索题干关键字…</span>
+          </div>
+          <table>
+            <tr><th style="width:44%">题干</th><th>方向</th><th>分类</th><th>难度</th><th>使用次数</th><th>状态</th><th style="width:96px">操作</th></tr>
+            <tr><td><b>为什么 ConcurrentHashMap 在 JDK 1.8 放弃了分段锁？</b></td><td><span class="pill">Java</span></td><td>并发</td><td>中等</td><td>12</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>HashMap 的 put 流程与扩容机制？</b></td><td><span class="pill">Java</span></td><td>集合</td><td>基础</td><td>20</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>一次 SQL 查询走了哪些优化器步骤？</b></td><td><span class="pill">Java</span></td><td>MySQL</td><td>中等</td><td>7</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>如何向非技术同事解释大模型的「幻觉」？</b></td><td><span class="pill o">AI 产品</span></td><td>表达</td><td>开放</td><td>3</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>RAG 与微调分别适合什么场景？</b></td><td><span class="pill o">AI 产品</span></td><td>应用</td><td>中等</td><td>5</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>Prompt 中的 Few-shot 指什么？</b></td><td><span class="pill o">AI 产品</span></td><td>使用</td><td>基础</td><td>9</td><td>已停用</td><td><span class="op">编辑</span><span class="op">启用</span></td></tr>
+          </table>
+          <div class="pager">共 428 条<i>‹</i><i class="on">1</i><i>2</i><i>3</i><i>…</i><i>72</i><i>›</i></div>
+        </div>
+      </div></div>
+      <figcaption class="cap"><b>5.1 题库管理</b><br>方向 Java / AI 产品筛选 + 批量导入 + 启停</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slotd"><div class="desk">
+        <div class="side">
+          <div class="logo">知行</div><div class="sub">管理端 · v0.1</div>
+          <a>▤ 题库管理</a><a class="on">▦ 知识库管理</a><a>◉ 用户列表</a><a>◷ 默认时间安排模版</a>
+          <div class="who">admin<br>角色 ADMIN<br>退出登录</div>
+        </div>
+        <div class="main">
+          <div class="crumb"><h3>知识库管理</h3><div class="r"><span>卡组 6 · 知识卡 214</span><div class="btn sm line">导入校验预览</div><div class="btn sm">＋ 新增知识卡</div></div></div>
+          <div class="filters">
+            <span class="sel on">全部卡组</span><span class="sel">Java · 集合（42）</span><span class="sel">Java · 并发（38）</span>
+            <span class="sel">Java · JVM（25）</span><span class="sel">AI 产品 · 基础（51）</span><span class="sel">AI 产品 · 使用（58）</span>
+            <span class="srch">搜索正反面…</span>
+          </div>
+          <table>
+            <tr><th style="width:26%">正面（问题）</th><th style="width:36%">背面（答案）</th><th>卡组</th><th>标签</th><th>复习人数</th><th>状态</th><th style="width:96px">操作</th></tr>
+            <tr><td><b>HashMap 的 put 流程？</b></td><td>hash 扰动 → 定位桶 → 空桶直接放 / 冲突挂链或树 → 覆盖同 key → 超阈值扩容 rehash</td><td>Java · 集合</td><td>高频</td><td>12</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>线程池的 7 个核心参数？</b></td><td>corePoolSize、maximumPoolSize、keepAliveTime、单位、workQueue、线程工厂、拒绝策略</td><td>Java · 并发</td><td>高频</td><td>9</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>什么是 Token？</b></td><td>模型处理文本的最小单位，按词/子词切分，计费与上下文长度均以 Token 计</td><td>AI 产品 · 基础</td><td>概念</td><td>6</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>Temperature 参数的作用？</b></td><td>控制采样随机性，越低越确定、越高越发散，事实类问答建议 ≤0.3</td><td>AI 产品 · 使用</td><td>实操</td><td>4</td><td>启用</td><td><span class="op">编辑</span><span class="op del">停用</span></td></tr>
+            <tr><td><b>为什么需要向量数据库？</b></td><td>存储 Embedding 并提供相似度检索，是 RAG 召回环节的基础设施</td><td>AI 产品 · 应用</td><td>架构</td><td>3</td><td>已停用</td><td><span class="op">编辑</span><span class="op">启用</span></td></tr>
+          </table>
+          <div class="panel">
+            <h5>导入校验预览 <small>CSV / JSON · 同卡组同正面视为重复</small></h5>
+            <div class="filters" style="gap:8px"><span class="pill">文件 ai-basic-cards.csv</span><span class="pill">总 60 行</span><span class="pill">可导入 57</span><span class="pill r">失败 3</span><div class="btn sm" style="margin-left:auto">确认入库</div></div>
+            <table style="margin-top:11px;box-shadow:none;border:1px solid var(--line)">
+              <tr><th style="width:70px">行号</th><th style="width:110px">结果</th><th>原因</th></tr>
+              <tr><td>12</td><td><span class="pill r">重复</span></td><td>卡组「AI 产品 · 基础」下已存在相同正面「什么是 Token？」</td></tr>
+              <tr><td>31</td><td><span class="pill r">缺字段</span></td><td>背面为空</td></tr>
+            </table>
+          </div>
+        </div>
+      </div></div>
+      <figcaption class="cap"><b>5.2 知识库管理</b><br>卡组维度筛选 + 卡片表格 + 导入校验预览</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slotd"><div class="desk">
+        <div class="side">
+          <div class="logo">知行</div><div class="sub">管理端 · v0.1</div>
+          <a>▤ 题库管理</a><a>▦ 知识库管理</a><a class="on">◉ 用户列表</a><a>◷ 默认时间安排模版</a>
+          <div class="who">admin<br>角色 ADMIN<br>退出登录</div>
+        </div>
+        <div class="main">
+          <div class="crumb"><h3>用户列表</h3><div class="r"><span>共 14 人 · 启用 13</span><span class="sel">最近 30 天 ▾</span><div class="btn sm line">导出</div></div></div>
+          <div class="grid4" style="gap:12px">
+            <div class="panel" style="text-align:center"><b style="font-size:22px;display:block">14</b><s style="font-size:12px;color:var(--ink3)">注册用户</s></div>
+            <div class="panel" style="text-align:center"><b style="font-size:22px;display:block;color:var(--brand)">9</b><s style="font-size:12px;color:var(--ink3)">今日已完整打卡</s></div>
+            <div class="panel" style="text-align:center"><b style="font-size:22px;display:block;color:var(--accent)">3</b><s style="font-size:12px;color:var(--ink3)">今日半打卡</s></div>
+            <div class="panel" style="text-align:center"><b style="font-size:22px;display:block">64%</b><s style="font-size:12px;color:var(--ink3)">昨日活跃率</s></div>
+          </div>
+          <table>
+            <tr><th style="width:120px">用户</th><th>角色</th><th>注册时间</th><th>累计打卡</th><th>当前连击</th><th>本月完成率</th><th>卡池进度</th><th>状态</th><th style="width:132px">操作</th></tr>
+            <tr><td><b>admin</b></td><td><span class="pill o">ADMIN</span></td><td>2026-11-01</td><td>17</td><td>16</td><td>93%</td><td>已学卡 96 / 214</td><td>正常</td><td><span class="op">详情</span><span class="op">重置配置</span></td></tr>
+            <tr><td><b>yanbo</b></td><td>USER</td><td>2026-11-03</td><td>128</td><td>16</td><td>88%</td><td>已学卡 168 / 214</td><td>正常</td><td><span class="op">详情</span><span class="op">重置配置</span></td></tr>
+            <tr><td><b>lingyun</b></td><td>USER</td><td>2026-11-06</td><td>42</td><td>4</td><td>70%</td><td>已学卡 61 / 214</td><td>正常</td><td><span class="op">详情</span><span class="op del">禁用</span></td></tr>
+            <tr><td><b>zhaoqi</b></td><td>USER</td><td>2026-11-09</td><td>9</td><td>0</td><td>41%</td><td>已学卡 12 / 214</td><td>正常</td><td><span class="op">详情</span><span class="op del">禁用</span></td></tr>
+            <tr><td><b>tester01</b></td><td>USER</td><td>2026-11-12</td><td>2</td><td>0</td><td>12%</td><td>已学卡 3 / 214</td><td><span class="pill g">已禁用</span></td><td><span class="op">启用</span></td></tr>
+          </table>
+          <div class="panel">
+            <h5>用户详情抽屉（点击行内「详情」） <small>只读</small></h5>
+            <div class="filters" style="gap:8px"><span class="sel">yanbo · 近 30 天日历缩略</span><span class="pill">完整 24</span><span class="pill o">半打卡 3</span><span class="pill r">漏打 3</span><span class="sel">学习量 M2 / N10</span><span class="sel">重置 04:00</span></div>
+          </div>
+        </div>
+      </div></div>
+      <figcaption class="cap"><b>5.3 用户列表</b><br>打卡与卡池进度概览，支持禁用 / 重置学习配置</figcaption>
+    </figure>
+
+    <figure>
+      <div class="slotd"><div class="desk">
+        <div class="side">
+          <div class="logo">知行</div><div class="sub">管理端 · v0.1</div>
+          <a>▤ 题库管理</a><a>▦ 知识库管理</a><a>◉ 用户列表</a><a class="on">◷ 默认时间安排模版</a>
+          <div class="who">admin<br>角色 ADMIN<br>退出登录</div>
+        </div>
+        <div class="main">
+          <div class="crumb"><h3>默认时间安排模版</h3><div class="r"><span>新用户注册时套用</span><div class="btn sm line">＋ 新建模版</div><div class="btn sm">保存修改</div></div></div>
+          <div class="filters"><span class="sel on">晨间标准版（默认）</span><span class="sel">备考冲刺版</span><span class="sel">晚睡友好版</span></div>
+          <div style="display:flex;gap:13px">
+            <div class="panel" style="flex:1.35">
+              <h5>默认习惯清单 <small>⠿ 拖拽排序 · 勾选必做才参与打卡</small></h5>
+              <div class="fld"><span style="color:var(--ink4)">⠿</span><span class="inp" style="max-width:36px;text-align:center">⏰</span><span class="inp" style="max-width:200px">起床</span><span class="inp" style="max-width:110px">07:00</span><span class="sw2 on"></span><span class="op del">删除</span></div>
+              <div class="fld"><span style="color:var(--ink4)">⠿</span><span class="inp" style="max-width:36px;text-align:center">🪥</span><span class="inp" style="max-width:200px">洗脸刷牙</span><span class="inp" style="max-width:110px">07:15</span><span class="sw2 on"></span><span class="op del">删除</span></div>
+              <div class="fld"><span style="color:var(--ink4)">⠿</span><span class="inp" style="max-width:36px;text-align:center">🏃</span><span class="inp" style="max-width:200px">晨间锻炼</span><span class="inp" style="max-width:110px">07:30</span><span class="sw2 on"></span><span class="op del">删除</span></div>
+              <div class="fld"><span style="color:var(--ink4)">⠿</span><span class="inp" style="max-width:36px;text-align:center">📖</span><span class="inp" style="max-width:200px">睡前阅读</span><span class="inp" style="max-width:110px">22:30</span><span class="sw2"></span><span class="op del">删除</span></div>
+              <div class="btn sm line" style="width:132px;margin-top:11px">＋ 添加条目</div>
+            </div>
+            <div class="panel" style="flex:1">
+              <h5>默认学习量与规则</h5>
+              <div class="fld"><span class="k">每日面试题</span><div class="stp"><i>−</i><b>2 道</b><i>＋</i></div></div>
+              <div class="fld"><span class="k">每日知识卡</span><div class="stp"><i>−</i><b>10 张</b><i>＋</i></div></div>
+              <div class="fld"><span class="k">抽卡方向</span><span class="inp">Java 6 : AI 产品 4（比例）</span></div>
+              <div class="fld"><span class="k">每日重置</span><span class="inp">04:00</span></div>
+              <div class="fld"><span class="k">默认模版</span><div class="sw2 on"></div><span style="font-size:12px;color:var(--ink3)">注册时自动套用</span></div>
+              <div class="fld"><span class="k">状态</span><div class="sw2 on"></div><span style="font-size:12px;color:var(--ink3)">停用后不可被设为默认</span></div>
+            </div>
+          </div>
+          <p class="note">模版只影响<b>新注册用户</b>的 habit_item 与 user_setting 初始值；已有用户的数据不被覆盖（多套模版管理排期 M2）。</p>
+        </div>
+      </div></div>
+      <figcaption class="cap"><b>5.4 默认时间安排模版</b><br>习惯条目 + 默认学习量 + is_default 开关</figcaption>
+    </figure>
+  </div>
+
+  <!-- ============ 交互说明 ============ -->
+  <h2 class="sec">6. 交互与实现约定 <em>给开发的补充说明</em></h2>
+  <div class="tokens">
+    <div class="tcard">
+      <h4>关键交互</h4>
+      <p class="note" style="font-size:12.5px;line-height:1.9">
+      · 习惯勾选：点整行即完成，二次点击取消（当日 04:00 前）；完成有 200ms 打勾动效。<br>
+      · 翻卡：正面点击任意区域 = 「显示答案」，答案由下往上淡入，自评按钮固定在底部热区。<br>
+      · 自评：三档按钮高度 50pt、单手可及，误触可用顶部撤销。<br>
+      · 打卡判定：生活与学习任一边由未完成转完成时前端重新拉取状态；两边同时满足触发庆祝横幅与轻震动。<br>
+      · 日历：仅可点历史格，未来格与留白不可点；抽屉下滑关闭。</p>
+    </div>
+    <div class="tcard">
+      <h4>空态 / 异常态</h4>
+      <p class="note" style="font-size:12.5px;line-height:1.9">
+      · 卡池不足：提示「今日可学卡片不足 N 张，已抽取全部 M 张」，不阻塞打卡判定。<br>
+      · 未初始化：管理端未导入题库/卡组时，今日页学习入口置灰并提示联系管理员。<br>
+      · 离线：顶部出现橙色条「离线中，进度稍后同步」；写入进入本地队列，重连按序重放。<br>
+      · 漏打一天：不做愧疚式提示，仅日历留白 + 连击重置为 0，文案「新的一天，重新开始」。<br>
+      · 半打卡：徽章橙色 ◐，文案「只差一步，另一边还没完成」。</p>
+    </div>
+    <div class="tcard">
+      <h4>PWA 与机型适配</h4>
+      <p class="note" style="font-size:12.5px;line-height:1.9">
+      · 视口：<code>viewport-fit=cover</code>，顶部 <code>env(safe-area-inset-top)</code>，TabBar <code>padding-bottom: env(safe-area-inset-bottom)</code>。<br>
+      · 高度：容器使用 <code>100dvh</code>，避免 Safari 工具栏收起时抖动。<br>
+      · 图标：主屏图标 180×180（apple-touch-icon，不透明）+ 192/512 与 maskable。<br>
+      · 桌面端：内容区最大宽 480px 居中，两侧留白；管理端最大 1200px。<br>
+      · 字号：表单输入 ≥16px，防 iOS 聚焦自动缩放。</p>
+    </div>
+    <div class="tcard">
+      <h4>本版待办</h4>
+      <p class="note" style="font-size:12.5px;line-height:1.9">
+      · 深色模式令牌与整套深色屏（v1.1）。<br>
+      · 提醒设置页、统计页（对应产品 M2）。<br>
+      · 打卡庆祝动效与音效规格（Lottie / CSS 待定）。<br>
+      · 图标体系确认：当前 TabBar 与习惯项使用 emoji 占位，正式版考虑 SF Symbols 风格线性图标。<br>
+      · 管理端 iPhone 窄屏版式（表格 → 卡片列表）单独立稿。</p>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:40px">本设计稿依据 <code>docs/产品设计文档.md</code> v0.2 生成 · 页面顺序对应文档 §3.2~§3.7 与 §4.2 · 静态原型，非最终实现</p>
+</div>
+</body>
+</html>

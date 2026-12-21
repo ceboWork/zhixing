@@ -1,0 +1,1390 @@
+{
+ "changes": [
+  {
+   "id": 1643,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo如何实现像本地方法一样调用远程方法的？"
+  },
+  {
+   "id": 1640,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是泛化调用？"
+  },
+  {
+   "id": 1639,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是Dubbo的优雅停机，怎么实现的？"
+  },
+  {
+   "id": 1636,
+   "from": "其他",
+   "to": "设备侧协议",
+   "title": "✅Dubbo支持哪些调用协议？"
+  },
+  {
+   "id": 1633,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo支持哪些序列化方式？"
+  },
+  {
+   "id": 1632,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅有用过Dubbo的异步调用吗？"
+  },
+  {
+   "id": 1631,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo的SPI和JDK的SPI有什么区别？"
+  },
+  {
+   "id": 1630,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo 支持哪些服务治理？"
+  },
+  {
+   "id": 1629,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo支持哪些负载均衡策略？"
+  },
+  {
+   "id": 1628,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo的服务调用的过程是什么样的？"
+  },
+  {
+   "id": 1626,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅为什么Dubbo不用JDK的SPI？"
+  },
+  {
+   "id": 1582,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是Nacos，主要用来作什么？"
+  },
+  {
+   "id": 1580,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Nacos如何实现的配置变化客户端可以感知到？"
+  },
+  {
+   "id": 1579,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Nacos能同时实现AP和CP的原理是什么？"
+  },
+  {
+   "id": 1578,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Nacos是AP的还是CP的？"
+  },
+  {
+   "id": 1577,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Nacos 2.x为什么新增了RPC的通信方式？"
+  },
+  {
+   "id": 1567,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper的典型应用场景有哪些？"
+  },
+  {
+   "id": 1563,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper集群中的角色有哪些？有什么区别？"
+  },
+  {
+   "id": 1562,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper是选举机制是怎样的？"
+  },
+  {
+   "id": 1561,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper是CP的还是AP的？"
+  },
+  {
+   "id": 1559,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是脑裂？如何解决？"
+  },
+  {
+   "id": 1558,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper的watch机制是如何工作的？"
+  },
+  {
+   "id": 1556,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper是如何保证创建的节点是唯一的？"
+  },
+  {
+   "id": 1555,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zookeeper的缺点有哪些？"
+  },
+  {
+   "id": 1552,
+   "from": "其他",
+   "to": "数据结构与算法",
+   "title": "✅什么是布隆过滤器，实现原理是什么？"
+  },
+  {
+   "id": 1549,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是读写分离？如何实现？"
+  },
+  {
+   "id": 1548,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅说下什么是p90，p95，P99？"
+  },
+  {
+   "id": 1546,
+   "from": "其他",
+   "to": "数据结构与算法",
+   "title": "✅布隆过滤器有什么缺点，如何解决？"
+  },
+  {
+   "id": 1544,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是冷备、热备，暖备？"
+  },
+  {
+   "id": 1542,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是压测，怎么做压测？"
+  },
+  {
+   "id": 1541,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是异地多活？"
+  },
+  {
+   "id": 1540,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是全链路压测？"
+  },
+  {
+   "id": 1539,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅压测如何避免影响线上用户？"
+  },
+  {
+   "id": 1537,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅单机压测到300QPS，10台就能抗住3000QPS吗？"
+  },
+  {
+   "id": 1534,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是预热？它有何作用？"
+  },
+  {
+   "id": 1528,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅漏桶和令牌桶有啥区别？"
+  },
+  {
+   "id": 1522,
+   "from": "其他",
+   "to": "数据结构与算法",
+   "title": "✅LRU 和 LFU 有啥区别？"
+  },
+  {
+   "id": 1520,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅分区和分表有什么区别？"
+  },
+  {
+   "id": 1519,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅分表字段如何选择？"
+  },
+  {
+   "id": 1517,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅分表后全局ID如何生成？"
+  },
+  {
+   "id": 1514,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是数据倾斜，会带来哪些问题？如何解决？"
+  },
+  {
+   "id": 1510,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅ShardingJDBC有哪些分片策略，你用的哪个？"
+  },
+  {
+   "id": 1508,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅ShardingJDBC 在查询的时候如果没有分表键，他怎么样？"
+  },
+  {
+   "id": 1503,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅xxl-job如何保证一任务只会触发一次？"
+  },
+  {
+   "id": 1502,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅为什么定时任务可以定时执行？"
+  },
+  {
+   "id": 1501,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Java中实现定时任务的几种方式"
+  },
+  {
+   "id": 1499,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是时间轮？"
+  },
+  {
+   "id": 1498,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅xxl-job 支持分片任务吗？实现原理是什么？"
+  },
+  {
+   "id": 1497,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅定时任务扫表的方案有什么缺点？"
+  },
+  {
+   "id": 1496,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅知道PowerJob吗，他和XXL-JOB有啥区别？"
+  },
+  {
+   "id": 1494,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅POI的如何做大文件的写入"
+  },
+  {
+   "id": 1491,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅如何理解领域驱动设计？"
+  },
+  {
+   "id": 1488,
+   "from": "其他",
+   "to": "虚拟电厂",
+   "title": "✅什么是聚合，什么是聚合根？"
+  },
+  {
+   "id": 1483,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Maven如何解决jar包冲突的问题？"
+  },
+  {
+   "id": 1482,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Maven能解决什么问题？为什么要用？"
+  },
+  {
+   "id": 1481,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Git和SVN有什么区别？"
+  },
+  {
+   "id": 1477,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Git的merge和rebase有什么区别？"
+  },
+  {
+   "id": 1461,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么说枚举是实现单例最好的方式？"
+  },
+  {
+   "id": 1439,
+   "from": "其他",
+   "to": "计算机网络",
+   "title": "✅介绍一下OSI七层模型？"
+  },
+  {
+   "id": 1428,
+   "from": "其他",
+   "to": "计算机网络",
+   "title": "✅Cookie，Session，Token的区别是什么？"
+  },
+  {
+   "id": 1420,
+   "from": "其他",
+   "to": "计算机网络",
+   "title": "✅什么是跨域访问问题，如何解决？"
+  },
+  {
+   "id": 1391,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅负载（Load）和CPU利用率之间有什么区别？"
+  },
+  {
+   "id": 1386,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅什么是Load（负载）？"
+  },
+  {
+   "id": 1381,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅你掌握哪些Linux常用命令？"
+  },
+  {
+   "id": 1378,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅GPU和CPU区别？为什么挖矿、大模型都用GPU？"
+  },
+  {
+   "id": 1373,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅给你一个文本文件，每一行包含一个 QQ号码，请用linux命令进行去重？"
+  },
+  {
+   "id": 1369,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅Linux下rm正在写入的文件会发生什么？"
+  },
+  {
+   "id": 1297,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅jstack命令的作用是什么？"
+  },
+  {
+   "id": 1295,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅jmap命令的作用是什么？"
+  },
+  {
+   "id": 1293,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅jstat命令的作用是什么？"
+  },
+  {
+   "id": 1288,
+   "from": "其他",
+   "to": "Redis",
+   "title": "✅2年985硕，直播业务，redis，kafka，"
+  },
+  {
+   "id": 1286,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅3年经验，2本，物流调度系统，mq，mysql"
+  },
+  {
+   "id": 1285,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅工作1年，大数据开发平台，seata贡献者"
+  },
+  {
+   "id": 1277,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅5年经验，流计算引擎、配置中心、流程编排、RPA"
+  },
+  {
+   "id": 1268,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅23年毕业，电商运营平台，mysql，mq，redis"
+  },
+  {
+   "id": 1253,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅怎么理解大模型？"
+  },
+  {
+   "id": 1252,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅大模型擅长做什么，不擅长做什么？"
+  },
+  {
+   "id": 1251,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅大模型产生幻觉的原因，如何解决？"
+  },
+  {
+   "id": 1249,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅你平时用过哪些AI工具？"
+  },
+  {
+   "id": 1247,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅对RAG了解吗？谈谈什么是RAG？"
+  },
+  {
+   "id": 1244,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是大模型的微调，和预训练有什么区别？"
+  },
+  {
+   "id": 1239,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅Java中的集合类有哪些？如何分类的？"
+  },
+  {
+   "id": 1238,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅什么是fail-fast？什么是fail-safe？"
+  },
+  {
+   "id": 1237,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅ArrayList的序列化是怎么实现的？"
+  },
+  {
+   "id": 1236,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅ArrayList、LinkedList与Vector的区别？"
+  },
+  {
+   "id": 1235,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅ArrayList的subList方法有什么需要注意的地方吗？"
+  },
+  {
+   "id": 1233,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap、Hashtable和ConcurrentHashMap的区别？"
+  },
+  {
+   "id": 1232,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap在get和put时经过哪些步骤？"
+  },
+  {
+   "id": 1231,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅为什么HashMap的默认负载因子设置成0.75"
+  },
+  {
+   "id": 1230,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap的容量设置多少合适？"
+  },
+  {
+   "id": 1229,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅为什么HashMap的Cap是2^n，如何保证？"
+  },
+  {
+   "id": 1228,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap是如何扩容的？"
+  },
+  {
+   "id": 1225,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap的hash方法是如何实现的？"
+  },
+  {
+   "id": 1223,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅HashMap的remove方法是如何实现的？"
+  },
+  {
+   "id": 1221,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅ConcurrentHashMap是如何保证fail-safe的？"
+  },
+  {
+   "id": 1215,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅为什么ConcurrentHashMap不允许null值？"
+  },
+  {
+   "id": 1213,
+   "from": "其他",
+   "to": "集合",
+   "title": "✅JDK1.8中HashMap有哪些改变？"
+  },
+  {
+   "id": 1207,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅简单介绍一下JIT优化技术？"
+  },
+  {
+   "id": 1204,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅新生代如果只有一个Eden+一个Survivor可以吗？"
+  },
+  {
+   "id": 1177,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅什么是方法区？是如何实现的？"
+  },
+  {
+   "id": 1164,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是safe point，有啥用？"
+  },
+  {
+   "id": 1163,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅什么是逃逸分析？"
+  },
+  {
+   "id": 1162,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅什么是AOT编译？和JIT有啥区别？"
+  },
+  {
+   "id": 1152,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么JDK  1.8要废弃永久代，改用元空间"
+  },
+  {
+   "id": 1095,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Zuul、Gateway和Nginx有什么区别？"
+  },
+  {
+   "id": 1094,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Ribbon和Nginx的区别是什么？"
+  },
+  {
+   "id": 1093,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Ribbon是怎么做负载均衡的？"
+  },
+  {
+   "id": 1091,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅LoadBalancer和Ribbon的区别是什么？为什么用他替代Ribbon？"
+  },
+  {
+   "id": 1089,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅OpenFeign 不支持了怎么办？"
+  },
+  {
+   "id": 1087,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Dubbo和Feign有什么区别？"
+  },
+  {
+   "id": 1086,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Eureka和Zookeeper有什么区别？"
+  },
+  {
+   "id": 1084,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是Eureka的自我保护模式？"
+  },
+  {
+   "id": 1083,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Feign 第一次调用为什么很慢？可能的原因是什么？"
+  },
+  {
+   "id": 1079,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅LoadBalancer支持哪些负载均衡策略？如何修改？"
+  },
+  {
+   "id": 1078,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Feign和OpenFeign 有什么区别？"
+  },
+  {
+   "id": 1077,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Feign 和 RestTemplate 有什么不同？"
+  },
+  {
+   "id": 1076,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅OpenFeign 是如何实现负载均衡的？"
+  },
+  {
+   "id": 1075,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Feign调用超时，会自动重试吗？如何设置？"
+  },
+  {
+   "id": 1074,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅OpenFeign如何处理超时？如何处理异常？如何记录客户端日志？"
+  },
+  {
+   "id": 1071,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅InnoDB和MyISAM有什么区别？"
+  },
+  {
+   "id": 1064,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅InnoDB支持哪几种行格式？"
+  },
+  {
+   "id": 1060,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅InnoDB如何解决脏读、不可重复读和幻读的？"
+  },
+  {
+   "id": 1056,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅Innodb的RR到底有没有解决幻读？"
+  },
+  {
+   "id": 1032,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅binlog、redolog和undolog区别？"
+  },
+  {
+   "id": 1013,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅什么是InnoDB的页分裂和页合并"
+  },
+  {
+   "id": 1009,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅执行计划中，key有值，还是很慢怎么办？"
+  },
+  {
+   "id": 981,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅什么情况会导致自增主键不连续？"
+  },
+  {
+   "id": 963,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅undolog会一直存在吗？什么时候删除？"
+  },
+  {
+   "id": 935,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅MyBatis与Hibernate有何不同？"
+  },
+  {
+   "id": 934,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis的优点有哪些？"
+  },
+  {
+   "id": 933,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis是如何实现字段映射的？"
+  },
+  {
+   "id": 931,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis插件的运行原理？"
+  },
+  {
+   "id": 930,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis的工作原理？"
+  },
+  {
+   "id": 928,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis用的什么连接池？"
+  },
+  {
+   "id": 927,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅Mybatis 是否支持延迟加载？实现原理是什么？"
+  },
+  {
+   "id": 926,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅使用MyBatis如何实现分页？"
+  },
+  {
+   "id": 922,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅MyBatis-Plus有什么用？"
+  },
+  {
+   "id": 921,
+   "from": "其他",
+   "to": "Spring",
+   "title": "✅MyBatis-Plus的分页原理是什么？"
+  },
+  {
+   "id": 894,
+   "from": "其他",
+   "to": "容器与云原生",
+   "title": "✅听说过ServiceMesh吗？是什么？"
+  },
+  {
+   "id": 880,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅什么是TCC，和2PC有什么区别？"
+  },
+  {
+   "id": 867,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Seata的实现原理是什么"
+  },
+  {
+   "id": 865,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅TCC的空回滚和悬挂是什么？如何解决？"
+  },
+  {
+   "id": 862,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅定时任务扫表的缺点有什么？"
+  },
+  {
+   "id": 858,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅TCC中，Confirm或者Cancel失败了怎么办？"
+  },
+  {
+   "id": 854,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Seata的AT模式的实现原理"
+  },
+  {
+   "id": 853,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Seata的AT模式和XA有什么区别？"
+  },
+  {
+   "id": 846,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅Seata的AT模式会不会出现脏读？为什么？"
+  },
+  {
+   "id": 758,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅如果让你实现一个RPC框架，会考虑用哪些技术解决哪些问题？"
+  },
+  {
+   "id": 722,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅一次RPC请求，客户端显示超时，但是服务端不超时，可能是什么原因？"
+  },
+  {
+   "id": 701,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅应用启动后前几分钟，Load、RT、CPU等飙高，如何定位，可能的原因是什么？"
+  },
+  {
+   "id": 673,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅第三方接口不稳定经常超时，如何处理三方接口异常不影响自己接口"
+  },
+  {
+   "id": 667,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅库存扣减、创建订单，如何拆成TCC？"
+  },
+  {
+   "id": 659,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅压测600没问题，上线后300就扛不住了，可能是什么原因？"
+  },
+  {
+   "id": 645,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅CPU飙高问题排查过程（1）"
+  },
+  {
+   "id": 642,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅CPU飙高问题排查过程（2）"
+  },
+  {
+   "id": 640,
+   "from": "其他",
+   "to": "操作系统",
+   "title": "✅Load飙高问题排查过程"
+  },
+  {
+   "id": 615,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅使用自定义注解+切面减少冗余代码，提升代码的鲁棒性"
+  },
+  {
+   "id": 603,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java和C++主要区别有哪些？各有哪些优缺点？"
+  },
+  {
+   "id": 600,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅接口和抽象类的区别，如何选择？"
+  },
+  {
+   "id": 597,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么不能用BigDecimal的equals方法做等值比较？"
+  },
+  {
+   "id": 595,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅BigDecimal(double)和BigDecimal(String)有什么区别？"
+  },
+  {
+   "id": 593,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅String、StringBuilder和StringBuffer的区别？"
+  },
+  {
+   "id": 591,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅String str=new String(\"hollis\")创建了几个对象？"
+  },
+  {
+   "id": 590,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅String a = \"ab\"; String b = \"a\" + \"b\"; a == b 吗？"
+  },
+  {
+   "id": 588,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅RPC接口返回中，使用基本类型还是包装类？"
+  },
+  {
+   "id": 587,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅常见的字符编码有哪些？有什么区别？"
+  },
+  {
+   "id": 584,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是泛型？有什么好处？"
+  },
+  {
+   "id": 583,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅泛型中K T V E ？ Object等分别代表什么含义。"
+  },
+  {
+   "id": 581,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅泛型中上下界限定符extends 和 super有什么区别？"
+  },
+  {
+   "id": 580,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是SPI，和API有啥区别"
+  },
+  {
+   "id": 579,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是反射机制？为什么反射慢？"
+  },
+  {
+   "id": 576,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java注解的作用是啥"
+  },
+  {
+   "id": 575,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是序列化与反序列化"
+  },
+  {
+   "id": 574,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java序列化的原理是啥"
+  },
+  {
+   "id": 573,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅你知道fastjson的反序列化漏洞吗"
+  },
+  {
+   "id": 571,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java中异常分哪两类，有什么区别？"
+  },
+  {
+   "id": 570,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅以下关于异常处理的代码有哪些问题"
+  },
+  {
+   "id": 569,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅finally中代码一定会执行吗？"
+  },
+  {
+   "id": 568,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java中的枚举有什么特点和好处"
+  },
+  {
+   "id": 565,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅什么是深拷贝和浅拷贝？"
+  },
+  {
+   "id": 564,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅现在JDK的最新版本是什么？"
+  },
+  {
+   "id": 562,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅JDK新版本中都有哪些新特性？"
+  },
+  {
+   "id": 557,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么JDK 9中把String的char[]改成了byte[]？"
+  },
+  {
+   "id": 550,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅try中return A，catch中return B，finally中return C，最终返回值是什么？"
+  },
+  {
+   "id": 549,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅final、finally、finalize有什么区别"
+  },
+  {
+   "id": 547,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么这段代码在JDK不同版本中结果不同"
+  },
+  {
+   "id": 546,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么Java中的main方法必须是public static void的？"
+  },
+  {
+   "id": 545,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅为什么不建议使用异常控制业务流程"
+  },
+  {
+   "id": 544,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅Java中的static都能用来修饰什么？"
+  },
+  {
+   "id": 540,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅BigDecimal和Long表示金额哪个更合适，怎么选择？"
+  },
+  {
+   "id": 539,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅JDK 9中对字符串的拼接做了什么优化？"
+  },
+  {
+   "id": 538,
+   "from": "其他",
+   "to": "Java基础",
+   "title": "✅反射与封装是否矛盾？如何解决反射破坏封装不安全的问题？"
+  },
+  {
+   "id": 504,
+   "from": "其他",
+   "to": "并发",
+   "title": "✅CountDownLatch、CyclicBarrier、Semaphore区别？"
+  },
+  {
+   "id": 454,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅订单号用了基因法之后，二次分表怎么办？"
+  },
+  {
+   "id": 452,
+   "from": "其他",
+   "to": "JVM",
+   "title": "✅日志打印导致CPU飙高问题排查"
+  },
+  {
+   "id": 447,
+   "from": "其他",
+   "to": "Redis",
+   "title": "✅ZSet为什么在数据量少的时候用ZipList，而在数据量大的时候转成SkipList？"
+  },
+  {
+   "id": 418,
+   "from": "其他",
+   "to": "数据结构与算法",
+   "title": "✅布隆过滤器无法删除的问题如何解决？"
+  },
+  {
+   "id": 417,
+   "from": "其他",
+   "to": "MySQL",
+   "title": "✅执行计划中的filtered的值有啥用？"
+  },
+  {
+   "id": 402,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是AI Agent？"
+  },
+  {
+   "id": 386,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是向量数据库？"
+  },
+  {
+   "id": 383,
+   "from": "其他",
+   "to": "架构设计",
+   "title": "✅配置中心的作用是什么？如何选型？"
+  },
+  {
+   "id": 378,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是ReAct Agent"
+  },
+  {
+   "id": 376,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅在Java项目中集成大模型，用什么框架？"
+  },
+  {
+   "id": 375,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是Agent Skill？"
+  },
+  {
+   "id": 372,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅对接大模型的API哪些参数了解么？"
+  },
+  {
+   "id": 368,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅你平时用过哪些AI Coding的工具吗？"
+  },
+  {
+   "id": 366,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是Vibe Coding（氛围编程）"
+  },
+  {
+   "id": 363,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅Vibe Coding该怎么做？"
+  },
+  {
+   "id": 362,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是Harness工程，和Prompt工程、Context工程有啥区别？"
+  },
+  {
+   "id": 361,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅Agent开发简历模板——应届生"
+  },
+  {
+   "id": 357,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅什么是Loop Engineering"
+  },
+  {
+   "id": 356,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅RAG为什么要做混合检索？"
+  },
+  {
+   "id": 353,
+   "from": "其他",
+   "to": "AI产品",
+   "title": "✅Spec Coding 与 Vibe Coding 的区别"
+  },
+  {
+   "id": 46,
+   "from": "表达",
+   "to": "AI产品",
+   "title": "给业务方设计 AI 功能时，如何界定人机分工？"
+  },
+  {
+   "id": 45,
+   "from": "表达",
+   "to": "AI产品",
+   "title": "如何向非技术同事解释大模型的幻觉？"
+  },
+  {
+   "id": 44,
+   "from": "应用",
+   "to": "AI产品",
+   "title": "如何评估一个 AI 功能是否值得做？"
+  },
+  {
+   "id": 43,
+   "from": "应用",
+   "to": "AI产品",
+   "title": "Agent 与普通对话应用的区别，核心组件有哪些？"
+  },
+  {
+   "id": 42,
+   "from": "应用",
+   "to": "AI产品",
+   "title": "RAG 与微调如何选择？"
+  },
+  {
+   "id": 41,
+   "from": "应用",
+   "to": "AI产品",
+   "title": "RAG 的完整链路与关键优化点？"
+  },
+  {
+   "id": 40,
+   "from": "使用",
+   "to": "AI产品",
+   "title": "流式输出（SSE）在 AI 产品中的价值与注意点？"
+  },
+  {
+   "id": 39,
+   "from": "使用",
+   "to": "AI产品",
+   "title": "Function Calling / 工具调用解决了什么问题？"
+  },
+  {
+   "id": 38,
+   "from": "使用",
+   "to": "AI产品",
+   "title": "写一个可靠 Prompt 的常用要素？"
+  },
+  {
+   "id": 37,
+   "from": "使用",
+   "to": "AI产品",
+   "title": "什么是 Few-shot 与 Zero-shot 提示？"
+  },
+  {
+   "id": 36,
+   "from": "基础",
+   "to": "AI产品",
+   "title": "多模态、Embedding 与向量检索的关系？"
+  },
+  {
+   "id": 35,
+   "from": "基础",
+   "to": "AI产品",
+   "title": "预训练、SFT、RLHF 分别做什么？"
+  },
+  {
+   "id": 34,
+   "from": "基础",
+   "to": "AI产品",
+   "title": "大模型为什么会产生幻觉，产品上如何抑制？"
+  },
+  {
+   "id": 33,
+   "from": "基础",
+   "to": "AI产品",
+   "title": "Temperature、Top-p 分别控制什么，如何选择？"
+  },
+  {
+   "id": 32,
+   "from": "基础",
+   "to": "AI产品",
+   "title": "什么是 Token，为什么它与成本和上下文长度相关？"
+  },
+  {
+   "id": 31,
+   "from": "分布式",
+   "to": "架构设计",
+   "title": "CAP 与 BASE，注册中心为何常选 AP？"
+  },
+  {
+   "id": 30,
+   "from": "分布式",
+   "to": "架构设计",
+   "title": "如何保证接口幂等？"
+  },
+  {
+   "id": 29,
+   "from": "网络",
+   "to": "计算机网络",
+   "title": "HTTPS 握手大致过程？"
+  }
+ ]
+}

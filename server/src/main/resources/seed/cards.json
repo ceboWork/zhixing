@@ -1,0 +1,85 @@
+[
+  {
+    "direction": "Java",
+    "name": "Java · 集合",
+    "description": "高频集合考点速记",
+    "cards": [
+      {"front": "HashMap 定位桶下标的公式是什么？", "back": "(n - 1) & hash，n 为 2 的幂时等价于取模且更快。", "tags": "高频"},
+      {"front": "HashMap 的 hash 扰动怎么做？", "back": "h ^ (h >>> 16)，让高 16 位参与下标计算，减少冲突。", "tags": "高频"},
+      {"front": "链表转红黑树的两个条件？", "back": "链表长度 ≥ 8 且数组长度 ≥ 64，否则只扩容不树化。", "tags": "高频"},
+      {"front": "HashMap 默认容量与负载因子？", "back": "16 与 0.75，阈值 12；构造容量会向上取 2 的幂。", "tags": "基础"},
+      {"front": "ArrayList 扩容规则？", "back": "新容量 = 旧容量 + 旧容量 >> 1（1.5 倍），用 Arrays.copyOf 迁移。", "tags": "基础"},
+      {"front": "ConcurrentHashMap 1.8 用什么保证线程安全？", "back": "空桶 CAS，非空桶 synchronized 锁链表头，扩容用多线程协助迁移。", "tags": "高频"}
+    ]
+  },
+  {
+    "direction": "Java",
+    "name": "Java · 并发",
+    "description": "线程池、锁与 JMM 速记",
+    "cards": [
+      {"front": "线程池执行流程四步？", "back": "核心线程 → 入队 → 非核心线程到 max → 拒绝策略。", "tags": "高频"},
+      {"front": "四种拒绝策略？", "back": "AbortPolicy 抛异常、CallerRunsPolicy 调用线程执行、DiscardPolicy 丢弃、DiscardOldestPolicy 丢队首。", "tags": "高频"},
+      {"front": "volatile 两个作用与一个局限？", "back": "可见性、禁止重排；不保证原子性。", "tags": "高频"},
+      {"front": "synchronized 锁升级路径？", "back": "无锁 → 偏向锁 → 轻量级锁（CAS + 自旋）→ 重量级锁。", "tags": "中等"},
+      {"front": "AQS 的两个核心组成？", "back": "volatile int state + CLH 双向等待队列。", "tags": "中等"},
+      {"front": "ThreadLocal 泄漏根因？", "back": "key 弱引用被回收后 value 仍强可达，长生命周期线程不清理。用完必须 remove。", "tags": "中等"},
+      {"front": "CAS 的三个问题？", "back": "ABA（用原子标记版本）、自旋开销、只能保证单变量原子性。", "tags": "基础"}
+    ]
+  },
+  {
+    "direction": "Java",
+    "name": "Java · JVM",
+    "description": "内存、GC 与类加载速记",
+    "cards": [
+      {"front": "JVM 线程私有的区域有哪些？", "back": "程序计数器、虚拟机栈、本地方法栈。", "tags": "基础"},
+      {"front": "判断对象可回收的方法？", "back": "可达性分析，引用计数无法处理循环引用。", "tags": "高频"},
+      {"front": "GC Roots 包含哪些？", "back": "栈中局部变量与参数、静态变量与常量、活跃线程、JNI 引用、锁持有对象。", "tags": "高频"},
+      {"front": "G1 的核心思想？", "back": "Region 化堆 + 按回收价值优先收集 + 可设停顿目标 MaxGCPauseMillis。", "tags": "中等"},
+      {"front": "双亲委派的顺序？", "back": "Application → Platform/Extension → Bootstrap，父加载不了才自己加载。", "tags": "中等"},
+      {"front": "打破双亲委派的三个典型场景？", "back": "SPI 线程上下文类加载器、Tomcat 应用隔离、OSGi。", "tags": "中等"}
+    ]
+  },
+  {
+    "direction": "Java",
+    "name": "Java · MySQL 与 Redis",
+    "description": "索引、事务与缓存速记",
+    "cards": [
+      {"front": "MySQL 默认隔离级别？", "back": "可重复读 RR，靠 MVCC + Next-Key Lock 抑制幻读。", "tags": "高频"},
+      {"front": "回表与覆盖索引？", "back": "二级索引取到主键再查聚簇索引为回表；查询列全在索引内即覆盖索引，Using index。", "tags": "高频"},
+      {"front": "索引失效的四种常见写法？", "back": "列上用函数或运算、隐式类型转换、前导 % 模糊、范围列后的索引列无法继续定位。", "tags": "高频"},
+      {"front": "ReadView 的可见性判断要素？", "back": "min_trx_id、max_trx_id、活跃事务列表；创建事务 ID 小于最小值可见，大于等于最大值不可见，在列表中不可见。", "tags": "中等"},
+      {"front": "缓存穿透 / 击穿 / 雪崩？", "back": "穿透查不存在数据（布隆过滤器、空值缓存）、击穿热点 key 过期（互斥重建）、雪崩批量同时过期（过期加随机、多级缓存）。", "tags": "高频"},
+      {"front": "Redis 分布式锁的释放为什么要用 Lua？", "back": "判断 value 是自己的标识再删除，两步必须原子，否则会误删他人锁。", "tags": "中等"},
+      {"front": "RDB 与 AOF 各解决什么？", "back": "RDB 快照恢复快可能丢数据，AOF 记录命令更安全文件大需重写，常两者并存。", "tags": "基础"}
+    ]
+  },
+  {
+    "direction": "AI产品",
+    "name": "AI 产品 · 基础概念",
+    "description": "模型原理与术语速记",
+    "cards": [
+      {"front": "Token 是什么？", "back": "模型处理文本的最小单位，按子词切分，决定计费与上下文长度。", "tags": "概念"},
+      {"front": "上下文窗口指什么？", "back": "单次请求可容纳的输入加输出 Token 上限，超出需截断或分块。", "tags": "概念"},
+      {"front": "Temperature 与 Top-p 的区别？", "back": "前者缩放概率分布整体陡峭度，后者按累计概率截断候选集，通常只调一个。", "tags": "实操"},
+      {"front": "幻觉的成因一句话？", "back": "模型优化的是下一个词的概率，而不是事实正确性。", "tags": "概念"},
+      {"front": "预训练 / SFT / RLHF 各做什么？", "back": "预训练学语言与知识，SFT 学按指令作答，RLHF 学有用诚实无害的取向。", "tags": "概念"},
+      {"front": "Embedding 与向量检索的关系？", "back": "Embedding 把语义映射为向量，向量库做近似最近邻检索，支撑语义搜索与 RAG 召回。", "tags": "架构"},
+      {"front": "多模态的含义？", "back": "同一模型能理解或生成文本、图像、音频等多种模态，常靠统一向量表示。", "tags": "概念"}
+    ]
+  },
+  {
+    "direction": "AI产品",
+    "name": "AI 产品 · 提示与工程",
+    "description": "提示词、工具调用与链路速记",
+    "cards": [
+      {"front": "Zero-shot 与 Few-shot？", "back": "不给示例直接下指令，或在提示中给若干输入输出示例供上下文学习。", "tags": "实操"},
+      {"front": "可靠 Prompt 的六个要素？", "back": "角色背景、任务与输入、输出格式、示例、边界与拒答、分步要求。", "tags": "实操"},
+      {"front": "Function Calling 的流程？", "back": "声明 JSON Schema → 模型返回调用意图 → 程序执行 → 结果回填 → 模型继续作答。", "tags": "实操"},
+      {"front": "流式输出用什么协议，注意什么？", "back": "SSE 或 fetch 流式读取；注意增量拼接、中断重连、错误信号、计费按完整输出。", "tags": "实操"},
+      {"front": "RAG 在线链路五步？", "back": "问题改写 → 混合召回 → 重排 → 组装上下文 → 生成并校验引用。", "tags": "架构"},
+      {"front": "RAG 与微调的选择依据？", "back": "知识频繁更新、需溯源、数据保密用 RAG；改风格、固定格式、降成本用微调。", "tags": "架构"},
+      {"front": "Agent 的四个核心组件？", "back": "规划与反思、工具调用、记忆、执行边界与人工确认。", "tags": "架构"},
+      {"front": "AI 功能人机分工三档？", "back": "低风险全自动、中风险 AI 初稿人审、高风险 AI 仅提示人决策。", "tags": "产品"}
+    ]
+  }
+]

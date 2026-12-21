@@ -1,0 +1,887 @@
+[
+ {
+  "id": 1033,
+  "category": "MySQL",
+  "title": "✅SQL语句如何实现insertOrUpdate的功能？"
+ },
+ {
+  "id": 1036,
+  "category": "其他",
+  "title": "✅order by 是怎么实现的？"
+ },
+ {
+  "id": 1042,
+  "category": "MySQL",
+  "title": "✅什么是回表，怎么减少回表的次数？"
+ },
+ {
+  "id": 1045,
+  "category": "MySQL",
+  "title": "✅MySQL是如何保证唯一性索引的唯一性的？"
+ },
+ {
+  "id": 1049,
+  "category": "MySQL",
+  "title": "✅乐观锁与悲观锁如何实现？"
+ },
+ {
+  "id": 1055,
+  "category": "MySQL",
+  "title": "✅如何理解MVCC？"
+ },
+ {
+  "id": 1060,
+  "category": "MySQL",
+  "title": "✅InnoDB如何解决脏读、不可重复读和幻读的？"
+ },
+ {
+  "id": 1063,
+  "category": "MySQL",
+  "title": "✅InnoDB的一次更新事务过程是怎么样的？"
+ },
+ {
+  "id": 1074,
+  "category": "架构设计",
+  "title": "✅OpenFeign如何处理超时？如何处理异常？如何记录客户端日志？"
+ },
+ {
+  "id": 1075,
+  "category": "架构设计",
+  "title": "✅Feign调用超时，会自动重试吗？如何设置？"
+ },
+ {
+  "id": 1076,
+  "category": "架构设计",
+  "title": "✅OpenFeign 是如何实现负载均衡的？"
+ },
+ {
+  "id": 1079,
+  "category": "操作系统",
+  "title": "✅LoadBalancer支持哪些负载均衡策略？如何修改？"
+ },
+ {
+  "id": 1080,
+  "category": "Spring",
+  "title": "✅Eureka 在 Spring Boot 3.x 之后被移除了，如何替代？"
+ },
+ {
+  "id": 1089,
+  "category": "架构设计",
+  "title": "✅OpenFeign 不支持了怎么办？"
+ },
+ {
+  "id": 1093,
+  "category": "架构设计",
+  "title": "✅Ribbon是怎么做负载均衡的？"
+ },
+ {
+  "id": 1100,
+  "category": "Spring",
+  "title": "✅SpringMVC中如何实现流式输出"
+ },
+ {
+  "id": 1105,
+  "category": "Spring",
+  "title": "✅Spring默认支持循环依赖吗？如果发生如何解决？"
+ },
+ {
+  "id": 1109,
+  "category": "Spring",
+  "title": "✅如何根据配置动态生成Spring的Bean？"
+ },
+ {
+  "id": 1113,
+  "category": "其他",
+  "title": "✅如何自定义一个starter？"
+ },
+ {
+  "id": 1114,
+  "category": "Spring",
+  "title": "✅Spring中如何实现多环境配置？"
+ },
+ {
+  "id": 1118,
+  "category": "Redis",
+  "title": "✅如何在Spring启动过程中做缓存预热"
+ },
+ {
+  "id": 1120,
+  "category": "Spring",
+  "title": "✅SpringBoot如何做优雅停机？"
+ },
+ {
+  "id": 1122,
+  "category": "Redis",
+  "title": "✅三级缓存是如何解决循环依赖的问题的？"
+ },
+ {
+  "id": 1125,
+  "category": "MySQL",
+  "title": "✅Spring中的事务事件如何使用？"
+ },
+ {
+  "id": 1127,
+  "category": "Spring",
+  "title": "✅在Spring中如何使用Spring Event做事件驱动"
+ },
+ {
+  "id": 1130,
+  "category": "Spring",
+  "title": "✅SpringBoot的启动流程是怎么样的？"
+ },
+ {
+  "id": 1131,
+  "category": "Spring",
+  "title": "✅Springboot是如何实现自动配置的？"
+ },
+ {
+  "id": 1132,
+  "category": "Spring",
+  "title": "✅SpringBoot是如何实现main方法启动Web项目的？"
+ },
+ {
+  "id": 1133,
+  "category": "Spring",
+  "title": "✅Spring Boot 如何让你的 bean 在其他 bean 之前加载"
+ },
+ {
+  "id": 1134,
+  "category": "Spring",
+  "title": "✅如何统计一个Bean中的方法调用次数"
+ },
+ {
+  "id": 1135,
+  "category": "Spring",
+  "title": "✅SpringMVC是如何将不同的Request路由到不同Controller中的？"
+ },
+ {
+  "id": 1140,
+  "category": "MySQL",
+  "title": "✅Spring中如何开启事务？"
+ },
+ {
+  "id": 1147,
+  "category": "Spring",
+  "title": "✅Spring Bean的初始化过程是怎么样的？"
+ },
+ {
+  "id": 1148,
+  "category": "Spring",
+  "title": "✅Spring Bean的生命周期是怎么样的？"
+ },
+ {
+  "id": 1154,
+  "category": "JVM",
+  "title": "✅项目中如何选择垃圾回收器？为啥选择这个？"
+ },
+ {
+  "id": 1172,
+  "category": "JVM",
+  "title": "✅什么是堆外内存？如何使用堆外内存？"
+ },
+ {
+  "id": 1176,
+  "category": "JVM",
+  "title": "✅JVM 中一次完整的 GC 流程是怎样的？"
+ },
+ {
+  "id": 1177,
+  "category": "JVM",
+  "title": "✅什么是方法区？是如何实现的？"
+ },
+ {
+  "id": 1178,
+  "category": "其他",
+  "title": "✅字符串常量池是如何实现的？"
+ },
+ {
+  "id": 1180,
+  "category": "JVM",
+  "title": "✅JVM是如何创建对象的？"
+ },
+ {
+  "id": 1183,
+  "category": "JVM",
+  "title": "✅常见的JVM调优工具有哪些"
+ },
+ {
+  "id": 1184,
+  "category": "JVM",
+  "title": "✅JVM如何保证给对象分配内存过程的线程安全？"
+ },
+ {
+  "id": 1186,
+  "category": "JVM",
+  "title": "✅如何判断JVM中类和其他类是不是同一个类？"
+ },
+ {
+  "id": 1188,
+  "category": "JVM",
+  "title": "✅什么是双亲委派？如何破坏？"
+ },
+ {
+  "id": 1189,
+  "category": "其他",
+  "title": "✅类的生命周期是怎么样的？"
+ },
+ {
+  "id": 1190,
+  "category": "JVM",
+  "title": "✅Java中类加载的过程是怎么样的？"
+ },
+ {
+  "id": 1199,
+  "category": "JVM",
+  "title": "✅JVM如何判断对象是否存活？"
+ },
+ {
+  "id": 1201,
+  "category": "JVM",
+  "title": "✅Java的堆是如何分代的？为什么分代？"
+ },
+ {
+  "id": 1204,
+  "category": "JVM",
+  "title": "✅新生代如果只有一个Eden+一个Survivor可以吗？"
+ },
+ {
+  "id": 1206,
+  "category": "JVM",
+  "title": "✅JVM的运行时内存区域是怎样的？"
+ },
+ {
+  "id": 1214,
+  "category": "其他",
+  "title": "✅Java是如何实现的平台无关？"
+ },
+ {
+  "id": 1216,
+  "category": "并发",
+  "title": "✅什么是COW，如何保证的线程安全？"
+ },
+ {
+  "id": 1219,
+  "category": "并发",
+  "title": "✅如何将集合变成线程安全的？"
+ },
+ {
+  "id": 1221,
+  "category": "集合",
+  "title": "✅ConcurrentHashMap是如何保证fail-safe的？"
+ },
+ {
+  "id": 1222,
+  "category": "并发",
+  "title": "✅ConcurrentHashMap是如何保证线程安全的？"
+ },
+ {
+  "id": 1223,
+  "category": "集合",
+  "title": "✅HashMap的remove方法是如何实现的？"
+ },
+ {
+  "id": 1224,
+  "category": "其他",
+  "title": "✅Stream的并行流是如何实现的？"
+ },
+ {
+  "id": 1225,
+  "category": "集合",
+  "title": "✅HashMap的hash方法是如何实现的？"
+ },
+ {
+  "id": 1228,
+  "category": "集合",
+  "title": "✅HashMap是如何扩容的？"
+ },
+ {
+  "id": 1229,
+  "category": "架构设计",
+  "title": "✅为什么HashMap的Cap是2^n，如何保证？"
+ },
+ {
+  "id": 1234,
+  "category": "其他",
+  "title": "✅hash冲突通常怎么解决？"
+ },
+ {
+  "id": 1237,
+  "category": "集合",
+  "title": "✅ArrayList的序列化是怎么实现的？"
+ },
+ {
+  "id": 1239,
+  "category": "集合",
+  "title": "✅Java中的集合类有哪些？如何分类的？"
+ },
+ {
+  "id": 1241,
+  "category": "数据结构与算法",
+  "title": "✅HashMap的数据结构是怎样的？"
+ },
+ {
+  "id": 1242,
+  "category": "其他",
+  "title": "✅Set是如何保证元素不重复的"
+ },
+ {
+  "id": 1250,
+  "category": "其他",
+  "title": "✅如何看待DeepSeek，他能爆火的主要原因是什么？"
+ },
+ {
+  "id": 1251,
+  "category": "AI产品",
+  "title": "✅大模型产生幻觉的原因，如何解决？"
+ },
+ {
+  "id": 1253,
+  "category": "AI产品",
+  "title": "✅怎么理解大模型？"
+ },
+ {
+  "id": 1254,
+  "category": "架构设计",
+  "title": "✅阿里的库存秒杀是如何实现的？"
+ },
+ {
+  "id": 1292,
+  "category": "其他",
+  "title": "✅SaaS系统中，多租户如何实现？"
+ },
+ {
+  "id": 1296,
+  "category": "JVM",
+  "title": "✅jhat有什么用，如何用他分析堆dump"
+ },
+ {
+  "id": 1299,
+  "category": "其他",
+  "title": "✅什么是Java Dump，如何获取？"
+ },
+ {
+  "id": 1306,
+  "category": "其他",
+  "title": "✅你平常是怎么查看日志和做分析的？"
+ },
+ {
+  "id": 1311,
+  "category": "其他",
+  "title": "✅你对加班怎么看待？"
+ },
+ {
+  "id": 1313,
+  "category": "其他",
+  "title": "✅如何在团队合作中解决冲突和达成共识"
+ },
+ {
+  "id": 1322,
+  "category": "其他",
+  "title": "✅有两个水桶，容量分别为5升和3升，请问如何使用这两个桶得到4升的水？"
+ },
+ {
+  "id": 1326,
+  "category": "并发",
+  "title": "✅五个线程abcde，想先执行a，在执行bcd，bcd执行完后执行e如何做？"
+ },
+ {
+  "id": 1327,
+  "category": "并发",
+  "title": "✅线程池中怎么设置超时时间？一个线程如果要运行10s，怎么在1s就抛出异常"
+ },
+ {
+  "id": 1337,
+  "category": "JVM",
+  "title": "✅如何用栈实现一个队列？"
+ },
+ {
+  "id": 1338,
+  "category": "JVM",
+  "title": "✅如何用队列实现一个栈？"
+ },
+ {
+  "id": 1343,
+  "category": "架构设计",
+  "title": "✅亿级商品如何存储？"
+ },
+ {
+  "id": 1344,
+  "category": "其他",
+  "title": "✅如何做技术选型？"
+ },
+ {
+  "id": 1349,
+  "category": "其他",
+  "title": "✅什么是技术债务？你怎么理解它？"
+ },
+ {
+  "id": 1375,
+  "category": "其他",
+  "title": "✅什么是Page Cache，他的读写过程是怎么样的？有什么优缺点？"
+ },
+ {
+  "id": 1383,
+  "category": "其他",
+  "title": "✅什么是CPU利用率？怎么算的？"
+ },
+ {
+  "id": 1385,
+  "category": "其他",
+  "title": "✅正在持续写入的日志如何清理？"
+ },
+ {
+  "id": 1387,
+  "category": "操作系统",
+  "title": "✅什么是用户态、内核态？如何切换的？"
+ },
+ {
+  "id": 1394,
+  "category": "操作系统",
+  "title": "✅如何理解select、poll、epoll？"
+ },
+ {
+  "id": 1397,
+  "category": "其他",
+  "title": "✅同步、异步、阻塞、非阻塞怎么理解？"
+ },
+ {
+  "id": 1398,
+  "category": "其他",
+  "title": "✅什么是垂直越权，如何防止？"
+ },
+ {
+  "id": 1402,
+  "category": "MySQL",
+  "title": "✅什么是SQL注入攻击？如何防止"
+ },
+ {
+  "id": 1405,
+  "category": "其他",
+  "title": "✅什么是水平越权？如何防止"
+ },
+ {
+  "id": 1409,
+  "category": "其他",
+  "title": "✅什么是DDoS攻击？如何防止被攻击？"
+ },
+ {
+  "id": 1414,
+  "category": "计算机网络",
+  "title": "✅介绍下TCP是如何实现拥塞控制的？"
+ },
+ {
+  "id": 1415,
+  "category": "计算机网络",
+  "title": "✅什么是TCP重传率，有什么用？如何查看？"
+ },
+ {
+  "id": 1418,
+  "category": "计算机网络",
+  "title": "✅如何做网络抓包？"
+ },
+ {
+  "id": 1420,
+  "category": "计算机网络",
+  "title": "✅什么是跨域访问问题，如何解决？"
+ },
+ {
+  "id": 1431,
+  "category": "计算机网络",
+  "title": "✅TCP是如何保证可靠传输的？"
+ },
+ {
+  "id": 1444,
+  "category": "其他",
+  "title": "✅你平时是怎么做单元测试的？"
+ },
+ {
+  "id": 1445,
+  "category": "其他",
+  "title": "✅单测覆盖率是如何统计的？原理是什么？"
+ },
+ {
+  "id": 1446,
+  "category": "其他",
+  "title": "✅什么是Mock？怎么做单测的Mock？"
+ },
+ {
+  "id": 1447,
+  "category": "其他",
+  "title": "✅如何对JDBC这一层做单元测试？"
+ },
+ {
+  "id": 1460,
+  "category": "MySQL",
+  "title": "✅不使用锁如何实现线程安全的单例？"
+ },
+ {
+  "id": 1464,
+  "category": "其他",
+  "title": "✅如何破坏单例模式？"
+ },
+ {
+  "id": 1465,
+  "category": "架构设计",
+  "title": "✅你在工作中是如何使用设计模式的？"
+ },
+ {
+  "id": 1471,
+  "category": "其他",
+  "title": "✅记录日志影响性能怎么办？"
+ },
+ {
+  "id": 1475,
+  "category": "并发",
+  "title": "✅如何对多线程进行Debug?"
+ },
+ {
+  "id": 1476,
+  "category": "其他",
+  "title": "✅IDEA如何做远程Debug？"
+ },
+ {
+  "id": 1480,
+  "category": "其他",
+  "title": "✅Git如何回滚代码？reset和revert什么区别？"
+ },
+ {
+  "id": 1483,
+  "category": "Java基础",
+  "title": "✅Maven如何解决jar包冲突的问题？"
+ },
+ {
+  "id": 1484,
+  "category": "架构设计",
+  "title": "✅DDD的分层架构是怎么样的？"
+ },
+ {
+  "id": 1490,
+  "category": "其他",
+  "title": "✅如何针对大Excel做文件读取？"
+ },
+ {
+  "id": 1491,
+  "category": "架构设计",
+  "title": "✅如何理解领域驱动设计？"
+ },
+ {
+  "id": 1494,
+  "category": "Java基础",
+  "title": "✅POI的如何做大文件的写入"
+ },
+ {
+  "id": 1503,
+  "category": "架构设计",
+  "title": "✅xxl-job如何保证一任务只会触发一次？"
+ },
+ {
+  "id": 1505,
+  "category": "MySQL",
+  "title": "✅在分库分表时，如果遇到了对商品名称的模糊查询，要怎么处理？"
+ },
+ {
+  "id": 1506,
+  "category": "MySQL",
+  "title": "✅分库分表中，如何预估需要分多少个库？多少张表？"
+ },
+ {
+  "id": 1507,
+  "category": "MySQL",
+  "title": "✅分库分表后怎么设计可以降低数据迁移的难度？"
+ },
+ {
+  "id": 1508,
+  "category": "MySQL",
+  "title": "✅ShardingJDBC 在查询的时候如果没有分表键，他怎么样？"
+ },
+ {
+  "id": 1511,
+  "category": "MySQL",
+  "title": "✅分库分表之后的怎么进行join操作"
+ },
+ {
+  "id": 1512,
+  "category": "MySQL",
+  "title": "✅分库分表的取模算法策略如何避免数据倾斜"
+ },
+ {
+  "id": 1513,
+  "category": "MySQL",
+  "title": "✅分库分表后，表还不够怎么办？"
+ },
+ {
+  "id": 1514,
+  "category": "架构设计",
+  "title": "✅什么是数据倾斜，会带来哪些问题？如何解决？"
+ },
+ {
+  "id": 1515,
+  "category": "MySQL",
+  "title": "✅分库分表后如何进行分页查询？"
+ },
+ {
+  "id": 1517,
+  "category": "架构设计",
+  "title": "✅分表后全局ID如何生成？"
+ },
+ {
+  "id": 1519,
+  "category": "架构设计",
+  "title": "✅分表字段如何选择？"
+ },
+ {
+  "id": 1523,
+  "category": "Redis",
+  "title": "✅如何保证本地缓存的一致性？"
+ },
+ {
+  "id": 1524,
+  "category": "Redis",
+  "title": "✅如何实现多级缓存？"
+ },
+ {
+  "id": 1526,
+  "category": "Redis",
+  "title": "✅如何实现本地缓存？"
+ },
+ {
+  "id": 1538,
+  "category": "并发",
+  "title": "✅如何设计一个能够支持高并发的系统？"
+ },
+ {
+  "id": 1539,
+  "category": "架构设计",
+  "title": "✅压测如何避免影响线上用户？"
+ },
+ {
+  "id": 1542,
+  "category": "架构设计",
+  "title": "✅什么是压测，怎么做压测？"
+ },
+ {
+  "id": 1543,
+  "category": "架构设计",
+  "title": "✅如何设计一个高可用架构？"
+ },
+ {
+  "id": 1546,
+  "category": "数据结构与算法",
+  "title": "✅布隆过滤器有什么缺点，如何解决？"
+ },
+ {
+  "id": 1547,
+  "category": "Redis",
+  "title": "✅读写分离遇到主从延迟怎么办？"
+ },
+ {
+  "id": 1549,
+  "category": "架构设计",
+  "title": "✅什么是读写分离？如何实现？"
+ },
+ {
+  "id": 1553,
+  "category": "容器与云原生",
+  "title": "✅如何设计一个高性能的分布式系统"
+ },
+ {
+  "id": 1554,
+  "category": "架构设计",
+  "title": "✅Zookeeper如何保证数据的一致性？"
+ },
+ {
+  "id": 1556,
+  "category": "架构设计",
+  "title": "✅Zookeeper是如何保证创建的节点是唯一的？"
+ },
+ {
+  "id": 1557,
+  "category": "容器与云原生",
+  "title": "✅怎样使用Zookeeper实现服务发现？"
+ },
+ {
+  "id": 1558,
+  "category": "架构设计",
+  "title": "✅Zookeeper的watch机制是如何工作的？"
+ },
+ {
+  "id": 1559,
+  "category": "架构设计",
+  "title": "✅什么是脑裂？如何解决？"
+ },
+ {
+  "id": 1560,
+  "category": "MySQL",
+  "title": "✅如何用Zookeeper实现分布式锁？"
+ },
+ {
+  "id": 1562,
+  "category": "架构设计",
+  "title": "✅Zookeeper是选举机制是怎样的？"
+ },
+ {
+  "id": 1564,
+  "category": "数据结构与算法",
+  "title": "✅Zookeeper的数据结构是怎么样的？"
+ },
+ {
+  "id": 1565,
+  "category": "MySQL",
+  "title": "✅ES 支持乐观锁吗？如何实现的？"
+ },
+ {
+  "id": 1568,
+  "category": "其他",
+  "title": "✅ES 不支持 decimal，如何避免丢失精度？"
+ },
+ {
+  "id": 1569,
+  "category": "MySQL",
+  "title": "✅ES支持哪些数据类型，和MySQL之间的映射关系是怎么样的？"
+ },
+ {
+  "id": 1570,
+  "category": "其他",
+  "title": "✅如何优化 ElasticSearch 搜索性能？"
+ },
+ {
+  "id": 1571,
+  "category": "其他",
+  "title": "✅什么是ElasticSearch的深度分页问题？如何解决？"
+ },
+ {
+  "id": 1573,
+  "category": "架构设计",
+  "title": "✅如何保证ES和数据库的数据一致性？"
+ },
+ {
+  "id": 1575,
+  "category": "容器与云原生",
+  "title": "✅Nacos的服务注册和服务发现的过程是怎么样的？"
+ },
+ {
+  "id": 1580,
+  "category": "架构设计",
+  "title": "✅Nacos如何实现的配置变化客户端可以感知到？"
+ },
+ {
+  "id": 1581,
+  "category": "消息队列",
+  "title": "✅RabbitMQ如何保证消息不丢"
+ },
+ {
+  "id": 1583,
+  "category": "容器与云原生",
+  "title": "✅注册中心如何选型？"
+ },
+ {
+  "id": 1585,
+  "category": "消息队列",
+  "title": "✅如何保障消息一定能发送到RabbitMQ"
+ },
+ {
+  "id": 1586,
+  "category": "消息队列",
+  "title": "✅RabbitMQ如何实现消费端限流"
+ },
+ {
+  "id": 1587,
+  "category": "消息队列",
+  "title": "✅RabbitMQ如何防止重复消费"
+ },
+ {
+  "id": 1588,
+  "category": "消息队列",
+  "title": "✅RabbitMQ 是如何保证高可用的?"
+ },
+ {
+  "id": 1590,
+  "category": "消息队列",
+  "title": "✅rabbitMQ如何实现延迟消息？"
+ },
+ {
+  "id": 1592,
+  "category": "消息队列",
+  "title": "✅RabbitMQ是怎么做消息分发的？"
+ },
+ {
+  "id": 1593,
+  "category": "消息队列",
+  "title": "✅rabbitMQ的整体架构是怎么样的？"
+ },
+ {
+  "id": 1598,
+  "category": "消息队列",
+  "title": "✅RocketMQ怎么实现消息分发的？"
+ },
+ {
+  "id": 1601,
+  "category": "JVM",
+  "title": "✅RocketMQ消息堆积了怎么解决？"
+ },
+ {
+  "id": 1602,
+  "category": "消息队列",
+  "title": "✅RocketMQ如何实现延时消息？"
+ },
+ {
+  "id": 1603,
+  "category": "消息队列",
+  "title": "✅RocketMQ如何保证消息的顺序性？"
+ },
+ {
+  "id": 1604,
+  "category": "消息队列",
+  "title": "✅RocketMQ如何保证消息不丢失？"
+ },
+ {
+  "id": 1605,
+  "category": "MySQL",
+  "title": "✅RocketMQ的事务消息是如何实现的？"
+ },
+ {
+  "id": 1607,
+  "category": "消息队列",
+  "title": "✅RocketMQ的架构是怎么样的？"
+ },
+ {
+  "id": 1612,
+  "category": "MySQL",
+  "title": "✅Kafka支持事务消息吗？如何实现的？"
+ },
+ {
+  "id": 1619,
+  "category": "消息队列",
+  "title": "✅Kafka如何实现顺序消费？"
+ },
+ {
+  "id": 1620,
+  "category": "消息队列",
+  "title": "✅Kafka怎么保证消费只消费一次的?"
+ },
+ {
+  "id": 1622,
+  "category": "消息队列",
+  "title": "✅Kafka如何保证消息不丢失？"
+ },
+ {
+  "id": 1623,
+  "category": "消息队列",
+  "title": "✅Kafka的架构是怎么样的？"
+ },
+ {
+  "id": 1639,
+  "category": "架构设计",
+  "title": "✅什么是Dubbo的优雅停机，怎么实现的？"
+ },
+ {
+  "id": 1641,
+  "category": "架构设计",
+  "title": "✅Dubbo的整体架构是怎么样的？"
+ },
+ {
+  "id": 1643,
+  "category": "架构设计",
+  "title": "✅Dubbo如何实现像本地方法一样调用远程方法的？"
+ }
+]

@@ -1,0 +1,7002 @@
+[
+ {
+  "id": 1,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "HashMap 的 put 流程是怎样的？"
+ },
+ {
+  "id": 2,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "HashMap 为什么线程不安全，如何正确并发使用？"
+ },
+ {
+  "id": 3,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "ArrayList 与 LinkedList 的差异与选型？"
+ },
+ {
+  "id": 4,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "HashMap 的扩容机制与负载因子？"
+ },
+ {
+  "id": 5,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "TreeMap 与 HashMap 的遍历顺序差别及实现？"
+ },
+ {
+  "id": 6,
+  "qType": 0,
+  "direction": "Java",
+  "category": "集合",
+  "title": "fail-fast 与 fail-safe 的区别？"
+ },
+ {
+  "id": 7,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "线程池的 7 个核心参数与执行流程？"
+ },
+ {
+  "id": 8,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "为什么阿里规范禁止用 Executors 创建线程池？"
+ },
+ {
+  "id": 9,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "synchronized 的锁升级过程？"
+ },
+ {
+  "id": 10,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "volatile 的作用与局限？"
+ },
+ {
+  "id": 11,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "AQS 的核心原理？"
+ },
+ {
+  "id": 12,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "ThreadLocal 内存泄漏的原因与正确用法？"
+ },
+ {
+  "id": 13,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "JVM 内存区域划分与各自的溢出表现？"
+ },
+ {
+  "id": 14,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "如何判断对象可以被回收，GC  Roots 包含哪些？"
+ },
+ {
+  "id": 15,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "G1 收集器的特点与适用场景？"
+ },
+ {
+  "id": 16,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "类加载的双亲委派模型及其意义？"
+ },
+ {
+  "id": 17,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "一条 SQL 查询在 MySQL 中经历了哪些步骤？"
+ },
+ {
+  "id": 18,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "为什么 InnoDB 用 B+ 树而不是 B 树或哈希？"
+ },
+ {
+  "id": 19,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "聚簇索引与二级索引、回表与覆盖索引？"
+ },
+ {
+  "id": 20,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "最左前缀原则与索引失效的常见写法？"
+ },
+ {
+  "id": 21,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "MVCC 在 InnoDB 中如何实现？"
+ },
+ {
+  "id": 22,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "事务隔离级别与 MySQL 默认级别？"
+ },
+ {
+  "id": 23,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "Redis 为什么快，常用数据结构与使用场景？"
+ },
+ {
+  "id": 24,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "缓存穿透、击穿、雪崩的区别与应对？"
+ },
+ {
+  "id": 25,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "如何用 Redis 实现分布式锁，注意什么？"
+ },
+ {
+  "id": 26,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "RDB 与 AOF 的取舍？"
+ },
+ {
+  "id": 27,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "Spring Bean 的生命周期与循环依赖如何解决？"
+ },
+ {
+  "id": 28,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "Spring 事务失效的常见原因？"
+ },
+ {
+  "id": 29,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "HTTPS 握手大致过程？"
+ },
+ {
+  "id": 30,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "如何保证接口幂等？"
+ },
+ {
+  "id": 31,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "CAP 与 BASE，注册中心为何常选 AP？"
+ },
+ {
+  "id": 32,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "什么是 Token，为什么它与成本和上下文长度相关？"
+ },
+ {
+  "id": 33,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "Temperature、Top-p 分别控制什么，如何选择？"
+ },
+ {
+  "id": 34,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "大模型为什么会产生幻觉，产品上如何抑制？"
+ },
+ {
+  "id": 35,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "预训练、SFT、RLHF 分别做什么？"
+ },
+ {
+  "id": 36,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "多模态、Embedding 与向量检索的关系？"
+ },
+ {
+  "id": 37,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "什么是 Few-shot 与 Zero-shot 提示？"
+ },
+ {
+  "id": 38,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "写一个可靠 Prompt 的常用要素？"
+ },
+ {
+  "id": 39,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "Function Calling / 工具调用解决了什么问题？"
+ },
+ {
+  "id": 40,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "流式输出（SSE）在 AI 产品中的价值与注意点？"
+ },
+ {
+  "id": 41,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "RAG 的完整链路与关键优化点？"
+ },
+ {
+  "id": 42,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "RAG 与微调如何选择？"
+ },
+ {
+  "id": 43,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "Agent 与普通对话应用的区别，核心组件有哪些？"
+ },
+ {
+  "id": 44,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "如何评估一个 AI 功能是否值得做？"
+ },
+ {
+  "id": 45,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "如何向非技术同事解释大模型的幻觉？"
+ },
+ {
+  "id": 46,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "给业务方设计 AI 功能时，如何界定人机分工？"
+ },
+ {
+  "id": 79,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Redis Bitmap 幂等的具体实现？"
+ },
+ {
+  "id": 80,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "批量统计的并发怎么做？"
+ },
+ {
+  "id": 81,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "多协议指令下发的架构怎么设计的？"
+ },
+ {
+  "id": 82,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "MongoDB 索引预建是怎么做的？"
+ },
+ {
+  "id": 83,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "电池故障码质保召回怎么实现？"
+ },
+ {
+  "id": 84,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "数据稽核的策略模式怎么实现？"
+ },
+ {
+  "id": 85,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "9 类主动巡检策略具体是什么？"
+ },
+ {
+  "id": 86,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "多地域部署是怎么做的？数据同步吗？"
+ },
+ {
+  "id": 87,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "5 个服务之间怎么通信？为什么不用 Dubbo / Nacos？"
+ },
+ {
+  "id": 88,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Dataphin 数仓怎么对接？"
+ },
+ {
+  "id": 89,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "物模型 + 策略工厂怎么处理 60+ 类设备？"
+ },
+ {
+  "id": 90,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "告警状态机的 zset 具体怎么用？"
+ },
+ {
+  "id": 91,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "批量任务状态机是怎么设计的？"
+ },
+ {
+  "id": 92,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Aviator 公式引擎是怎么设计的？"
+ },
+ {
+  "id": 93,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么把能源云拆成 5 个服务？拆分的依据是什么？"
+ },
+ {
+  "id": 94,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "三级存储具体是怎么分层的？"
+ },
+ {
+  "id": 95,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "MySQL + TDengine 冷热分层怎么划分？"
+ },
+ {
+  "id": 96,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "多时区日切怎么实现？"
+ },
+ {
+  "id": 97,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "TDengine 的 first / last 函数用来做什么？"
+ },
+ {
+  "id": 98,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "指令下发的可靠性怎么保证？"
+ },
+ {
+  "id": 99,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "TDengine 的坑有哪些？"
+ },
+ {
+  "id": 100,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "6 渠道通知怎么统一？"
+ },
+ {
+  "id": 101,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "65+ Feign 客户端怎么管理？"
+ },
+ {
+  "id": 102,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "OTA 升级怎么做的？失败率怎么控制？"
+ },
+ {
+  "id": 103,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "你们项目测试覆盖率怎么样？"
+ },
+ {
+  "id": 104,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Aviator 规则脚本怎么处理数字开头的变量名？"
+ },
+ {
+  "id": 105,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 MongoDB 而不是 Cassandra / HBase？"
+ },
+ {
+  "id": 106,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Kafka 消息乱序怎么处理？"
+ },
+ {
+  "id": 107,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "你说的 5 个服务是怎么协作的？会不会有循环依赖？"
+ },
+ {
+  "id": 108,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "单接口聚合多下游的并发怎么做？"
+ },
+ {
+  "id": 109,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么 MongoDB 而不是全部用 TDengine？"
+ },
+ {
+  "id": 110,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "设备离线判定是怎么做的？怎么避免误判？"
+ },
+ {
+  "id": 111,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "多环境怎么管理？"
+ },
+ {
+  "id": 112,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "告警风暴怎么控制？"
+ },
+ {
+  "id": 113,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Kafka 批量消费的并发怎么控制？"
+ },
+ {
+  "id": 114,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "鉴权体系怎么设计的？"
+ },
+ {
+  "id": 115,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "注册中心为什么用 Redis 而不是 ZooKeeper / etcd？"
+ },
+ {
+  "id": 116,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "限流失败会丢消息，这不是 Bug 吗？"
+ },
+ {
+  "id": 117,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "桩状态为什么用 ES 而不用时序库？"
+ },
+ {
+  "id": 118,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "告警扫描为什么用 SCAN 不用 KEYS？"
+ },
+ {
+  "id": 119,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "循环依赖开关 allow-circular-references: true，是不是设计问题？"
+ },
+ {
+  "id": 120,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "告警升级链路是怎么设计的？"
+ },
+ {
+  "id": 121,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "MongoDB 按月分表怎么处理跨月查询？"
+ },
+ {
+  "id": 122,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 OpenFeign 而不是 Dubbo / gRPC？"
+ },
+ {
+  "id": 123,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 TDengine 而不是 InfluxDB / IoTDB？"
+ },
+ {
+  "id": 124,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "BFF 层会不会成为性能瓶颈？"
+ },
+ {
+  "id": 125,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 XXL-Job 而不是 Quartz / ElasticJob？"
+ },
+ {
+  "id": 126,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "JVM 参数怎么配的？"
+ },
+ {
+  "id": 127,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 Chronos 而不是 RabbitMQ 延迟队列 / Redis ZSet？"
+ },
+ {
+  "id": 128,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 Aviator 而不是 Drools / QLExpress？"
+ },
+ {
+  "id": 129,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "DeviceEmsEx 类注释\"太 TM 的坑了，加字段请谨慎\"，这是什么情况？"
+ },
+ {
+  "id": 130,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Kafka 限流失败会丢消息吗？"
+ },
+ {
+  "id": 131,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用 Redis Bitmap 而不是 RoaringBitmap？"
+ },
+ {
+  "id": 132,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "批量插入的性能怎么优化？"
+ },
+ {
+  "id": 133,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "设备 ID 生成是怎么做的？"
+ },
+ {
+  "id": 134,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "设备 ID 跳号 / 缺号怎么处理？"
+ },
+ {
+  "id": 135,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "消费失败会重投吗？"
+ },
+ {
+  "id": 136,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "这个项目上线了吗？有多少用户？"
+ },
+ {
+  "id": 137,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "本地缓存和 Redis 缓存怎么选？"
+ },
+ {
+  "id": 138,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "物理状态和故障事件双流打架怎么处理？"
+ },
+ {
+  "id": 139,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "本地缓存怎么设计？"
+ },
+ {
+  "id": 140,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Mongo 分表后跨月查询怎么优化？"
+ },
+ {
+  "id": 141,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用装饰器模式做消息通知？"
+ },
+ {
+  "id": 142,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用策略模式而不是 if-else / switch？"
+ },
+ {
+  "id": 143,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "MySQL 分表怎么做的？"
+ },
+ {
+  "id": 144,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Feign 调用链过长怎么优化？"
+ },
+ {
+  "id": 145,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "分布式锁怎么实现的？"
+ },
+ {
+  "id": 146,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Redis 大 key 怎么防？"
+ },
+ {
+  "id": 147,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Redis 内存暴涨怎么排查？"
+ },
+ {
+  "id": 148,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "Feign 超时怎么排查？"
+ },
+ {
+  "id": 149,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "ES 深度分页怎么处理？"
+ },
+ {
+  "id": 150,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "为什么用状态机模式而不是简单状态字段？"
+ },
+ {
+  "id": 151,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "线上告警误报怎么排查？"
+ },
+ {
+  "id": 152,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "TDengine 查询慢怎么优化？"
+ },
+ {
+  "id": 153,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "ES 查询慢怎么优化？"
+ },
+ {
+  "id": 154,
+  "qType": 1,
+  "direction": "Java",
+  "category": "能源云",
+  "title": "MongoDB 慢查询怎么优化？"
+ },
+ {
+  "id": 155,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "兜底透明代理怎么实现？"
+ },
+ {
+  "id": 156,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "注解驱动的动态网关怎么实现？"
+ },
+ {
+  "id": 157,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "国密 SM4 + HMAC-SM3 全链路加解密网关怎么实现？"
+ },
+ {
+  "id": 158,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "策略工厂模式的异构设备推送怎么实现？"
+ },
+ {
+  "id": 159,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "你在这个项目里最有成就感 / 最难的一件事是什么？"
+ },
+ {
+  "id": 160,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MGOP 和 DROP 分别是什么？"
+ },
+ {
+  "id": 161,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MQTT clientId 分布式抢占怎么实现？"
+ },
+ {
+  "id": 162,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "广东电力交易中心国密通道怎么实现？"
+ },
+ {
+  "id": 163,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 批量消费 + 三级 Guava 缓存过滤怎么设计？"
+ },
+ {
+  "id": 164,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么虚拟电厂要拆成 11 个服务？拆分依据是什么？"
+ },
+ {
+  "id": 165,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "策略模式注册路由怎么实现？"
+ },
+ {
+  "id": 166,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "11 个服务是怎么协作的？会不会有循环依赖？"
+ },
+ {
+  "id": 167,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多租户动态 URI Feign 转发怎么实现？"
+ },
+ {
+  "id": 168,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Redis 在这个项目里承担了多少角色？会不会成为瓶颈？"
+ },
+ {
+  "id": 169,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "如果让你重新设计，你会怎么改？"
+ },
+ {
+  "id": 170,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "调控曲线 96→1440 点扩增 + 跨天预热怎么实现？"
+ },
+ {
+  "id": 171,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "数据一致性怎么保证？跨服务的分布式事务处理吗？"
+ },
+ {
+  "id": 172,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 用了多少集群？为什么要多集群？"
+ },
+ {
+  "id": 173,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "SOAP + 双向 TLS 对接 NARI 怎么实现？"
+ },
+ {
+  "id": 174,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "这个项目最大的架构债是什么？"
+ },
+ {
+  "id": 175,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MQTT 断链重连怎么实现？"
+ },
+ {
+  "id": 176,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多交易中心可插拔适配架构怎么设计？"
+ },
+ {
+  "id": 177,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "energy-vpp 和 vpp-operation 是什么关系？"
+ },
+ {
+  "id": 178,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "双状态机的状态转换规则是怎么设计的？"
+ },
+ {
+  "id": 179,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多省日结算怎么做的？"
+ },
+ {
+  "id": 180,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么拆两个 region 适配器？合并成一个不行吗？"
+ },
+ {
+  "id": 181,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多数据源怎么切换？"
+ },
+ {
+  "id": 182,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "gRPC 动态信道怎么实现？"
+ },
+ {
+  "id": 183,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "四阶段明细快照是怎么实现的？"
+ },
+ {
+  "id": 184,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "11 个服务之间怎么通信？为什么不用 Dubbo / Nacos？"
+ },
+ {
+  "id": 185,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "市场信息包括哪些数据？"
+ },
+ {
+  "id": 186,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "region2 的策略注册怎么实现？"
+ },
+ {
+  "id": 187,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "SSE 流式 AI 怎么实现？"
+ },
+ {
+  "id": 188,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "energy-vpp 还被谁调用？"
+ },
+ {
+  "id": 189,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "SM2 动态密钥对 + token 协商怎么实现？"
+ },
+ {
+  "id": 190,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Open-Meteo 多模型气象采集管道怎么设计？"
+ },
+ {
+  "id": 191,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "TDengine 时序库双写迁移怎么做？"
+ },
+ {
+  "id": 192,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "gRPC 指令下发的分布式锁怎么设计？"
+ },
+ {
+  "id": 193,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "安徽 RPA 数据怎么解析？"
+ },
+ {
+  "id": 194,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 TDengine 而不是 InfluxDB / MongoDB？"
+ },
+ {
+  "id": 195,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "这个项目的技术难点排序（面试官问\"你觉得最难的是什么\"）"
+ },
+ {
+  "id": 196,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多交易中心动态路由怎么实现？"
+ },
+ {
+  "id": 197,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "四通道申报怎么设计？"
+ },
+ {
+  "id": 198,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "代码里有很多 TODO 和硬编码，怎么看？"
+ },
+ {
+  "id": 199,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "EVCS 互联互通协议怎么实现？"
+ },
+ {
+  "id": 200,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "国密算法怎么落地的？"
+ },
+ {
+  "id": 201,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Feign Wrapper 模式是什么？"
+ },
+ {
+  "id": 202,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 WebFlux 做 SSE 而不是 SseEmitter？"
+ },
+ {
+  "id": 203,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Tribuo + XGBoost 本地机器学习怎么落地的？"
+ },
+ {
+  "id": 204,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "契约怎么管理？服务间 DTO 漂移怎么办？"
+ },
+ {
+  "id": 205,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "region2 覆盖哪些省份和平台？"
+ },
+ {
+  "id": 206,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MGOP 微网开放平台路由怎么实现？"
+ },
+ {
+  "id": 207,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "与 emc-trade 老平台的兼容怎么处理？"
+ },
+ {
+  "id": 208,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "浙江 SGCC 调控怎么实现？"
+ },
+ {
+  "id": 209,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "事件驱动的实时数据开放推送链路怎么设计？"
+ },
+ {
+  "id": 210,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 TDengine 而不是 InfluxDB / TimescaleDB？"
+ },
+ {
+  "id": 211,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 Tribuo + XGBoost 而不是 Spark MLlib / TensorFlow？"
+ },
+ {
+  "id": 212,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "gRPC channel 缓存的淘汰策略？"
+ },
+ {
+  "id": 213,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "线程池参数怎么定？"
+ },
+ {
+  "id": 214,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "OETI VPP 开放子域是什么？"
+ },
+ {
+  "id": 215,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 Apache CXF 而不是 Axis2 做 SOAP？"
+ },
+ {
+  "id": 216,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 Paho MQTT 而不是 HiveMQ / EMQX 客户端？"
+ },
+ {
+  "id": 217,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "region1 的老框架升级坑有哪些？"
+ },
+ {
+  "id": 218,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "分钟级状态推进引擎怎么保证多实例幂等？"
+ },
+ {
+  "id": 219,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 Redis 分布式锁而不是 ZooKeeper / etcd？"
+ },
+ {
+  "id": 220,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "单位与时段口径混乱怎么处理？"
+ },
+ {
+  "id": 221,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "五步标准流程接口具体是什么？"
+ },
+ {
+  "id": 222,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 消息丢失怎么防？"
+ },
+ {
+  "id": 223,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "gRPC 下发失败怎么排查？"
+ },
+ {
+  "id": 224,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Redis 分布式锁的续期怎么做？"
+ },
+ {
+  "id": 225,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "EVCS 互联互通协议的签名怎么算？"
+ },
+ {
+  "id": 226,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多数据源切换的性能开销？"
+ },
+ {
+  "id": 227,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "三 Kafka 集群迁移期的双监听怎么处理？"
+ },
+ {
+  "id": 228,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 Flyway 风格的版本化 DDL 而不是 Liquibase？"
+ },
+ {
+  "id": 229,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多租户密钥怎么管理？"
+ },
+ {
+  "id": 230,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "appId 白名单怎么校验？"
+ },
+ {
+  "id": 231,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 zustand 而不是 Redux / MobX？"
+ },
+ {
+  "id": 232,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Token 策略怎么设计？"
+ },
+ {
+  "id": 233,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Feign 调用失败怎么处理？"
+ },
+ {
+  "id": 234,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MQTT 断链怎么恢复？"
+ },
+ {
+  "id": 235,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "消息级幂等去重怎么做？"
+ },
+ {
+  "id": 236,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 消费的并发度怎么定？"
+ },
+ {
+  "id": 237,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "国密 SM2/SM3/SM4 分别用在什么场景？"
+ },
+ {
+  "id": 238,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "BFF 透明代理的性能损耗？"
+ },
+ {
+  "id": 239,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 OkHttp 做透明代理而不是 Spring Cloud Gateway？"
+ },
+ {
+  "id": 240,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "本地缓存的命中率怎么监控？"
+ },
+ {
+  "id": 241,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "三方平台 DROP 推送失败怎么处理？"
+ },
+ {
+  "id": 242,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 React + UmiJS 而不是 Vue？"
+ },
+ {
+  "id": 243,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "消息重复消费怎么处理？"
+ },
+ {
+  "id": 244,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "消息乱序怎么处理？"
+ },
+ {
+  "id": 245,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "energy-proactive-maint-agent 名字带 agent，是 AI Agent 吗？"
+ },
+ {
+  "id": 246,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "SSE 流式输出的并发能力？"
+ },
+ {
+  "id": 247,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MQTT clientId 被双占怎么排查？"
+ },
+ {
+  "id": 248,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "跨服务共库耦合，schema 变更怎么办？"
+ },
+ {
+  "id": 249,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "跨天预热的窗口冲突怎么检测？"
+ },
+ {
+  "id": 250,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 BouncyCastle 做国密而不是 Hutool？"
+ },
+ {
+  "id": 251,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Open-Meteo 采集的限频怎么实现？"
+ },
+ {
+  "id": 252,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "为什么用 gRPC 而不是 HTTP/REST 下发设备指令？"
+ },
+ {
+  "id": 253,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "本地机器学习的训练耗时？"
+ },
+ {
+  "id": 254,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "standard-protocol 消费哪些 Kafka topic？"
+ },
+ {
+  "id": 255,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "基线计算的策略模式怎么设计？"
+ },
+ {
+  "id": 256,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MQTT 断链重连用 while(true) + Thread.sleep 是不是有问题？"
+ },
+ {
+  "id": 257,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "设备软删除但还在上报怎么处理？"
+ },
+ {
+  "id": 258,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 按 adCode 分 topic 的削峰效果？"
+ },
+ {
+  "id": 259,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "这个项目的业务价值是什么？"
+ },
+ {
+  "id": 260,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "电网侧接口超时怎么处理？"
+ },
+ {
+  "id": 261,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "SM4 padding 非标准怎么处理？"
+ },
+ {
+  "id": 262,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "分页拉取的死循环风险怎么防？"
+ },
+ {
+  "id": 263,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 消费堆积怎么排查？"
+ },
+ {
+  "id": 264,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "energy-vpp 的技术债有哪些？"
+ },
+ {
+  "id": 265,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "多数据源怎么管理？"
+ },
+ {
+  "id": 266,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Redis 挂了怎么办？"
+ },
+ {
+  "id": 267,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "两套 region 适配器代码分叉，为什么不合并？"
+ },
+ {
+  "id": 268,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "region2 的技术债有哪些？"
+ },
+ {
+  "id": 269,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "双向 TLS 怎么配置？"
+ },
+ {
+  "id": 270,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "敏感信息明文入库，安全合规吗？"
+ },
+ {
+  "id": 271,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "登录鉴权怎么设计？"
+ },
+ {
+  "id": 272,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "三方平台出清同步是同步还是异步？"
+ },
+ {
+  "id": 273,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "DAOP WebSocket 客户端 SDK 是什么？"
+ },
+ {
+  "id": 274,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "96→1440 点兼容改造是怎么做的？"
+ },
+ {
+  "id": 275,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "三级曲线拆分具体怎么实现？"
+ },
+ {
+  "id": 276,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "签名失败怎么排查？"
+ },
+ {
+  "id": 277,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "三方平台出清同步失败怎么处理？"
+ },
+ {
+  "id": 278,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "技术栈是什么？"
+ },
+ {
+  "id": 279,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "主要业务模块有哪些？"
+ },
+ {
+  "id": 280,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "你说的这些技术是你选型的还是团队已经有的？"
+ },
+ {
+  "id": 281,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "Kafka 多集群怎么治理？"
+ },
+ {
+  "id": 282,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "双签名模式是什么？"
+ },
+ {
+  "id": 283,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "TDengine 双写的性能影响？"
+ },
+ {
+  "id": 284,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "这个项目上线了吗？服务多少客户？"
+ },
+ {
+  "id": 285,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "定时任务失败怎么重试？"
+ },
+ {
+  "id": 286,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "MySQL 主从延迟怎么处理？"
+ },
+ {
+  "id": 287,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "数据不一致怎么发现？"
+ },
+ {
+  "id": 288,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "容灾怎么做的？"
+ },
+ {
+  "id": 289,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "与后端 BFF 怎么对接？"
+ },
+ {
+  "id": 290,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "按 adCode 前缀分 topic 怎么实现？"
+ },
+ {
+  "id": 291,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "standard-protocol 的定位是什么？"
+ },
+ {
+  "id": 292,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "BFF 层的核心价值是什么？"
+ },
+ {
+  "id": 293,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "值得写进简历的亮点？"
+ },
+ {
+  "id": 294,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "\"三合一\"指哪三合？"
+ },
+ {
+  "id": 295,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "region1 覆盖哪些省份和平台？"
+ },
+ {
+  "id": 296,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "节点电价聚合的三种策略是什么？"
+ },
+ {
+  "id": 297,
+  "qType": 1,
+  "direction": "Java",
+  "category": "虚拟电厂",
+  "title": "这个项目是你独立做的还是团队做的？团队多大？"
+ },
+ {
+  "id": 298,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "这个项目到底是做什么的？为什么需要 9 个独立工程？"
+ },
+ {
+  "id": 299,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "EMS 下行与跨节点转发链路是怎么走的？"
+ },
+ {
+  "id": 300,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "OCPP 上行链路是怎么走的？"
+ },
+ {
+  "id": 301,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "整个平台的核心设计思想有哪些？"
+ },
+ {
+  "id": 302,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "EMS 上行数据链路是怎么走的？"
+ },
+ {
+  "id": 303,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "设备在线/离线状态是怎么维护的？滚动发布时怎么避免误离线？"
+ },
+ {
+  "id": 304,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Netty Pipeline 在整个平台里是怎么设计的？不同协议的差异怎么处理？"
+ },
+ {
+  "id": 305,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "9 个工程各自的职责是什么？边界怎么划？"
+ },
+ {
+  "id": 306,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Netty 的 bossGroup 和 workerGroup 分别做什么？"
+ },
+ {
+  "id": 307,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么选择 Netty，而不是原生 Socket 或每连接一个线程？"
+ },
+ {
+  "id": 308,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "OCPP Action 如何扩展？"
+ },
+ {
+  "id": 309,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "TCP 半包和业务协议分段有什么区别？"
+ },
+ {
+  "id": 310,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "OCPP 消息基本结构是什么？"
+ },
+ {
+  "id": 311,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "线上排查“命令超时”应看哪些点？"
+ },
+ {
+  "id": 312,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "这套平台最适合讲的设计模式是什么？"
+ },
+ {
+  "id": 313,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Redis 在整个平台里扮演什么角色？"
+ },
+ {
+  "id": 314,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "OCPP MeterValues 如何归一化？"
+ },
+ {
+  "id": 315,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "LengthFieldBasedFrameDecoder 的关键参数是什么？"
+ },
+ {
+  "id": 316,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么 Redis 不能保存 Netty Channel？"
+ },
+ {
+  "id": 317,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么旧连接的 channelInactive 会误删新连接？"
+ },
+ {
+  "id": 318,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "项目是否已经实现完整的 Exactly Once？"
+ },
+ {
+  "id": 319,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "gRPC 在平台里解决什么问题？和 HTTP 转发相比有什么优势？"
+ },
+ {
+  "id": 320,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何避免应答和超时同时完成两次？"
+ },
+ {
+  "id": 321,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "重复 StartTransaction 怎么处理？"
+ },
+ {
+  "id": 322,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何处理 Redis 路由存在但目标 Channel 已失效？"
+ },
+ {
+  "id": 323,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "什么是\"标准物模型转换\"？为什么需要它？"
+ },
+ {
+  "id": 324,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "DLQ 应保存哪些信息？"
+ },
+ {
+  "id": 325,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "协议探测为什么要等到最小字节数？"
+ },
+ {
+  "id": 326,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何把 Trace ID 传播到线程池？"
+ },
+ {
+  "id": 327,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "gRPC 转发为什么需要 deadline？"
+ },
+ {
+  "id": 328,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "粘包和半包为什么一定会出现？"
+ },
+ {
+  "id": 329,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何证明优化有效？"
+ },
+ {
+  "id": 330,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何新增一个厂商私有协议？"
+ },
+ {
+  "id": 331,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "项目中 Kafka 是唯一上行通道吗？"
+ },
+ {
+  "id": 332,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Kafka 批量消费为什么能提升吞吐？"
+ },
+ {
+  "id": 333,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "MANUAL_IMMEDIATE ACK 的含义是什么？"
+ },
+ {
+  "id": 334,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么静态密钥拼接 SHA-256 不等同于 HMAC？"
+ },
+ {
+  "id": 335,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Kafka 如何尽量保证同设备消息顺序？"
+ },
+ {
+  "id": 336,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "设备在命令发送过程中重连怎么办？"
+ },
+ {
+  "id": 337,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "储能拓扑为什么使用复合 ID？"
+ },
+ {
+  "id": 338,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何避免日志泄露设备凭据和业务数据？"
+ },
+ {
+  "id": 339,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "如何判断缓存的电芯快照还能使用？"
+ },
+ {
+  "id": 340,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么 finally ACK 有丢消息风险？"
+ },
+ {
+  "id": 341,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "累计电量为什么不能直接累加设备上报值？"
+ },
+ {
+  "id": 342,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "mTLS 和应用层签名分别解决什么问题？"
+ },
+ {
+  "id": 343,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "滚动发布离线差集方案是强一致的吗？"
+ },
+ {
+  "id": 344,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "Redis 中累计值如何保证原子更新？"
+ },
+ {
+  "id": 345,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "跨日订单如何计算今日电量？"
+ },
+ {
+  "id": 346,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "时间戳校验能完全防止重放吗？"
+ },
+ {
+  "id": 347,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "为什么异常不 ACK 又可能有问题？"
+ },
+ {
+  "id": 348,
+  "qType": 1,
+  "direction": "Java",
+  "category": "设备侧协议",
+  "title": "时间轮的复杂度优势是什么？"
+ },
+ {
+  "id": 349,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅watchdog如果遇到fullgc会怎么样？如何解决？"
+ },
+ {
+  "id": 350,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅使用虚拟线程后吞吐反而下降，为什么？"
+ },
+ {
+  "id": 351,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅消息积压数千万，要求一小时恢复，如何计算扩容规模？"
+ },
+ {
+  "id": 352,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅set x 1 命令执行 10 万次，AOF 文件里面有多少条？"
+ },
+ {
+  "id": 353,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅Spec Coding 与 Vibe Coding 的区别"
+ },
+ {
+  "id": 354,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅日常开发或者代码 Review 时，你会如何判断一条 SQL 是否存在性能问题？"
+ },
+ {
+  "id": 355,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅除了消息队列之外，还有哪些方式可以避免数据库因为突发流量导致压力过大？"
+ },
+ {
+  "id": 356,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅RAG为什么要做混合检索？"
+ },
+ {
+  "id": 357,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是Loop Engineering"
+ },
+ {
+  "id": 358,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅微服务架构中，如何防止服务雪崩？"
+ },
+ {
+  "id": 359,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "架构设计",
+  "title": "✅在开发 AI Agent 时，应该采用单 Agent 还是多 Agent 架构？拆分的判断标准是什么？"
+ },
+ {
+  "id": 360,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅怎么停止一个线程，为什么不推荐 stop？"
+ },
+ {
+  "id": 361,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅Agent开发简历模板——应届生"
+ },
+ {
+  "id": 362,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是Harness工程，和Prompt工程、Context工程有啥区别？"
+ },
+ {
+  "id": 363,
+  "qType": 1,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅Vibe Coding该怎么做？"
+ },
+ {
+  "id": 364,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅G1 的分区机制中，每个Region的大小是固定的吗？"
+ },
+ {
+  "id": 365,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是Skill的自进化机制？"
+ },
+ {
+  "id": 366,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是Vibe Coding（氛围编程）"
+ },
+ {
+  "id": 367,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅你认为Cursor编程体验好的主要原因是什么？"
+ },
+ {
+  "id": 368,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅你平时用过哪些AI Coding的工具吗？"
+ },
+ {
+  "id": 369,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Claude Code国内不能用，你是怎么用的？"
+ },
+ {
+  "id": 370,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "Spring",
+  "title": "✅Spring AI中的advisor机制了解吗？"
+ },
+ {
+  "id": 371,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "Spring",
+  "title": "✅SpringAI中ChatModel和ChatClient有啥区别？"
+ },
+ {
+  "id": 372,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅对接大模型的API哪些参数了解么？"
+ },
+ {
+  "id": 373,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅27届，数藏项目（订单、交易、用户模块）"
+ },
+ {
+  "id": 374,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Skill和MCP有什么区别？"
+ },
+ {
+  "id": 375,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是Agent Skill？"
+ },
+ {
+  "id": 376,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅在Java项目中集成大模型，用什么框架？"
+ },
+ {
+  "id": 377,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅XXL-JOB相比Spring中的@Scheduled有啥优势？"
+ },
+ {
+  "id": 378,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是ReAct Agent"
+ },
+ {
+  "id": 379,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是A2A，和MCP有什么区别？"
+ },
+ {
+  "id": 380,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅小红书靠MySQL抗秒杀的方案"
+ },
+ {
+  "id": 381,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅1年经验，数字藏品&电商项目"
+ },
+ {
+  "id": 382,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅消息队列在使用的时候可能会遇到哪些坑？"
+ },
+ {
+  "id": 383,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅配置中心的作用是什么？如何选型？"
+ },
+ {
+  "id": 384,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅new Thread().start() 创建一个线程时，操作系统层面发生了什么？"
+ },
+ {
+  "id": 385,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅application.yml 和 bootstrap.yml 这两个配置文件有什么区别？"
+ },
+ {
+  "id": 386,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是向量数据库？"
+ },
+ {
+  "id": 387,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅MySQL（pgsql）、Elasticsearch、mongodb、HBase、Redis，各适合什么场景？"
+ },
+ {
+  "id": 388,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅介绍下@Retryable的实现原理"
+ },
+ {
+  "id": 389,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅你知道有哪些退避策略吗？"
+ },
+ {
+  "id": 390,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Spring 7 和Spring Boot 4 都有哪些新特性？"
+ },
+ {
+  "id": 391,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是ILM（索引生命周期管理）？"
+ },
+ {
+  "id": 392,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅介绍下ES的Hot-Warm-Cold架构"
+ },
+ {
+  "id": 393,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Elasticsearch集群中的角色有哪些？"
+ },
+ {
+  "id": 394,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅27届，数藏项目，交易链路开发，秒杀"
+ },
+ {
+  "id": 395,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅8年，双非一本，车企区块链项目（溯源、NFT商城-订单）"
+ },
+ {
+  "id": 396,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Spring中@Transactional事务的实现原理"
+ },
+ {
+  "id": 397,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅6年经验，电商平台，分布式事务，分布式"
+ },
+ {
+  "id": 398,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅Java有协程吗？"
+ },
+ {
+  "id": 399,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程池有哪些核心参数？"
+ },
+ {
+  "id": 400,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅G1如何精确控制 STW的时间的？"
+ },
+ {
+  "id": 401,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅select * from table where a=1 and b>2 order by c,d,f 怎么加索引？"
+ },
+ {
+  "id": 402,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "AI产品",
+  "title": "✅什么是AI Agent？"
+ },
+ {
+  "id": 403,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅select x from table where a = 1 这条sql导致索引失效的原因有哪些？"
+ },
+ {
+  "id": 404,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅5000w数据查询电话号码后4位，如何优化？"
+ },
+ {
+  "id": 405,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现一个点赞系统？"
+ },
+ {
+  "id": 406,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何进行线程池调优？"
+ },
+ {
+  "id": 407,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅基于 bitset 实现高效的商品预约"
+ },
+ {
+  "id": 408,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅JDK25的ScopedValue是什么？为什么可以替代ThreadLocal？"
+ },
+ {
+  "id": 409,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson里面的锁是如何实现可重入的？"
+ },
+ {
+  "id": 410,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson里面的锁是怎么来防止误删的？"
+ },
+ {
+  "id": 411,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅普通消息、顺序消息的区别，在什么场景会用到？"
+ },
+ {
+  "id": 412,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何实现多级缓存的一致性？"
+ },
+ {
+  "id": 413,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅26届，阿里后端2面"
+ },
+ {
+  "id": 414,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅ZGC和CMS和G1的区别对比?"
+ },
+ {
+  "id": 415,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Java中有哪些锁?"
+ },
+ {
+  "id": 416,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是分布式事务中的三阶段提交（3PC）"
+ },
+ {
+  "id": 417,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅执行计划中的filtered的值有啥用？"
+ },
+ {
+  "id": 418,
+  "qType": 1,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅布隆过滤器无法删除的问题如何解决？"
+ },
+ {
+  "id": 419,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是布谷鸟过滤器，实现原理是什么？"
+ },
+ {
+  "id": 420,
+  "qType": 1,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅什么是雪花算法的时钟回拨问题，如何解决？"
+ },
+ {
+  "id": 421,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅26届，百度一面&二面 美团一面"
+ },
+ {
+  "id": 422,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅26届，双一流硕士，2段大厂实习"
+ },
+ {
+  "id": 423,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据对账时，如果日切时间点前后的数据不一致怎么办？"
+ },
+ {
+  "id": 424,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅3年经验，985本科，电商财务相关业务"
+ },
+ {
+  "id": 425,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅介绍下Kafka的数据存储结构？"
+ },
+ {
+  "id": 426,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果让你实现一个字符串的equals方法，你会如何实现？"
+ },
+ {
+  "id": 427,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果一个接口响应时间不符合预期，怎么排查跟解决？"
+ },
+ {
+  "id": 428,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅varchar(100)和varchar(10)有什么区别？"
+ },
+ {
+  "id": 429,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅exists和in有什么区别？如何选择？"
+ },
+ {
+  "id": 430,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅端口冲突问题如何定位和解决"
+ },
+ {
+  "id": 431,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是活锁，和死锁有什么区别？"
+ },
+ {
+  "id": 432,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅介绍下JUC，都有哪些工具类？"
+ },
+ {
+  "id": 433,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅HTTP不同版本之间的区别？"
+ },
+ {
+  "id": 434,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Integer a=1000，Integer b=1000，==是什么结果，如果是100呢？"
+ },
+ {
+  "id": 435,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL千万级大表中如何增加字段？"
+ },
+ {
+  "id": 436,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中的hash和Java中的HashMap有啥区别？"
+ },
+ {
+  "id": 437,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是伪共享，如何解决伪共享？"
+ },
+ {
+  "id": 438,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅用了本地消息表的方案，如果下游执行失败了上游如何回滚？"
+ },
+ {
+  "id": 439,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅EasyExcel为啥内存占用小？"
+ },
+ {
+  "id": 440,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅了解Redis的内存碎片吗？"
+ },
+ {
+  "id": 441,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL能保证数据100%不丢吗？"
+ },
+ {
+  "id": 442,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅write和fsync的区别是什么？"
+ },
+ {
+  "id": 443,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅动态线程池的原理是什么？"
+ },
+ {
+  "id": 444,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的ZipList、SkipList和ListPack之间有什么区别？"
+ },
+ {
+  "id": 445,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中的ListPack是如何解决级联更新问题的？"
+ },
+ {
+  "id": 446,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅介绍下Redis中的ZipList和他的级联更新问题"
+ },
+ {
+  "id": 447,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅ZSet为什么在数据量少的时候用ZipList，而在数据量大的时候转成SkipList？"
+ },
+ {
+  "id": 448,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅HTTP 301跳转和302跳转有什么区别？"
+ },
+ {
+  "id": 449,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅让你实现一个短链服务，你会考虑哪些问题?"
+ },
+ {
+  "id": 450,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Oracle为什么用B-树索引？"
+ },
+ {
+  "id": 451,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅4年经验，上海某跨境电商，千万级大表经验"
+ },
+ {
+  "id": 452,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅日志打印导致CPU飙高问题排查"
+ },
+ {
+  "id": 453,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅能不能介绍下你项目的整体架构情况"
+ },
+ {
+  "id": 454,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅订单号用了基因法之后，二次分表怎么办？"
+ },
+ {
+  "id": 455,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "Spring",
+  "title": "✅了解Spring AI吗，他都能干什么？"
+ },
+ {
+  "id": 456,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅RocketMQ如果重复消费了，可能是什么原因导致的？"
+ },
+ {
+  "id": 457,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅RocketMQ如果丢消息了，可能的原因是什么？"
+ },
+ {
+  "id": 458,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅Kafka如果丢消息了，可能的原因是什么？"
+ },
+ {
+  "id": 459,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中的setnx和setex有啥区别？"
+ },
+ {
+  "id": 460,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅表中只有a,b,c 三个字段，比较select * 与 select a,b,c有什么区别。"
+ },
+ {
+  "id": 461,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅购物车中如何解决重复下单的问题？"
+ },
+ {
+  "id": 462,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅Kafka的批量消费如何确保消息不丢？"
+ },
+ {
+  "id": 463,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅Kafka如何实现批量消费？"
+ },
+ {
+  "id": 464,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程池中使用ThreadLocal会有哪些潜在风险？"
+ },
+ {
+  "id": 465,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何在 Java 中实现高效的异步编程？如何避免回调地狱？"
+ },
+ {
+  "id": 466,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何实现无锁化编程？"
+ },
+ {
+  "id": 467,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅synchronized 的锁能降级吗？"
+ },
+ {
+  "id": 468,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅sychronized是非公平锁吗，那么是如何体现的？"
+ },
+ {
+  "id": 469,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么虚拟线程尽量避免使用ThreadLocal"
+ },
+ {
+  "id": 470,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么虚拟线程不要和线程池一起用？"
+ },
+ {
+  "id": 471,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么虚拟线程不能用synchronized？"
+ },
+ {
+  "id": 472,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅有了MESI为啥还需要JMM？"
+ },
+ {
+  "id": 473,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅AQS为什么采用双向链表？"
+ },
+ {
+  "id": 474,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是AQS的独占模式和共享模式？"
+ },
+ {
+  "id": 475,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅AQS的同步队列和条件队列原理？"
+ },
+ {
+  "id": 476,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅有了CAS为啥还需要volatile？"
+ },
+ {
+  "id": 477,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅到底啥是内存屏障？到底怎么加的？"
+ },
+ {
+  "id": 478,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅ThreadLocal为什么会导致内存泄漏？如何解决的？"
+ },
+ {
+  "id": 479,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅ThreadLocal的应用场景有哪些？"
+ },
+ {
+  "id": 480,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅happens-before和as-if-serial有啥区别和联系？"
+ },
+ {
+  "id": 481,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何让Java的线程池顺序执行任务？"
+ },
+ {
+  "id": 482,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是happens-before原则？"
+ },
+ {
+  "id": 483,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅Java线程出现异常，进程为啥不会退出？"
+ },
+ {
+  "id": 484,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么不能在try-catch中捕获子线程的异常?"
+ },
+ {
+  "id": 485,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何实现主线程捕获子线程异常"
+ },
+ {
+  "id": 486,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是可重入锁，怎么实现可重入锁？"
+ },
+ {
+  "id": 487,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为什么JDK 15要废弃偏向锁？"
+ },
+ {
+  "id": 488,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅Java是如何判断一个线程是否存活的？"
+ },
+ {
+  "id": 489,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程是如何被调度的？"
+ },
+ {
+  "id": 490,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程池的拒绝策略有哪些？"
+ },
+ {
+  "id": 491,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么不建议通过Executors构建线程池"
+ },
+ {
+  "id": 492,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅有哪些实现线程安全的方案?"
+ },
+ {
+  "id": 493,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Thread.sleep(0)的作用是什么？"
+ },
+ {
+  "id": 494,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何保证多线程下 i++ 结果正确？"
+ },
+ {
+  "id": 495,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅AQS是如何实现线程的等待和唤醒的？"
+ },
+ {
+  "id": 496,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅有了InheritableThreadLocal为啥还需要TransmittableThreadLocal？"
+ },
+ {
+  "id": 497,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅ForkJoinPool和ThreadPoolExecutor区别是什么？"
+ },
+ {
+  "id": 498,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是总线嗅探和总线风暴，和JMM有什么关系？"
+ },
+ {
+  "id": 499,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅CompletableFuture的底层是如何实现的？"
+ },
+ {
+  "id": 500,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅三个线程分别顺序打印0-100"
+ },
+ {
+  "id": 501,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何对多线程进行编排"
+ },
+ {
+  "id": 502,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅有三个线程T1,T2,T3如何保证顺序执行？"
+ },
+ {
+  "id": 503,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅父子线程之间怎么共享/传递数据？"
+ },
+ {
+  "id": 504,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅CountDownLatch、CyclicBarrier、Semaphore区别？"
+ },
+ {
+  "id": 505,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅LongAdder和AtomicLong的区别？"
+ },
+ {
+  "id": 506,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅公平锁和非公平锁的区别？"
+ },
+ {
+  "id": 507,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅synchronized和reentrantLock区别？"
+ },
+ {
+  "id": 508,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅CAS在操作系统层面是如何保证原子性的？"
+ },
+ {
+  "id": 509,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是Unsafe？"
+ },
+ {
+  "id": 510,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是CAS？存在什么问题？"
+ },
+ {
+  "id": 511,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅CAS一定有自旋吗？"
+ },
+ {
+  "id": 512,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅如何理解AQS？"
+ },
+ {
+  "id": 513,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅有了synchronized为什么还需要volatile?"
+ },
+ {
+  "id": 514,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅volatile是如何保证可见性和有序性的？"
+ },
+ {
+  "id": 515,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅int a = 1 是原子性操作吗"
+ },
+ {
+  "id": 516,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅volatile能保证原子性吗？为什么？"
+ },
+ {
+  "id": 517,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅synchronized的锁优化是怎样的？"
+ },
+ {
+  "id": 518,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅synchronized的重量级锁很慢，为什么还需要重量级锁？"
+ },
+ {
+  "id": 519,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅synchronized的锁升级过程是怎样的？"
+ },
+ {
+  "id": 520,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅synchronized是如何保证原子性、可见性、有序性的？"
+ },
+ {
+  "id": 521,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅synchronized锁的是什么？"
+ },
+ {
+  "id": 522,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅synchronized是怎么实现的？"
+ },
+ {
+  "id": 523,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅并发编程中的原子性和数据库ACID的原子性一样吗？"
+ },
+ {
+  "id": 524,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅什么是Java内存模型（JMM）？"
+ },
+ {
+  "id": 525,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是死锁，如何解决？"
+ },
+ {
+  "id": 526,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程同步的方式有哪些？"
+ },
+ {
+  "id": 527,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是ThreadLocal，如何实现的？"
+ },
+ {
+  "id": 528,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是线程池，如何实现的？"
+ },
+ {
+  "id": 529,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程数设定成多少更合适？"
+ },
+ {
+  "id": 530,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅run/start、wait/sleep、notify/notifyAll区别?"
+ },
+ {
+  "id": 531,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅创建线程有几种方式？"
+ },
+ {
+  "id": 532,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅JDK21 中的虚拟线程是怎么回事？"
+ },
+ {
+  "id": 533,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是守护线程，和普通线程有什么区别？"
+ },
+ {
+  "id": 534,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅线程有几种状态，状态之间的流转是怎样的？"
+ },
+ {
+  "id": 535,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是并发，什么是并行？"
+ },
+ {
+  "id": 536,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅能不能谈谈你对线程安全的理解？"
+ },
+ {
+  "id": 537,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅什么是多线程中的上下文切换？"
+ },
+ {
+  "id": 538,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅反射与封装是否矛盾？如何解决反射破坏封装不安全的问题？"
+ },
+ {
+  "id": 539,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅JDK 9中对字符串的拼接做了什么优化？"
+ },
+ {
+  "id": 540,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅BigDecimal和Long表示金额哪个更合适，怎么选择？"
+ },
+ {
+  "id": 541,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Stream的并行流一定比串行流更快吗？"
+ },
+ {
+  "id": 542,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅怎么修改一个类中的private修饰的String参数的值"
+ },
+ {
+  "id": 543,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅有了equals为啥需要hashCode方法？"
+ },
+ {
+  "id": 544,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java中的static都能用来修饰什么？"
+ },
+ {
+  "id": 545,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅为什么不建议使用异常控制业务流程"
+ },
+ {
+  "id": 546,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅为什么Java中的main方法必须是public static void的？"
+ },
+ {
+  "id": 547,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅为什么这段代码在JDK不同版本中结果不同"
+ },
+ {
+  "id": 548,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么建议自定义一个无参构造函数"
+ },
+ {
+  "id": 549,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅final、finally、finalize有什么区别"
+ },
+ {
+  "id": 550,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅try中return A，catch中return B，finally中return C，最终返回值是什么？"
+ },
+ {
+  "id": 551,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么建议多用组合少用继承？"
+ },
+ {
+  "id": 552,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Java中Timer实现定时调度的原理是什么？"
+ },
+ {
+  "id": 553,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅String中intern的原理是什么？"
+ },
+ {
+  "id": 554,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅String是如何实现不可变的？"
+ },
+ {
+  "id": 555,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅字符串常量是什么时候进入到字符串常量池的？"
+ },
+ {
+  "id": 556,
+  "qType": 0,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅Arrays.sort是使用什么排序算法实现的？"
+ },
+ {
+  "id": 557,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅为什么JDK 9中把String的char[]改成了byte[]？"
+ },
+ {
+  "id": 558,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅ClassNotFoundException和NoClassDefFoundError的区别是什么？"
+ },
+ {
+  "id": 559,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅while(true)和for(;;)哪个性能好？"
+ },
+ {
+  "id": 560,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅char能存储中文吗？"
+ },
+ {
+  "id": 561,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是UUID，能保证唯一吗？"
+ },
+ {
+  "id": 562,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅JDK新版本中都有哪些新特性？"
+ },
+ {
+  "id": 563,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅SimpleDateFormat是线程安全的吗？使用时应该注意什么？"
+ },
+ {
+  "id": 564,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅现在JDK的最新版本是什么？"
+ },
+ {
+  "id": 565,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅什么是深拷贝和浅拷贝？"
+ },
+ {
+  "id": 566,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Java是值传递还是引用传递？"
+ },
+ {
+  "id": 567,
+  "qType": 0,
+  "direction": "AI产品",
+  "category": "操作系统",
+  "title": "✅什么是AIO、BIO和NIO？"
+ },
+ {
+  "id": 568,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java中的枚举有什么特点和好处"
+ },
+ {
+  "id": 569,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅finally中代码一定会执行吗？"
+ },
+ {
+  "id": 570,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅以下关于异常处理的代码有哪些问题"
+ },
+ {
+  "id": 571,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java中异常分哪两类，有什么区别？"
+ },
+ {
+  "id": 572,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅serialVersionUID 有何用途? 如果没定义会有什么问题？"
+ },
+ {
+  "id": 573,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅你知道fastjson的反序列化漏洞吗"
+ },
+ {
+  "id": 574,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java序列化的原理是啥"
+ },
+ {
+  "id": 575,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅什么是序列化与反序列化"
+ },
+ {
+  "id": 576,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java注解的作用是啥"
+ },
+ {
+  "id": 577,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Java的动态代理如何实现？"
+ },
+ {
+  "id": 578,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Java中创建对象有哪些种方式"
+ },
+ {
+  "id": 579,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅什么是反射机制？为什么反射慢？"
+ },
+ {
+  "id": 580,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅什么是SPI，和API有啥区别"
+ },
+ {
+  "id": 581,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅泛型中上下界限定符extends 和 super有什么区别？"
+ },
+ {
+  "id": 582,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是类型擦除？"
+ },
+ {
+  "id": 583,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅泛型中K T V E ？ Object等分别代表什么含义。"
+ },
+ {
+  "id": 584,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅什么是泛型？有什么好处？"
+ },
+ {
+  "id": 585,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅说几个常见的语法糖？"
+ },
+ {
+  "id": 586,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Lambda表达式是如何实现的？"
+ },
+ {
+  "id": 587,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅常见的字符编码有哪些？有什么区别？"
+ },
+ {
+  "id": 588,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅RPC接口返回中，使用基本类型还是包装类？"
+ },
+ {
+  "id": 589,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅String有长度限制吗？是多少？"
+ },
+ {
+  "id": 590,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅String a = \"ab\"; String b = \"a\" + \"b\"; a == b 吗？"
+ },
+ {
+  "id": 591,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅String str=new String(\"hollis\")创建了几个对象？"
+ },
+ {
+  "id": 592,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅String为什么设计成不可变的？"
+ },
+ {
+  "id": 593,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅String、StringBuilder和StringBuffer的区别？"
+ },
+ {
+  "id": 594,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么对Java中的负数取绝对值结果不一定是正数？"
+ },
+ {
+  "id": 595,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅BigDecimal(double)和BigDecimal(String)有什么区别？"
+ },
+ {
+  "id": 596,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么不能用浮点数表示金额？"
+ },
+ {
+  "id": 597,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅为什么不能用BigDecimal的equals方法做等值比较？"
+ },
+ {
+  "id": 598,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Java中有了基本类型为什么还需要包装类？"
+ },
+ {
+  "id": 599,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何理解Java中的多态？"
+ },
+ {
+  "id": 600,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅接口和抽象类的区别，如何选择？"
+ },
+ {
+  "id": 601,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何理解面向对象和面向过程？"
+ },
+ {
+  "id": 602,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么Java不支持多继承？"
+ },
+ {
+  "id": 603,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅Java和C++主要区别有哪些？各有哪些优缺点？"
+ },
+ {
+  "id": 604,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅基于XXL-JOB的分片实现分库分表后的扫表"
+ },
+ {
+  "id": 605,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅利用雪花算法+Redis 自增 ID，实现唯一订单号生成"
+ },
+ {
+  "id": 606,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅基于状态机+乐观锁解决订单支付和关单的并发问题"
+ },
+ {
+  "id": 607,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅基于Token校验避免订单重复提交"
+ },
+ {
+  "id": 608,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅基于TTL 解决线程池中 ThreadLocal 线程无法共享的问题"
+ },
+ {
+  "id": 609,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅基于Redis的zset实现秒级排行榜"
+ },
+ {
+  "id": 610,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅通过热点数据预热、多级缓存、异步化编程等方式解决热门数据接口耗时长问题"
+ },
+ {
+  "id": 611,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅基于EasyExcel+线程池解决POI文件导出时的内存溢出及超时问题"
+ },
+ {
+  "id": 612,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅基于EasyExcel+线程池+批量插入实现百万级数据导入"
+ },
+ {
+  "id": 613,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅为了防止接口被恶意调用，设计API秘钥方式提升接口安全性，并通过滑动窗口粗实现接口调用限流。"
+ },
+ {
+  "id": 614,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅基于本地消息表实现分布式事务保证最终一致性"
+ },
+ {
+  "id": 615,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅使用自定义注解+切面减少冗余代码，提升代码的鲁棒性"
+ },
+ {
+  "id": 616,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅使用quartz定时任务实现支付单自动关单功能，并引入多线程+分段解决扫表延迟的问题"
+ },
+ {
+  "id": 617,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅基于Redis的分布式锁，解决短信验证码重复发放等问题"
+ },
+ {
+  "id": 618,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅通过采用“一锁二判三更新”方式设计接口幂等，解决支付单重复支付的问题"
+ },
+ {
+  "id": 619,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅使用CompletableFuture完成并发编排，提升接口性能"
+ },
+ {
+  "id": 620,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅基于Spring Event，实现同步转异步，解决定时任务扫表导致数据库连接池不够的问题"
+ },
+ {
+  "id": 621,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅线上服务器如果磁盘满了，你会如何处理？"
+ },
+ {
+  "id": 622,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅引入分布式锁解决并发问题"
+ },
+ {
+  "id": 623,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅服务器被注入挖矿木马问题排查"
+ },
+ {
+  "id": 624,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅回表导致慢 SQL 问题排查"
+ },
+ {
+  "id": 625,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅服务器突然 ssh 连不上了，可能是什么问题？"
+ },
+ {
+  "id": 626,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅程序运行期发生ClassNotFoundException 可能是什么原因？"
+ },
+ {
+  "id": 627,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅Java进程突然挂了，可能是什么原因？"
+ },
+ {
+  "id": 628,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅服务发布分10批，第一批发完后负载很高后面恢复正常，如何处理？"
+ },
+ {
+  "id": 629,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅死循环会导致CPU使用率升高吗？为什么？"
+ },
+ {
+  "id": 630,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅死锁会导致CPU使用率升高吗？为什么？"
+ },
+ {
+  "id": 631,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅数据倾斜导致的频繁FullGC问题排查"
+ },
+ {
+  "id": 632,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅频繁FullGC问题排查(2)"
+ },
+ {
+  "id": 633,
+  "qType": 1,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅如何排查网络问题？"
+ },
+ {
+  "id": 634,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅POI导致内存溢出排查"
+ },
+ {
+  "id": 635,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何使用jstack分析死锁"
+ },
+ {
+  "id": 636,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Sort aborted问题排查过程"
+ },
+ {
+  "id": 637,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅频繁FullGC问题排查"
+ },
+ {
+  "id": 638,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅慢SQL问题排查"
+ },
+ {
+  "id": 639,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Arthas统计方法耗时的原理是什么？"
+ },
+ {
+  "id": 640,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅Load飙高问题排查过程"
+ },
+ {
+  "id": 641,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅OOM问题排查过程"
+ },
+ {
+  "id": 642,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅CPU飙高问题排查过程（2）"
+ },
+ {
+  "id": 643,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库CPU被打满排查过程"
+ },
+ {
+  "id": 644,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库连接池满排查过程"
+ },
+ {
+  "id": 645,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅CPU飙高问题排查过程（1）"
+ },
+ {
+  "id": 646,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅数据库死锁问题排查过程"
+ },
+ {
+  "id": 647,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅RocketMQ消费堆积问题排查"
+ },
+ {
+  "id": 648,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅RT飙高问题排查过程"
+ },
+ {
+  "id": 649,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅扫表任务，如何写SQL可以避免出现跳页的情况？"
+ },
+ {
+  "id": 650,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅阿里出的Java开发手册看过吗，对哪条规约印象深刻？"
+ },
+ {
+  "id": 651,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如果设计一个缓存，需要考虑哪些方面？"
+ },
+ {
+  "id": 652,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅A线程获取Redis分布式锁，但那一刻做了主从的切换，B线程能获取到锁吗？"
+ },
+ {
+  "id": 653,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅有一个银行系统，对实时性要求比较高，你会怎么选择垃圾回收器？"
+ },
+ {
+  "id": 654,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅百万级会员的用户平台，如何实现快到期的会员的消息提醒？"
+ },
+ {
+  "id": 655,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为了避免丢消息问题需要落表，如何设计这张消息表？"
+ },
+ {
+  "id": 656,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅5亿条数据放到布隆过滤器中，大概需要多大内存？如何估算？"
+ },
+ {
+  "id": 657,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis和MySQL的一次普通查询，RT在什么范围内是合理的？"
+ },
+ {
+  "id": 658,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅假设还有很多内存，有什么情况还会频繁fullgc？"
+ },
+ {
+  "id": 659,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅压测600没问题，上线后300就扛不住了，可能是什么原因？"
+ },
+ {
+  "id": 660,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅有一张上百万条数据的单表，从前端页面、Java后台、数据库三个层面做查询优化"
+ },
+ {
+  "id": 661,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅下单支付过程，点击跳转支付，输入密码，支付完成后跳转到订单页，整个过程可能会有什么问题？架构方面做哪些设计？"
+ },
+ {
+  "id": 662,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅用@Scheduled执行定时任务，如何避免集群的并发问题"
+ },
+ {
+  "id": 663,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅如果有1TB的数据需要排序，但只有32GB的内存如何排序处理？"
+ },
+ {
+  "id": 664,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何从 1TB 的搜索日志中找出搜索量最高的 10 个关键词？"
+ },
+ {
+  "id": 665,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果token被窃取了，是不是就能伪造登陆了？"
+ },
+ {
+  "id": 666,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis保存库存的时候，如何避免被Redis清理掉？"
+ },
+ {
+  "id": 667,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅库存扣减、创建订单，如何拆成TCC？"
+ },
+ {
+  "id": 668,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅防止接口被恶意刷流量，除了限流还应在代码层面做哪些防护？"
+ },
+ {
+  "id": 669,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL如果突然断电，会发生数据丢失吗？"
+ },
+ {
+  "id": 670,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果让你实现短链服务，如何生成不重复的短链地址？"
+ },
+ {
+  "id": 671,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis、MySQL和MongoDB的区别是什么，各自适用场景呢？"
+ },
+ {
+  "id": 672,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis实现分布式锁，加锁的时候，redis不可用了咋整？"
+ },
+ {
+  "id": 673,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Java基础",
+  "title": "✅第三方接口不稳定经常超时，如何处理三方接口异常不影响自己接口"
+ },
+ {
+  "id": 674,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是数据归档，一般是怎么做的？"
+ },
+ {
+  "id": 675,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL千万级数据量，查询如何做优化？"
+ },
+ {
+  "id": 676,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL单表一千万条数据怎么做分页查询？"
+ },
+ {
+  "id": 677,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅MQ出现消息乱序了如何解决？"
+ },
+ {
+  "id": 678,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅在for循环中调用数据库，有什么缺点？如何优化？"
+ },
+ {
+  "id": 679,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅5 分钟内最多允许用户尝试登录 3 次，如果错误次数超过限制，需要对该用户进行锁定。如何实现？"
+ },
+ {
+  "id": 680,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅两个不相关的网站A和B，如何实现A登录B也能自动登录"
+ },
+ {
+  "id": 681,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅秒杀场景下，怎么加库存？"
+ },
+ {
+  "id": 682,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅有100个优惠券，有几千万流量，怎么保证服务器不跨掉，怎么保证最前面的人能抢到这个券？"
+ },
+ {
+  "id": 683,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅项目中需要应用发布和ddl变更，需要如何保证不出错？"
+ },
+ {
+  "id": 684,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅账户里面只有十块钱，同时发来两笔订单一共大于十块钱，怎么保证不超花？"
+ },
+ {
+  "id": 685,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅服务器有多个节点，线上出现用户进入缓慢，监控服务器cpu和缓存没有什么压力，可以从哪些方面排查？"
+ },
+ {
+  "id": 686,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅全国的酒店价格（千万级）需要在某个瞬间比如7点发生变动，怎样高性能准点去进行变更"
+ },
+ {
+  "id": 687,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅一个表有用户和时间两个列，现有3个需求：根据用户查；根据日期查；根据日期和用户查；问怎么建立索引？"
+ },
+ {
+  "id": 688,
+  "qType": 1,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅做一个过滤黑名单网址的系统，你觉得要怎么实现，会用到哪些数据结构？"
+ },
+ {
+  "id": 689,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅进入电梯里断网后又恢复刚开始为什么网络慢？"
+ },
+ {
+  "id": 690,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅外卖系统，一天一千万条数据，用户需要查到近30天的数据，商家也要查询到30天的数据，怎么设计表？"
+ },
+ {
+  "id": 691,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅不用大于号小于号怎么判断两个正整数大小？"
+ },
+ {
+  "id": 692,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅把商品加入购物车时断网了，该怎么在重新联网时同步？"
+ },
+ {
+  "id": 693,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅大量的手机号码被标记成骚扰电话，如何存储这些号码?"
+ },
+ {
+  "id": 694,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅a,b 的联合索引，select b where a = xx，无法走索引覆盖什么原因？"
+ },
+ {
+  "id": 695,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅读取一千个文件，一个线程读取和开十个线程读取，哪种方式效率高？"
+ },
+ {
+  "id": 696,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅调用第三方接口支付时，第三方接口显示支付成功，但是在调用方显示支付失败，问题可能出在哪里"
+ },
+ {
+  "id": 697,
+  "qType": 1,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅分布式系统，用户登录信息保存在服务器A上，服务器B如何获取到共享Session"
+ },
+ {
+  "id": 698,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅实现一个登录拉黑功能，实现拉黑用户和把已经登陆用户踢下线。"
+ },
+ {
+  "id": 699,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅项目中，如果日志打印成为瓶颈，该如何优化？"
+ },
+ {
+  "id": 700,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅分库分表时，每个城市的人口不一样，有的密集，有的稀疏，如何实现均匀分布？"
+ },
+ {
+  "id": 701,
+  "qType": 1,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅应用启动后前几分钟，Load、RT、CPU等飙高，如何定位，可能的原因是什么？"
+ },
+ {
+  "id": 702,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅给第三方提供接口调用，需要注意些什么？"
+ },
+ {
+  "id": 703,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅代码中使用长事务，会带来哪些问题？"
+ },
+ {
+  "id": 704,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 的内存如果用满了，会挂吗？"
+ },
+ {
+  "id": 705,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅你认为分布式架构一定比单体架构要好吗？"
+ },
+ {
+  "id": 706,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅大型电商的订单系统，如何设计分库分表方案？"
+ },
+ {
+  "id": 707,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 如果挂了，你怎么办？"
+ },
+ {
+  "id": 708,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅为什么一定要做限流？不应该服务好客户吗？不应该是加机器吗？"
+ },
+ {
+  "id": 709,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现百万级排行榜功能？"
+ },
+ {
+  "id": 710,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Spring Event和MQ有什么区别？各自适用场景是什么？"
+ },
+ {
+  "id": 711,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅为什么不直接用原生的BlockinQueue做消息队列"
+ },
+ {
+  "id": 712,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为什么不用分布式锁来实现秒杀？"
+ },
+ {
+  "id": 713,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么很多公司数据库不允许物理删除(delete) 数据"
+ },
+ {
+  "id": 714,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅数据库乐观锁和悲观锁以及redis分布式锁的区别和使用场景？"
+ },
+ {
+  "id": 715,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅加分布式锁之后影响并发了怎么办？"
+ },
+ {
+  "id": 716,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅使用分布式锁时，分布式锁加在事务外面还是里面，有什么区别？"
+ },
+ {
+  "id": 717,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现一个抢红包功能？"
+ },
+ {
+  "id": 718,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何做平滑的数据迁移?"
+ },
+ {
+  "id": 719,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现敏感词过滤？"
+ },
+ {
+  "id": 720,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为啥不要在事务中做外部调用？"
+ },
+ {
+  "id": 721,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅为什么不建议使用MQ实现订单到期关闭？"
+ },
+ {
+  "id": 722,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅一次RPC请求，客户端显示超时，但是服务端不超时，可能是什么原因？"
+ },
+ {
+  "id": 723,
+  "qType": 1,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅如果要存IP地址，用什么数据类型比较好？"
+ },
+ {
+  "id": 724,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何做SQL调优：用了主键索引反而查询很慢？"
+ },
+ {
+  "id": 725,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何预估一个系统的QPS？"
+ },
+ {
+  "id": 726,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅4C8G *16台 和 8C16G*8台，不考虑成本的情况怎么选？"
+ },
+ {
+  "id": 727,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅应用占用内存持续增长，但是堆内存、元空间都没变化，可能是什么原因？"
+ },
+ {
+  "id": 728,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅4C8G的机器，各项系统指标，什么范围算是正常？"
+ },
+ {
+  "id": 729,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅和其他公司做数据交互时，有什么需要注意的？"
+ },
+ {
+  "id": 730,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果需要跨库join，该如何实现？"
+ },
+ {
+  "id": 731,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现百万级数据从Excel导入到数据库？"
+ },
+ {
+  "id": 732,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库逻辑删除后，怎么做唯一性约束？"
+ },
+ {
+  "id": 733,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何实现缓存的预热？"
+ },
+ {
+  "id": 734,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如果单表数据量大，只能考虑分库分表吗？"
+ },
+ {
+  "id": 735,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅电商下单场景，如何设计一个数据一致性方案？"
+ },
+ {
+  "id": 736,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅在100M内存下存储一亿个整数，其范围在１到2亿，如何快速判断给定到一个整数值是否存在？"
+ },
+ {
+  "id": 737,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅用了一锁二查三更新，为啥还出现了重复数据？"
+ },
+ {
+  "id": 738,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅一个接口3000QPS，接口RT为200MS，预估需要几台机器？"
+ },
+ {
+  "id": 739,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅MySQL 里有 2000W 数据，Redis 中只存 20W 的数据，如何保证 Redis 中的数据都是热点数据?"
+ },
+ {
+  "id": 740,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅和外部机构交互如何防止被外部服务不可用而拖垮"
+ },
+ {
+  "id": 741,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL热点数据更新会带来哪些问题？"
+ },
+ {
+  "id": 742,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅高并发的库存系统，在数据库扣减库存，怎么实现？"
+ },
+ {
+  "id": 743,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为什么MySQL用B+树，MongoDB用B树？"
+ },
+ {
+  "id": 744,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL千万级大表如何做数据清理？"
+ },
+ {
+  "id": 745,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅线上接口如果响应很慢如何去排查定位问题呢？"
+ },
+ {
+  "id": 746,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅怎么做数据对账？"
+ },
+ {
+  "id": 747,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅InnoDB为什么不用跳表，Redis为什么不用B+树？"
+ },
+ {
+  "id": 748,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅说一说多级缓存是如何应用的？"
+ },
+ {
+  "id": 749,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅从B+树的角度分析为什么单表2000万要考虑分表？？"
+ },
+ {
+  "id": 750,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅40亿个QQ号，限制1G内存，如何去重？"
+ },
+ {
+  "id": 751,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅索引失效的问题是如何排查的，有哪些种情况？"
+ },
+ {
+  "id": 752,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅不使用synchronized和Lock如何设计一个线程安全的单例？"
+ },
+ {
+  "id": 753,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅你是如何进行SQL调优的？"
+ },
+ {
+  "id": 754,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅如何解决消息重复消费、重复下单等问题？"
+ },
+ {
+  "id": 755,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅一个支付单，多个渠道同时支付成功了怎么办？"
+ },
+ {
+  "id": 756,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅一个订单，在11:00超时关闭，但在11:00也支付成功了，怎么办？"
+ },
+ {
+  "id": 757,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅Kafka，单分区单消费者实例，如何提高吞吐量"
+ },
+ {
+  "id": 758,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅如果让你实现一个RPC框架，会考虑用哪些技术解决哪些问题？"
+ },
+ {
+  "id": 759,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现\"查找附近的人\"功能？"
+ },
+ {
+  "id": 760,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅消息队列使用拉模式好还是推模式好？为什么？"
+ },
+ {
+  "id": 761,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的zset实现排行榜，实现分数相同按照时间顺序排序，怎么做？"
+ },
+ {
+  "id": 762,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何用Redis实现朋友圈点赞功能？"
+ },
+ {
+  "id": 763,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅库存扣减如何避免超卖和少卖？"
+ },
+ {
+  "id": 764,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅让你设计一个秒杀系统，你会考虑哪些问题？"
+ },
+ {
+  "id": 765,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何设计一个购物车功能？"
+ },
+ {
+  "id": 766,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅如果让你实现消息队列，会考虑哪些问题？"
+ },
+ {
+  "id": 767,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅让你设计一个订单号生成服务，该怎么做?"
+ },
+ {
+  "id": 768,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅不用redis分布式锁， 如何防止用户重复点击？"
+ },
+ {
+  "id": 769,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如果你的业务量突然提升100倍QPS你会怎么做？"
+ },
+ {
+  "id": 770,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅每天100w次登录请求，4C8G机器如何做JVM调优？"
+ },
+ {
+  "id": 771,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅订单到期关闭如何实现"
+ },
+ {
+  "id": 772,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅腾讯面试流程"
+ },
+ {
+  "id": 773,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅阿里巴巴面试流程"
+ },
+ {
+  "id": 774,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅字节跳动面试流程"
+ },
+ {
+  "id": 775,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历模板——3年（2）"
+ },
+ {
+  "id": 776,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历模板——1年"
+ },
+ {
+  "id": 777,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历模板——应届生（2）"
+ },
+ {
+  "id": 778,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历自查"
+ },
+ {
+  "id": 779,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅项目介绍如何准备"
+ },
+ {
+  "id": 780,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历指导"
+ },
+ {
+  "id": 781,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅面试前必须要准备哪些内容？"
+ },
+ {
+  "id": 782,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅简历模板——5年（3）"
+ },
+ {
+  "id": 783,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 8.0有哪些新特性？"
+ },
+ {
+  "id": 784,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中hash结构比string的好处有哪些？"
+ },
+ {
+  "id": 785,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的事务和MySQL的事务区别？"
+ },
+ {
+  "id": 786,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson 的 watchdog 什么情况下可能会失效？"
+ },
+ {
+  "id": 787,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis能完全保证数据不丢失吗？"
+ },
+ {
+  "id": 788,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅RDB和AOF的写回策略分别是什么？"
+ },
+ {
+  "id": 789,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson如何保证解锁的线程一定是加锁的线程？"
+ },
+ {
+  "id": 790,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何在 Redis Cluster 中执行 lua 脚本？"
+ },
+ {
+  "id": 791,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson 中为什么要废弃 RedLock，该用啥？"
+ },
+ {
+  "id": 792,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson解锁失败，watchdog会不会一直续期下去？"
+ },
+ {
+  "id": 793,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis Cluster 中使用事务和 lua 有什么限制？"
+ },
+ {
+  "id": 794,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis如何高效安全的遍历所有key"
+ },
+ {
+  "id": 795,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis实现分布锁的时候，哪些问题需要考虑？"
+ },
+ {
+  "id": 796,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何用setnx实现一个可重入锁？"
+ },
+ {
+  "id": 797,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅watchdog一直续期，那客户端挂了怎么办？"
+ },
+ {
+  "id": 798,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何用Redis实现乐观锁？"
+ },
+ {
+  "id": 799,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅为什么Redis不支持回滚？"
+ },
+ {
+  "id": 800,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson的lock和tryLock有什么区别？"
+ },
+ {
+  "id": 801,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的事务和Lua之间有哪些区别？"
+ },
+ {
+  "id": 802,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么是Redis的Pipeline，和事务有什么区别？"
+ },
+ {
+  "id": 803,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson和Jedis有啥区别？如何选择？"
+ },
+ {
+  "id": 804,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的Key和Value的设计原则有哪些？"
+ },
+ {
+  "id": 805,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何基于Redis实现滑动窗口限流？"
+ },
+ {
+  "id": 806,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中key过期了一定会立即删除吗"
+ },
+ {
+  "id": 807,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中有一批key瞬间过期，为什么其它key的读写效率会降低？"
+ },
+ {
+  "id": 808,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何基于Redisson实现一个延迟队列"
+ },
+ {
+  "id": 809,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅介绍下Redis集群的脑裂问题？"
+ },
+ {
+  "id": 810,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么是Redis的渐进式rehash"
+ },
+ {
+  "id": 811,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redisson的watchdog机制是怎么样的？"
+ },
+ {
+  "id": 812,
+  "qType": 0,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅为什么ZSet 既能支持高效的范围查询，还能以 O(1) 复杂度获取元素权重值？"
+ },
+ {
+  "id": 813,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是RedLock，他解决了什么问题？"
+ },
+ {
+  "id": 814,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何用Redisson实现分布式锁？"
+ },
+ {
+  "id": 815,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅对于 Redis 的操作，有哪些推荐的 Best Practices？"
+ },
+ {
+  "id": 816,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅除了做缓存，Redis还能用来干什么？"
+ },
+ {
+  "id": 817,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何用SETNX实现分布式锁？"
+ },
+ {
+  "id": 818,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis如何实现发布/订阅？"
+ },
+ {
+  "id": 819,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis如何实现延迟消息？"
+ },
+ {
+  "id": 820,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么需要延迟双删，两次删除的原因是什么？"
+ },
+ {
+  "id": 821,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅如何解决Redis和数据库的一致性问题？"
+ },
+ {
+  "id": 822,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么情况下会出现数据库和缓存不一致的问题？"
+ },
+ {
+  "id": 823,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么是缓存击穿、缓存穿透、缓存雪崩？"
+ },
+ {
+  "id": 824,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是大Key问题，如何解决？"
+ },
+ {
+  "id": 825,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的内存淘汰策略是怎么样的？"
+ },
+ {
+  "id": 826,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 的过期策略是怎么样的？"
+ },
+ {
+  "id": 827,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是热Key问题，如何解决热key问题"
+ },
+ {
+  "id": 828,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 的事务机制是怎样的？"
+ },
+ {
+  "id": 829,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的虚拟内存机制是什么？"
+ },
+ {
+  "id": 830,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis的持久化机制是怎样的？"
+ },
+ {
+  "id": 831,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 5.0中的 Stream是什么？"
+ },
+ {
+  "id": 832,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中的setnx命令为什么是原子性的"
+ },
+ {
+  "id": 833,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么Lua脚本可以保证原子性？"
+ },
+ {
+  "id": 834,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅为什么Redis 6.0引入了多线程？"
+ },
+ {
+  "id": 835,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis为什么被设计成是单线程的？"
+ },
+ {
+  "id": 836,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅为什么Redis设计成单线程也能这么快？"
+ },
+ {
+  "id": 837,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是GEO，有什么用？"
+ },
+ {
+  "id": 838,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis中的Zset是怎么实现的？"
+ },
+ {
+  "id": 839,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis为什么要自己定义SDS？"
+ },
+ {
+  "id": 840,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 支持哪几种数据类型？"
+ },
+ {
+  "id": 841,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis为什么这么快？"
+ },
+ {
+  "id": 842,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 与 Memcached 有什么区别？"
+ },
+ {
+  "id": 843,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 使用什么协议进行通信？"
+ },
+ {
+  "id": 844,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么是Redis的数据分片？"
+ },
+ {
+  "id": 845,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅介绍一下Redis的集群模式？"
+ },
+ {
+  "id": 846,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅Seata的AT模式会不会出现脏读？为什么？"
+ },
+ {
+  "id": 847,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅详细介绍下号段模式生成分布式ID的原理和优缺点？"
+ },
+ {
+  "id": 848,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis是AP的还是CP的？"
+ },
+ {
+  "id": 849,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是OAuth2？有什么用？"
+ },
+ {
+  "id": 850,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是事务消息，为什么需要事务消息？"
+ },
+ {
+  "id": 851,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 分布式锁和zk分布式锁哪个对死锁友好?"
+ },
+ {
+  "id": 852,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Redis 的分布式锁和 Zookeeper 的分布式锁有啥区别？"
+ },
+ {
+  "id": 853,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅Seata的AT模式和XA有什么区别？"
+ },
+ {
+  "id": 854,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅Seata的AT模式的实现原理"
+ },
+ {
+  "id": 855,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Seata的4种事务模式，各自适合的场景是什么？"
+ },
+ {
+  "id": 856,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅TCC是强一致性还是最终一致性？"
+ },
+ {
+  "id": 857,
+  "qType": 0,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅为什么不建议用数据库唯一性约束做幂等控制？"
+ },
+ {
+  "id": 858,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅TCC中，Confirm或者Cancel失败了怎么办？"
+ },
+ {
+  "id": 859,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅锁和分布式锁的核心区别是什么？"
+ },
+ {
+  "id": 860,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅什么是分布式数据库，有什么优势？"
+ },
+ {
+  "id": 861,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是Canal，他的工作原理是什么？"
+ },
+ {
+  "id": 862,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅定时任务扫表的缺点有什么？"
+ },
+ {
+  "id": 863,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅实现一个分布式锁需要考虑哪些问题？"
+ },
+ {
+  "id": 864,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何实现应用中的链路追踪？"
+ },
+ {
+  "id": 865,
+  "qType": 1,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅TCC的空回滚和悬挂是什么？如何解决？"
+ },
+ {
+  "id": 866,
+  "qType": 0,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅什么是一致性哈希？"
+ },
+ {
+  "id": 867,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅Seata的实现原理是什么"
+ },
+ {
+  "id": 868,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅Leaf生成分布式ID的原理？"
+ },
+ {
+  "id": 869,
+  "qType": 1,
+  "direction": "Java",
+  "category": "消息队列",
+  "title": "✅如何解决接口幂等的问题？"
+ },
+ {
+  "id": 870,
+  "qType": 0,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅什么是负载均衡，有哪些常见算法？"
+ },
+ {
+  "id": 871,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅分布式命名方案都有哪些？"
+ },
+ {
+  "id": 872,
+  "qType": 1,
+  "direction": "Java",
+  "category": "数据结构与算法",
+  "title": "✅什么是雪花算法，怎么保证不重复的？"
+ },
+ {
+  "id": 873,
+  "qType": 1,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅怎么实现分布式Session？"
+ },
+ {
+  "id": 874,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅分布式ID生成方案都有哪些？"
+ },
+ {
+  "id": 875,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅最大努力通知&事务消息&本地消息表三者区别是什么？"
+ },
+ {
+  "id": 876,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是最大努力通知？"
+ },
+ {
+  "id": 877,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何基于MQ实现分布式事务"
+ },
+ {
+  "id": 878,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何基于本地消息表实现分布式事务？"
+ },
+ {
+  "id": 879,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是柔性事务？"
+ },
+ {
+  "id": 880,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅什么是TCC，和2PC有什么区别？"
+ },
+ {
+  "id": 881,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅常见的分布式事务有哪些？"
+ },
+ {
+  "id": 882,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是分布式事务？"
+ },
+ {
+  "id": 883,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅分布式锁有几种实现方式？"
+ },
+ {
+  "id": 884,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是分布式事务中的两阶段提交（2PC）"
+ },
+ {
+  "id": 885,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是拜占庭将军问题"
+ },
+ {
+  "id": 886,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅什么是CAP理论，为什么不能同时满足？"
+ },
+ {
+  "id": 887,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅什么是分布式BASE理论？"
+ },
+ {
+  "id": 888,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅什么是分布式系统的一致性？"
+ },
+ {
+  "id": 889,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅什么是分布式系统？和集群的区别？"
+ },
+ {
+  "id": 890,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅各个微服务之间，有哪些调用（通信）方式？"
+ },
+ {
+  "id": 891,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅限流、降级、熔断有什么区别？"
+ },
+ {
+  "id": 892,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅什么是微服务的循环依赖？"
+ },
+ {
+  "id": 893,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅灰度发布、蓝绿部署、金丝雀部署都是什么？"
+ },
+ {
+  "id": 894,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅听说过ServiceMesh吗？是什么？"
+ },
+ {
+  "id": 895,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅微服务中的CI/CD了解吗？"
+ },
+ {
+  "id": 896,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是DevOps？"
+ },
+ {
+  "id": 897,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅微服务架构的服务治理有哪些实现方案？"
+ },
+ {
+  "id": 898,
+  "qType": 1,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅如何进行微服务的拆分？"
+ },
+ {
+  "id": 899,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是康威定律？"
+ },
+ {
+  "id": 900,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅SOA和微服务之间的主要区别是什么？"
+ },
+ {
+  "id": 901,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅什么是微服务架构？优势？特点？"
+ },
+ {
+  "id": 902,
+  "qType": 0,
+  "direction": "Java",
+  "category": "容器与云原生",
+  "title": "✅分布式和微服务的区别是什么？"
+ },
+ {
+  "id": 903,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty 中用了哪些设计模式？"
+ },
+ {
+  "id": 904,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty的Buffer为什么好用"
+ },
+ {
+  "id": 905,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty有哪些序列化协议？"
+ },
+ {
+  "id": 906,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅说说 Netty 的对象池技术？"
+ },
+ {
+  "id": 907,
+  "qType": 1,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty如何解决TCP粘包、拆包的问题的？"
+ },
+ {
+  "id": 908,
+  "qType": 1,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅Netty的线程模型是怎么样的？"
+ },
+ {
+  "id": 909,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅能不能说一说Netty的无锁化设计？"
+ },
+ {
+  "id": 910,
+  "qType": 1,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty的零拷贝是怎么实现的？"
+ },
+ {
+  "id": 911,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅Netty性能好的原因是什么？"
+ },
+ {
+  "id": 912,
+  "qType": 0,
+  "direction": "Java",
+  "category": "计算机网络",
+  "title": "✅为什么Netty适合做网络编程？"
+ },
+ {
+  "id": 913,
+  "qType": 1,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅Tomcat的类加载机制是怎么样的？"
+ },
+ {
+  "id": 914,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅介绍一下Tomcat的IO模型？"
+ },
+ {
+  "id": 915,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Tomcat与Web服务器（如Apache）之间的关系是什么？"
+ },
+ {
+  "id": 916,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅过滤器和拦截器的区别是什么？"
+ },
+ {
+  "id": 917,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Tomcat处理请求的过程是怎么样的？"
+ },
+ {
+  "id": 918,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅为什么Tomcat可以把线程数设置为200，而不是N+1？"
+ },
+ {
+  "id": 919,
+  "qType": 0,
+  "direction": "Java",
+  "category": "JVM",
+  "title": "✅Tomcat中有哪些类加载器?"
+ },
+ {
+  "id": 920,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Tomcat的启动流程是怎样的？"
+ },
+ {
+  "id": 921,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅MyBatis-Plus的分页原理是什么？"
+ },
+ {
+  "id": 922,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅MyBatis-Plus有什么用？"
+ },
+ {
+  "id": 923,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅PageHelper分页的原理是什么？"
+ },
+ {
+  "id": 924,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅RowBounds分页的原理是什么？"
+ },
+ {
+  "id": 925,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Mybatis可以实现动态SQL么？"
+ },
+ {
+  "id": 926,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅使用MyBatis如何实现分页？"
+ },
+ {
+  "id": 927,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis 是否支持延迟加载？实现原理是什么？"
+ },
+ {
+  "id": 928,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis用的什么连接池？"
+ },
+ {
+  "id": 929,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅Mybatis的缓存机制"
+ },
+ {
+  "id": 930,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis的工作原理？"
+ },
+ {
+  "id": 931,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis插件的运行原理？"
+ },
+ {
+  "id": 932,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅#和$的区别是什么？什么情况必须用$"
+ },
+ {
+  "id": 933,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis是如何实现字段映射的？"
+ },
+ {
+  "id": 934,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅Mybatis的优点有哪些？"
+ },
+ {
+  "id": 935,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Spring",
+  "title": "✅MyBatis与Hibernate有何不同？"
+ },
+ {
+  "id": 936,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是ORM，有哪些常用框架？"
+ },
+ {
+  "id": 937,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅PL/SQL 是什么，为什么使用 PL/SQL 而不是 SQL？"
+ },
+ {
+  "id": 938,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅ROWNUM 和 ROW_NUMBER() 的区别是什么？"
+ },
+ {
+  "id": 939,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Oracle中如何实现行转列和列转行？"
+ },
+ {
+  "id": 940,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Oracle 的事务隔离级别？"
+ },
+ {
+  "id": 941,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅介绍下函数索引、位图索引、空间索引？"
+ },
+ {
+  "id": 942,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是反向键索引，有什么用处？"
+ },
+ {
+  "id": 943,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅阿里巴巴的去 IOE架构中为什么废弃 Oracle"
+ },
+ {
+  "id": 944,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Oracle 支持哪些索引类型？"
+ },
+ {
+  "id": 945,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅Oracle 和 MySQL 的区别是什么？如何选择？"
+ },
+ {
+  "id": 946,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是视图，视图的作用是什么？"
+ },
+ {
+  "id": 947,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL如何实现不同隔离级别？"
+ },
+ {
+  "id": 948,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如果SQL中一定要有join，该如何优化？"
+ },
+ {
+  "id": 949,
+  "qType": 0,
+  "direction": "Java",
+  "category": "操作系统",
+  "title": "✅为什么要尽量避免使用select * ？"
+ },
+ {
+  "id": 950,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL建了abc的联合索引，底层会建a,ab, abc这3个索引么？"
+ },
+ {
+  "id": 951,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL事务ACID是如何实现的？"
+ },
+ {
+  "id": 952,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅一次insert操作，MySQL的几种log的写入顺序？"
+ },
+ {
+  "id": 953,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅a，b都有索引，select * from table where a = xx order by b。走哪个索引？"
+ },
+ {
+  "id": 954,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的update语句什么时候锁行什么时候锁表"
+ },
+ {
+  "id": 955,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为啥 like %xx不走索引？like xx%xxx走索引吗？为啥？"
+ },
+ {
+  "id": 956,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅limit的原理是什么？"
+ },
+ {
+  "id": 957,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是前缀索引，使用的时候要注意什么？"
+ },
+ {
+  "id": 958,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL如何实现行转列和列转行？"
+ },
+ {
+  "id": 959,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL做索引更新的时候，会锁表吗？"
+ },
+ {
+  "id": 960,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是MySQL的内存碎片？如何清理？"
+ },
+ {
+  "id": 961,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的BLOB和TEXT有什么区别?"
+ },
+ {
+  "id": 962,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅二级索引在索引覆盖时如何使用MVCC？"
+ },
+ {
+  "id": 963,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅undolog会一直存在吗？什么时候删除？"
+ },
+ {
+  "id": 964,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是ReadView，什么样的ReadView可见？"
+ },
+ {
+  "id": 965,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的优化器的索引成本是怎么算出来的？"
+ },
+ {
+  "id": 966,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL是AP的还是CP的系统？"
+ },
+ {
+  "id": 967,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅A,B,C的联合索引，按照 AB,AC,BC查询，能走索引吗？"
+ },
+ {
+  "id": 968,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是索引跳跃扫描"
+ },
+ {
+  "id": 969,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库扫表任务如何避免出现死循环"
+ },
+ {
+  "id": 970,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是数据库的锁升级，Innodb 支持吗？"
+ },
+ {
+  "id": 971,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL 为什么是小表驱动大表，为什么能提高查询性能？"
+ },
+ {
+  "id": 972,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅怎么比较两个索引的好坏？"
+ },
+ {
+  "id": 973,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL 中如何查看一个 SQL 的执行耗时"
+ },
+ {
+  "id": 974,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL 获取主键 id 的瓶颈在哪里？如何优化？"
+ },
+ {
+  "id": 975,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL为什么会有存储（内存）碎片？有什么危害？"
+ },
+ {
+  "id": 976,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是索引合并，原理是什么？"
+ },
+ {
+  "id": 977,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅a,b两个单独索引，where a=xx and b=xx 走哪个索引？为什么？"
+ },
+ {
+  "id": 978,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL用了函数一定会索引失效吗？"
+ },
+ {
+  "id": 979,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅从 innodb 的索引结构分析，为什么索引的 key 长度不能太长?"
+ },
+ {
+  "id": 980,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅Using filesort 能优化吗，怎么优化？"
+ },
+ {
+  "id": 981,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么情况会导致自增主键不连续？"
+ },
+ {
+  "id": 982,
+  "qType": 0,
+  "direction": "Java",
+  "category": "并发",
+  "title": "✅高并发情况下自增主键会不会重复，为什么？"
+ },
+ {
+  "id": 983,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么时候索引失效反而提升效率？"
+ },
+ {
+  "id": 984,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅InnoDB中的表级锁、页级锁、行级锁？"
+ },
+ {
+  "id": 985,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅truncate、delete、drop的区别？"
+ },
+ {
+  "id": 986,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅on和where有什么区别？"
+ },
+ {
+  "id": 987,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅一个查询语句的执行顺序是怎么样的？"
+ },
+ {
+  "id": 988,
+  "qType": 0,
+  "direction": "Java",
+  "category": "架构设计",
+  "title": "✅阿里的数据库能抗秒杀的原理"
+ },
+ {
+  "id": 989,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅联合索引是越多越好吗？"
+ },
+ {
+  "id": 990,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅唯一索引和主键索引的区别？"
+ },
+ {
+  "id": 991,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅为什么MySQL会选错索引，如何解决？"
+ },
+ {
+  "id": 992,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么不推荐使用外键？"
+ },
+ {
+  "id": 993,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是OnlineDDL"
+ },
+ {
+  "id": 994,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是MySQL的字典锁？"
+ },
+ {
+  "id": 995,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅where条件的顺序影响使用索引吗？"
+ },
+ {
+  "id": 996,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库加密后怎么做模糊查询？"
+ },
+ {
+  "id": 997,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅数据库怎么做加密和解密？"
+ },
+ {
+  "id": 998,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅为什么不建议使用存储过程？"
+ },
+ {
+  "id": 999,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL中like的模糊查询如何优化"
+ },
+ {
+  "id": 1000,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MyISAM 的索引结构是怎么样的，它存在的问题是什么？"
+ },
+ {
+  "id": 1001,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅为什么MySQL 8.0要取消查询缓存？"
+ },
+ {
+  "id": 1002,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅介绍下MySQL 5.7中的组提交"
+ },
+ {
+  "id": 1003,
+  "qType": 1,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅什么是数据库的主从延迟，如何解决？"
+ },
+ {
+  "id": 1004,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是事务的2阶段提交？"
+ },
+ {
+  "id": 1005,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的limit+order by为什么会数据重复？"
+ },
+ {
+  "id": 1006,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的深度分页如何优化"
+ },
+ {
+  "id": 1007,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的并行复制原理"
+ },
+ {
+  "id": 1008,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的binlog有几种格式"
+ },
+ {
+  "id": 1009,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅执行计划中，key有值，还是很慢怎么办？"
+ },
+ {
+  "id": 1010,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL自增主键用完了会怎么样？"
+ },
+ {
+  "id": 1011,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅数据库乐观锁的过程中，完全没有加任何锁吗？"
+ },
+ {
+  "id": 1012,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅buffer pool的读写过程是怎么样的？"
+ },
+ {
+  "id": 1013,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅什么是InnoDB的页分裂和页合并"
+ },
+ {
+  "id": 1014,
+  "qType": 0,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅什么是buffer pool？"
+ },
+ {
+  "id": 1015,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅SQL中PK、UK、CK、FK、DF是什么意思？"
+ },
+ {
+  "id": 1016,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL怎么做热点数据高效更新？"
+ },
+ {
+  "id": 1017,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL执行大事务会存在什么问题？"
+ },
+ {
+  "id": 1018,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的Hash Join是什么？"
+ },
+ {
+  "id": 1019,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL的驱动表是什么？MySQL怎么选的？"
+ },
+ {
+  "id": 1020,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅介绍一下InnoDB的数据页，和B+树的关系是什么？"
+ },
+ {
+  "id": 1021,
+  "qType": 0,
+  "direction": "Java",
+  "category": "Redis",
+  "title": "✅MySQL主从复制的过程"
+ },
+ {
+  "id": 1022,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅慢SQL的问题如何排查？"
+ },
+ {
+  "id": 1023,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅区分度不高的字段建索引一定没用吗？"
+ },
+ {
+  "id": 1024,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅如何进行SQL调优？"
+ },
+ {
+  "id": 1025,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅索引失效的问题如何排查？"
+ },
+ {
+  "id": 1026,
+  "qType": 1,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅数据库死锁如何解决？"
+ },
+ {
+  "id": 1027,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅如何优化一个大规模的数据库系统？"
+ },
+ {
+  "id": 1028,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅MySQL只操作同一条记录，也会发生死锁吗？"
+ },
+ {
+  "id": 1029,
+  "qType": 1,
+  "direction": "Java",
+  "category": "其他",
+  "title": "✅是否支持emoji表情存储，如果不支持，如何操作？"
+ },
+ {
+  "id": 1030,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅SQL执行计划分析的时候，要关注哪些信息？"
+ },
+ {
+  "id": 1031,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅用了索引还是很慢，可能是什么原因？"
+ },
+ {
+  "id": 1032,
+  "qType": 0,
+  "direction": "Java",
+  "category": "MySQL",
+  "title": "✅binlog、redolog和undolog区别？"
+ }
+]
